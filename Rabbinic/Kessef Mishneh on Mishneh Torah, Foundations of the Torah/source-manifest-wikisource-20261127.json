@@ -1,0 +1,23 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Torat Emet 363",
+  "versionSource": "http://www.toratemetfreeware.com/index.html?downloads",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "כסף משנה/הלכות יסודי התורה",
+   "revisionId": 2766852,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2766852",
+   "textSha256": "bfb7b8d6a3d1cd1efb921425ce14f8533386c72c764ff5c538bfd84c42d579e0"
+  }
+ ],
+ "passages": 63,
+ "filledFromWikisource": 63,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

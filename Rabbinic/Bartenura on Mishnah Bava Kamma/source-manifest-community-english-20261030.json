@@ -1,0 +1,94 @@
+{
+  "generatedAt": "2026-10-30T03:33:19.585Z",
+  "work": "Bartenura on Mishnah Bava Kamma",
+  "edition": {
+    "name": "Sefaria Community Translation",
+    "language": "English",
+    "actualLanguage": "en",
+    "path": "Sefaria Community Translation",
+    "versionTitle": "Sefaria Community Translation",
+    "source": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim%20on%20Mishnah/Bartenura/Seder%20Nezikin/Bartenura%20on%20Mishnah%20Bava%20Kamma/English/Sefaria%20Community%20Translation.json",
+    "versionSource": "https://www.sefaria.org",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Ovadiah of Bartenura, original commentary; Sefaria Community contributors, Bartenura on Mishnah Bava Kamma, Sefaria Community Translation (CC0 1.0).",
+    "changes": "English source words preserved. Each source chapter/Mishnah/commentary-entry coordinate maps to its matching retained original entry after exact Hebrew chapter-text equality checks; missing English positions remain empty. Source placeholders or coordinates without an original entry are excluded and logged. No OCR or newly generated translation.",
+    "coverageStatus": "Partial community translation; only exact source-entry positions listed in source-manifest-community-english-20261030.json are available",
+    "sourceRawSha256": "4619879377e125287abed8708973969d0d532dae3fab33e062dbb280e09879cd",
+    "licenseEvidenceUrl": "https://www.sefaria.org/api/texts/versions/Bartenura%20on%20Mishnah%20Bava%20Kamma",
+    "licenseEvidenceSha256": "73b7fedfb5ea64faf2e49362cce71b66f56f5110068ce558571a2ce107184915"
+  },
+  "sourceFile": "Amudi/data/rights/english-candidate-review-20261030/ac744325442343463661.json",
+  "originalMappingSource": {
+    "url": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim on Mishnah/Bartenura/Seder Nezikin/Bartenura on Mishnah Bava Kamma/Hebrew/On Your Way.json",
+    "sha256": "028461fd7c784cc68ec2336bca120137ab822ff4717ed3ad32872ec86fb99f31",
+    "versionTitle": "On Your Way",
+    "allRetainedOriginalChaptersExactlyMatched": true
+  },
+  "positions": [
+    {
+      "chapter": 4,
+      "sourcePosition": [
+        4,
+        1,
+        4
+      ],
+      "readerParagraph": 4,
+      "textSha256": "cd3c070e78b4292c589f1cce108427f2ecd9d57c9f8fdfd1fd5eca25d493506d"
+    }
+  ],
+  "unmappedSourceEntries": [],
+  "chapterFiles": [
+    {
+      "chapter": 1,
+      "file": "Sefaria Community Translation/1.json",
+      "sha256": "d4bfb1c76162d4e3318cefad873cf7c906e30a3b0afadeafb60fe4b107c13028"
+    },
+    {
+      "chapter": 2,
+      "file": "Sefaria Community Translation/2.json",
+      "sha256": "0bf4e1417f409cb5267227dcc7dcf6a35ef6e059c29099e20b3856aac6cbf594"
+    },
+    {
+      "chapter": 3,
+      "file": "Sefaria Community Translation/3.json",
+      "sha256": "8d20cc2f12db24a934b86d2d1489e014ada8253bd5f219dda63513428aab5a17"
+    },
+    {
+      "chapter": 4,
+      "file": "Sefaria Community Translation/4.json",
+      "sha256": "71d45ba7b2bb2910e6a4cb36968a72262d11a0eed398d2df25bad51b23f1e7f0"
+    },
+    {
+      "chapter": 5,
+      "file": "Sefaria Community Translation/5.json",
+      "sha256": "86bca8807a116e0eb5c1070d8f79f867e4cdd9098d45b72ce80e64393fb651a1"
+    },
+    {
+      "chapter": 6,
+      "file": "Sefaria Community Translation/6.json",
+      "sha256": "8fafd95c739e9fd16e06ae63cccb20a0fdad927c40a1bb65912d4f3cc8c6badd"
+    },
+    {
+      "chapter": 7,
+      "file": "Sefaria Community Translation/7.json",
+      "sha256": "01c9309654a1697061cd24c8d9b24de50d839942545345febde27e06c6503c17"
+    },
+    {
+      "chapter": 8,
+      "file": "Sefaria Community Translation/8.json",
+      "sha256": "ac17e6fcff2c7dd2ffc72821531c8c0a55d171cbe515da890e55fd286587c9ea"
+    },
+    {
+      "chapter": 9,
+      "file": "Sefaria Community Translation/9.json",
+      "sha256": "98b73e7e201234c6a154063abb936dfcc68569cc4e336a592d82b7c9d38f5e9f"
+    },
+    {
+      "chapter": 10,
+      "file": "Sefaria Community Translation/10.json",
+      "sha256": "37e5ceaa0b4a7f4b53c4155c550fd0ef575585f35fe64793a80170eb9e80ad8e"
+    }
+  ],
+  "scope": "A supplemental partial English edition. Existing translations and all Hebrew files are unchanged."
+}

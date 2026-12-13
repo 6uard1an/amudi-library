@@ -1,0 +1,38 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על קינים א",
+   "revisionId": 2874957,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2874957",
+   "textSha256": "5617521efa2093e6369441defae2c2f7616f2bc655c1ab23fdb4b9e4b8a7e120"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על קינים ב",
+   "revisionId": 2874969,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2874969",
+   "textSha256": "8986a463202d84b45541122d961245b6ce3e683ac1acc16c53cc32f140c8946e"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על קינים ג",
+   "revisionId": 2874982,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2874982",
+   "textSha256": "c369b981ff2e110bba95018e5d84dc0a8f45d25fd58efdd44fd58b0d00dbf19f"
+  }
+ ],
+ "passages": 69,
+ "filledFromWikisource": 69,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

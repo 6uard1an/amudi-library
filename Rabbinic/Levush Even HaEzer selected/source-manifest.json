@@ -1,0 +1,48 @@
+{
+  "work": "Levush Even HaEzer — selected sections",
+  "source": "https://he.wikisource.org/wiki/לבוש_תכריך_הבוץ_והארגמן",
+  "provider": "Hebrew Wikisource contributors",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "siteTerms": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+  "attribution": "Levush Even HaEzer (Levush Takhrits ha-Buts veha-Argaman), R. Mordechai Yaffe; Hebrew Wikisource contributors. Source page revision and contributor-history links are listed in the accompanying source manifest. CC BY-SA 4.0.",
+  "changes": "Selected the available Wikisource simanim 1–2, retained source sections and notes, removed page navigation and editing controls, and made source links absolute. No OCR or new translation was performed. Further upstream source of the wiki text was not independently established.",
+  "coverageStatus": "Partial: two selected simanim (1–2) from Even HaEzer only. Other simanim and the other Levush volumes are not included; no English edition is included.",
+  "checkedUtc": "2026-11-03T22:19:03.505479+00:00",
+  "chapters": [
+    {
+      "chapter": 1,
+      "siman": 1,
+      "title": "לבוש אבן העזר א",
+      "revision": 823021,
+      "sourceUrl": "https://he.wikisource.org/w/index.php?title=%D7%9C%D7%91%D7%95%D7%A9_%D7%90%D7%91%D7%9F_%D7%94%D7%A2%D7%96%D7%A8_%D7%90&oldid=823021",
+      "historyUrl": "https://he.wikisource.org/w/index.php?title=%D7%9C%D7%91%D7%95%D7%A9_%D7%90%D7%91%D7%9F_%D7%94%D7%A2%D7%96%D7%A8_%D7%90&action=history",
+      "sourceWikitextSha256": "349a8225359c173b4005233ffb239a170f0f1495db6a24a045d9739da3d70d6b",
+      "renderedHtmlSha256": "fdd4039dd6ec37711ca6b6c12107de7065869f713542e9c593197a2cf4ff0402",
+      "parseEvidence": "parse-1.json",
+      "historyEvidence": "history-1.json",
+      "sectionCount": 14,
+      "noteBlocks": 0,
+      "readingTextSha256": "c64c6541b50498ecff2181956625deb49acac98d26f1090d809ac694b6e7b1c9",
+      "editHistoryLimit": "Only up to 500 revisions retained; any upstream origin beyond the wiki edits has not been independently established."
+    },
+    {
+      "chapter": 2,
+      "siman": 2,
+      "title": "לבוש אבן העזר ב",
+      "revision": 609709,
+      "sourceUrl": "https://he.wikisource.org/w/index.php?title=%D7%9C%D7%91%D7%95%D7%A9_%D7%90%D7%91%D7%9F_%D7%94%D7%A2%D7%96%D7%A8_%D7%91&oldid=609709",
+      "historyUrl": "https://he.wikisource.org/w/index.php?title=%D7%9C%D7%91%D7%95%D7%A9_%D7%90%D7%91%D7%9F_%D7%94%D7%A2%D7%96%D7%A8_%D7%91&action=history",
+      "sourceWikitextSha256": "696a335ffa70189468d7e8b97fb55c3b811ac94a7ebf9cc903d64ba645cb0ddf",
+      "renderedHtmlSha256": "7fe47214b48222701a23998c4eeabdc93aae7458191eb791e1a9ab825ddc3145",
+      "parseEvidence": "parse-2.json",
+      "historyEvidence": "history-2.json",
+      "sectionCount": 11,
+      "noteBlocks": 0,
+      "readingTextSha256": "41ca43f01046943ebdfb09c9c771a8231918d74a6166654f0d2b160f24b38f8b",
+      "editHistoryLimit": "Only up to 500 revisions retained; any upstream origin beyond the wiki edits has not been independently established."
+    }
+  ],
+  "limitations": "Provider and contributor license evidence is recorded; upstream transcription origin and edition variants have not been independently exhaustively established. Release must satisfy attribution, share-alike and no additional restrictions. This is not a final APK or package legal audit.",
+  "sourceQualityNote": "The Wikisource page interface marks its page revision as unchecked; the source itself notes its edition is incomplete."
+}

@@ -1,0 +1,29 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Tosefta Bikkurim",
+  "versionSource": "http://www.mechon-mamre.org/b/f/f1b.htm",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "תוספתא/ביכורים/א",
+   "revisionId": 2882542,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2882542",
+   "textSha256": "0eaa7599d741ad107d040e766eba6ca1273d5529ea938b1db474eaf25f97d577"
+  },
+  {
+   "title": "תוספתא/ביכורים/ב",
+   "revisionId": 2882554,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2882554",
+   "textSha256": "cb85d10b7ac9883c41d001fc61abf5588e37534908faf525c90ee1756da712e0"
+  }
+ ],
+ "passages": 22,
+ "filledFromWikisource": 22,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

@@ -1,0 +1,23 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Torat Emet 363",
+  "versionSource": "http://www.toratemetfreeware.com/index.html?downloads",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "כסף משנה/הלכות קריאת שמע",
+   "revisionId": 2766857,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2766857",
+   "textSha256": "2e0e6ccf0789b3cc93e5cfa909012235b8be378bf76016fbf55fcd936029ca48"
+  }
+ ],
+ "passages": 171,
+ "filledFromWikisource": 156,
+ "emptyPassages": 15,
+ "builtAt": "2026-11-27"
+}

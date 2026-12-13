@@ -1,0 +1,52 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על עבודה זרה א",
+   "revisionId": 1428821,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428821",
+   "textSha256": "ab25c30396a703d3b9e7e04aa52b394216ed7755d537aeb6a22cba6ba2d2008e"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על עבודה זרה ב",
+   "revisionId": 1428826,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428826",
+   "textSha256": "5f78e607ed2cbda2d9f1c38b2b710c0d6ab0b263e80ab7f1a3fa60282712d00c"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על עבודה זרה ג",
+   "revisionId": 2833230,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2833230",
+   "textSha256": "fb0d8b4ef8cb8ad404425f4a35bf096682301004737d05933ff7bbfdd71c1f21"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על עבודה זרה ד",
+   "revisionId": 1428836,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428836",
+   "textSha256": "ce69fb35c775554be3a5610776a3e7292a95549e65420d4affb549bd18f1042e"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על עבודה זרה ה",
+   "revisionId": 1428841,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428841",
+   "textSha256": "dc10d19078ca0e4bf413821d0f5d8f393678fec8ee5243327645059b6500e202"
+  }
+ ],
+ "passages": 264,
+ "filledFromWikisource": 261,
+ "emptyPassages": 3,
+ "builtAt": "2026-11-27"
+}

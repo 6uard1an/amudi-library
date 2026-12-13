@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "parentPath": "Rabbinic/Bartenura on Mishnah Bava Metzia",
+  "translationPath": "Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020",
+  "source": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim on Mishnah/Bartenura/Seder Nezikin/Bartenura on Mishnah Bava Metzia/English/Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020.json",
+  "license": "CC-BY",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "attribution": "Bartenura on Mishnah Bava Metzia; Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; supplied by Sefaria Export under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).",
+  "changes": "Existing English passages repositioned to matching Hebrew source coordinates; untranslated positions remain blank.",
+  "chapterFingerprints": {
+    "1": {
+      "original": "1ea60938869e2fa55c2f067894b4754081e6adad94dd66774c3318c20073e5da",
+      "translation": "a529e868ec4e7b936a2cf9dd06dbd7e35610b0588f1b8a23554978223d99de6b"
+    },
+    "2": {
+      "original": "93c72af0d72a4c7563806bd28911262532588af3d0c93e9918661211f732f397",
+      "translation": "98ddbb46b22eec9a561d26e11073eeac15e1f7b1146211cc2a7dbafa0b81ccdf"
+    },
+    "3": {
+      "original": "5eef54c8ff2aa05d8c9d2705c161d4e8ea12feb15ac9205f489ebd363a5e490c",
+      "translation": "7a3739d96c35d90d03aad8b912fe5e1b9c6585c2794009b54b0569bbb7e22ea0"
+    },
+    "4": {
+      "original": "672a888409b3953600ff8fe3d293030714180078b287b1fe1714d2100c7cca38",
+      "translation": "d3e4ed214270c50b320b7b8415ea20e0f789243474a08177a79125793efe3502"
+    },
+    "5": {
+      "original": "54fbda2b5bd84d7c475194622ad06f8a98181ed5086c11c0ff9ae7a6710d2e56",
+      "translation": "66effb1dba831879ee2d2d8e27554c11869f1e86e95770a294868224b3c44679"
+    },
+    "6": {
+      "original": "fb761cc0c8fe5615547e69108d5ae4411926359865af2e84664e998388ca09ab",
+      "translation": "19f1eb8504f4c6f680a5d4ac63ef3eb901e59390875f3da025d26cf5611726f2"
+    },
+    "7": {
+      "original": "be3ea5fa1b711eadd546452ef6294fe5bf5a18c7cde3a0241f27bd29b82b8304",
+      "translation": "62781fc4695330107d2a0b947a3eea7ea0a21d2e96fabe4cf7e3365fd2c77288"
+    },
+    "8": {
+      "original": "bf29110c0c7394c5b87d4c5ff3904401a5907868a6875ea55b540868c7b1adc5",
+      "translation": "b089a5021fdb45dd3d7fee4816ce571f81433334d682e39e2dc0afb8e55d56cd"
+    },
+    "9": {
+      "original": "ac7d27db9201fccb9c483c7a483f456300df9148ffc8e906db4f792d176b699b",
+      "translation": "1347bdf71b1484331702d1c3d41f4ca73a0ff8d8088dfd04b22e720179c71c5e"
+    },
+    "10": {
+      "original": "2f0cff1aa6e06b712219d7fc36ca0b1f1432dd8ceeb4dd9f04097c1ac2b9f4c5",
+      "translation": "1d24e086c9b1524d3b833c9d8e8ec3bac50c5beba9376052729802df101596b3"
+    }
+  },
+  "sourceSnapshot": "Amudi/data/rights/linked-english-coordinate-source-snapshots-20261106/20e174c98b2e25a2",
+  "evidence": "Amudi/data/rights/shas-commentary-english-coordinate-repairs-20261106.json"
+}

@@ -1,0 +1,94 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על תרומות א",
+   "revisionId": 2756972,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2756972",
+   "textSha256": "f791484b774591ce99ae0d34d627d108fc77fc37c2f96f14cc1900c5c7bdccea"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על תרומות ב",
+   "revisionId": 1427579,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427579",
+   "textSha256": "6e9a5fdba1597f5af352536724636623a45527a0177c6353d6e2e03bea9ed084"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על תרומות ג",
+   "revisionId": 1427584,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427584",
+   "textSha256": "f616bd5ca0e69aadb16cf1a4c128b481b8d475a5cdd4318fd7290bc40c3cc018"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על תרומות ד",
+   "revisionId": 1427589,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427589",
+   "textSha256": "4298a4f4d6d09bf75d4884e16bed2f70e5028c84f0ce7d017da4ac5bc4ee752b"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על תרומות ה",
+   "revisionId": 2951111,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2951111",
+   "textSha256": "452fed86f215dcc50fd7aadd4d5cca69f3f59c5dfad2ace460299412f14c0a68"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על תרומות ו",
+   "revisionId": 1427599,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427599",
+   "textSha256": "f8bc12d846bad884e5a3fc09a46bdbf39cbbd56f466bd621797100f7fdb991e3"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על תרומות ז",
+   "revisionId": 1427604,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427604",
+   "textSha256": "67da1c68d142414953d7e3fce0cbe914bab779fcce1c4077b9b708b88ff30324"
+  },
+  {
+   "chapter": 8,
+   "title": "ברטנורא על תרומות ח",
+   "revisionId": 1427609,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427609",
+   "textSha256": "2c86262f334124ebcc16b34ca9441ad86d29ec158616b07f69ec4970a5c37112"
+  },
+  {
+   "chapter": 9,
+   "title": "ברטנורא על תרומות ט",
+   "revisionId": 2707209,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2707209",
+   "textSha256": "c602ddbf89e8e3585033a08ec0856d41af9853b16ed7844aab0bc50b14e2e2ec"
+  },
+  {
+   "chapter": 10,
+   "title": "ברטנורא על תרומות י",
+   "revisionId": 1427619,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427619",
+   "textSha256": "555157553a249ec75efda2c34d549e3761990ac340b42b56ca2db8426835d802"
+  },
+  {
+   "chapter": 11,
+   "title": "ברטנורא על תרומות יא",
+   "revisionId": 1457539,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1457539",
+   "textSha256": "c235bb3e363a09bd4012231e8cceb857e7ce624394a4f67619b5c1bea5b541cb"
+  }
+ ],
+ "passages": 409,
+ "filledFromWikisource": 407,
+ "emptyPassages": 2,
+ "builtAt": "2026-11-27"
+}

@@ -1,0 +1,87 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על מקוואות א",
+   "revisionId": 3022357,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=3022357",
+   "textSha256": "b2d7cc768c4334894ec75cae3270200e341dc84d776f22a93feb5450fb0ce25f"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על מקוואות ב",
+   "revisionId": 2877204,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2877204",
+   "textSha256": "14077fda88ab64dca0b3a9e87e3ea38089473fe8f69245f6415e2c2ab5c67fd1"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על מקוואות ג",
+   "revisionId": 2877224,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2877224",
+   "textSha256": "90332661a749962faf0ba0114ef1e90e9ee36fdc22091b0b62871fcb229e14bb"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על מקוואות ד",
+   "revisionId": 2877237,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2877237",
+   "textSha256": "db9f87ed883cbb1d4de9901c07148b935a0b073f156687560d41f768302f04c9"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על מקוואות ה",
+   "revisionId": 2877251,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2877251",
+   "textSha256": "fa448f79fb964376b9e842839c9a9a0ef8a4a81c2c6f72e972c3dedc4753db38"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על מקוואות ו",
+   "revisionId": 2877266,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2877266",
+   "textSha256": "2cab7235340425d7099fc8859a156bb70c01e5d8e04ec2bfbb384e44c0a4ed8e"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על מקוואות ז",
+   "revisionId": 2877286,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2877286",
+   "textSha256": "456b0a2a2e176c79f791642dfe7284c23023601593a59eef27d63fc62f0291c6"
+  },
+  {
+   "chapter": 8,
+   "title": "ברטנורא על מקוואות ח",
+   "revisionId": 2877302,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2877302",
+   "textSha256": "ff73a622f2492b31380ab86a9bcd5f5ef221e8791b7c0de318b6db852c06963a"
+  },
+  {
+   "chapter": 9,
+   "title": "ברטנורא על מקוואות ט",
+   "revisionId": 2877316,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2877316",
+   "textSha256": "085c89fb0cbaf64d9810516984e4b49226f193d5009fba602466a11386009174"
+  },
+  {
+   "chapter": 10,
+   "title": "ברטנורא על מקוואות י",
+   "revisionId": 2877332,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2877332",
+   "textSha256": "641407c70d762a6565f18c0d57a4fdaf819bae0e54a14a749c201a23d1bd1d0d"
+  }
+ ],
+ "passages": 396,
+ "filledFromWikisource": 388,
+ "emptyPassages": 8,
+ "builtAt": "2026-11-27"
+}

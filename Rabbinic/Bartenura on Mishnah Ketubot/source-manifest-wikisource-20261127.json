@@ -1,0 +1,108 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על כתובות א",
+   "revisionId": 1428240,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428240",
+   "textSha256": "a78490e2acbf1c70b08a7b098d7a4741aea2874ec83ccfff73384a81035358cd"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על כתובות ב",
+   "revisionId": 1428245,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428245",
+   "textSha256": "fb35ae1239f615be6217d406cb64b4c6c8501dd1c28f02765831bea0ebf80da1"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על כתובות ג",
+   "revisionId": 1428250,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428250",
+   "textSha256": "1268230b6fa5e19d011cf30d183bfdc59a5bf73754fbc0a53c92f63fd33c1984"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על כתובות ד",
+   "revisionId": 1428255,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428255",
+   "textSha256": "426ae762c5ad4f5f41d753fa60843e5cdc647da1c595b65253de14baaacef0bd"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על כתובות ה",
+   "revisionId": 1428260,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428260",
+   "textSha256": "c51935f1ea6518fb6f0d37d4dabfe968b6417ad17ac0c3d19a076cacf7faada5"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על כתובות ו",
+   "revisionId": 1428265,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428265",
+   "textSha256": "cc159a4ce136835675758e91c7c8a48e87bfdb347046a9dcbdb5b848aa4444a9"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על כתובות ז",
+   "revisionId": 1428270,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428270",
+   "textSha256": "d2c2b5909d92cd3119e4f11f67e3261546033fe33955019a53079f12e456f2bc"
+  },
+  {
+   "chapter": 8,
+   "title": "ברטנורא על כתובות ח",
+   "revisionId": 1428275,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428275",
+   "textSha256": "80fd4f808cbde4b08de227087b671f20efbd4060ef3af26036c5106db2ee0c5c"
+  },
+  {
+   "chapter": 9,
+   "title": "ברטנורא על כתובות ט",
+   "revisionId": 1428280,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428280",
+   "textSha256": "0d27f0377e034cb2d39677c31e229ae6065ce364eb762d03a914efe44b38b2c3"
+  },
+  {
+   "chapter": 10,
+   "title": "ברטנורא על כתובות י",
+   "revisionId": 1428285,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428285",
+   "textSha256": "0038f1921b9cc042f9ad9f1f7b2bd8a75c119bf8b87c92f94a4d57afd168f822"
+  },
+  {
+   "chapter": 11,
+   "title": "ברטנורא על כתובות יא",
+   "revisionId": 1428290,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428290",
+   "textSha256": "ce843a501643fc5f70d4e2c123eb48cb90e23b0a0d947f897a4ef4a9728777e8"
+  },
+  {
+   "chapter": 12,
+   "title": "ברטנורא על כתובות יב",
+   "revisionId": 1428295,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428295",
+   "textSha256": "1ce2baee05a0a58a9527a6e372fb23643b7db8c8c99b508adaccf7e3ffc7886a"
+  },
+  {
+   "chapter": 13,
+   "title": "ברטנורא על כתובות יג",
+   "revisionId": 1428300,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428300",
+   "textSha256": "c02c71faa14427b73b0a540de07f3ed76ea042c1c9c9236b27d577155e74f67a"
+  }
+ ],
+ "passages": 390,
+ "filledFromWikisource": 387,
+ "emptyPassages": 3,
+ "builtAt": "2026-11-27"
+}

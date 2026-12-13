@@ -1,0 +1,87 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על בבא קמא א",
+   "revisionId": 1428515,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428515",
+   "textSha256": "e6c91cf649fb3b258bc54c3135470af1ade68243a95e21689172a1ac426b7de9"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על בבא קמא ב",
+   "revisionId": 1428520,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428520",
+   "textSha256": "562e6bd4058136874bafb1fb1e3bc9bfbec88aebf1864e90a344952ac8a80a10"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על בבא קמא ג",
+   "revisionId": 1428525,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428525",
+   "textSha256": "2a28a669acd9fd656d53d7ef6e0d4db4a5b616178171c96ab7fb38f8467275d7"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על בבא קמא ד",
+   "revisionId": 1428530,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428530",
+   "textSha256": "270f475e9ee6845c20e669fdca762d65d03abae3772ab41650c3b7d5496bd410"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על בבא קמא ה",
+   "revisionId": 1428535,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428535",
+   "textSha256": "ea114ce8da0668d1a528f716b08052e577a02e38adb0b2bee60f583ac957a6b1"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על בבא קמא ו",
+   "revisionId": 1428540,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428540",
+   "textSha256": "0e20a30bb51a8aa1d5dcd29b8d96e08dc560ff21ee2f3075c25b522319a28b22"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על בבא קמא ז",
+   "revisionId": 1428545,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428545",
+   "textSha256": "b7c3519b9392dc5ea6a4d4653c5e6e2bc4e8b176f86b56f8a15620c600a36d42"
+  },
+  {
+   "chapter": 8,
+   "title": "ברטנורא על בבא קמא ח",
+   "revisionId": 1428550,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428550",
+   "textSha256": "8fdb0515ca34bffd23ba249fbe9453d86de165bdb6c80b114bd8a0802c308fb4"
+  },
+  {
+   "chapter": 9,
+   "title": "ברטנורא על בבא קמא ט",
+   "revisionId": 1428555,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428555",
+   "textSha256": "e8e16f2f7ce40adacc79eb7ccac33ba319daa2a05da9b64024d1eb522bddf80b"
+  },
+  {
+   "chapter": 10,
+   "title": "ברטנורא על בבא קמא י",
+   "revisionId": 1428560,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428560",
+   "textSha256": "2c969b284e254f69f0cfa49adbe0d18f2c6a545f7e75ff17b61d4414d3c6891f"
+  }
+ ],
+ "passages": 324,
+ "filledFromWikisource": 324,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

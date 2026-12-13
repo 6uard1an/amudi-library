@@ -1,0 +1,87 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על פסחים א",
+   "revisionId": 1427890,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427890",
+   "textSha256": "3c211513c58fca497acfaed44b8045859aec187580d3ed7982a1e2eb8b6773d4"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על פסחים ב",
+   "revisionId": 1427895,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427895",
+   "textSha256": "429643a834a37119098de4586c774dea19a8584f88f4904d86e685197cf25e17"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על פסחים ג",
+   "revisionId": 1427900,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427900",
+   "textSha256": "d121afd5b6b5560ff16e5e38e24fb90ec21e45b53b28153492d9da79b4f196b6"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על פסחים ד",
+   "revisionId": 2991757,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2991757",
+   "textSha256": "3d908622b515d8d0a53f587e7bbf8471e5e9545d330b966f815b6e0f80bfb474"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על פסחים ה",
+   "revisionId": 1427910,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427910",
+   "textSha256": "d6868990cf33df88602530bb0917046d6720054d2f435f843e659c9e3967e27d"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על פסחים ו",
+   "revisionId": 1427915,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427915",
+   "textSha256": "a26bf7f298d23044482e632c6fc41824ccdb33dcfa0de07c6f7c0bf81137dc67"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על פסחים ז",
+   "revisionId": 2743572,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2743572",
+   "textSha256": "2cde51dd0a171aac91ff21c70381873c36cc95e72a5981e81bd8026e78b23da4"
+  },
+  {
+   "chapter": 8,
+   "title": "ברטנורא על פסחים ח",
+   "revisionId": 2745615,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2745615",
+   "textSha256": "c784fdf9a147c542278cf3b4a59a79ec2cb38bd46ad29243ce44e4373620f231"
+  },
+  {
+   "chapter": 9,
+   "title": "ברטנורא על פסחים ט",
+   "revisionId": 2746923,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2746923",
+   "textSha256": "fcd68926c70cf8c350c3a839e6a56312e5c91690c509a295018739a1e81a6f15"
+  },
+  {
+   "chapter": 10,
+   "title": "ברטנורא על פסחים י",
+   "revisionId": 1427935,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427935",
+   "textSha256": "50247a0825b966428b5c6dae42d5d2534d1263b0d0c761c88fe4b788ed6543dd"
+  }
+ ],
+ "passages": 436,
+ "filledFromWikisource": 433,
+ "emptyPassages": 3,
+ "builtAt": "2026-11-27"
+}

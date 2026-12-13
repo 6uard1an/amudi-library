@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "work": "Kohelet Rabbah",
+  "path": "Rabbinic/Kohelet Rabbah",
+  "sourceUrl": "https://storage.googleapis.com/sefaria-export/json/Midrash/Aggadah/Midrash%20Rabbah/Kohelet%20Rabbah/English/Sefaria%20Community%20Translation.json",
+  "versionTitle": "Sefaria Community Translation",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution": "Kohelet Rabbah, original work; Sefaria Community Translation; Sefaria Export contributors/translator as named by the source edition.",
+  "changeNotice": "Added existing English at exact provider source-coordinate matches to independently matched Original-source paragraphs. Current numeric chapter IDs, Original text and older English editions preserved. The selected Original can itself be English or Judeo-Arabic; its language is recorded here. No OCR or new translation performed.",
+  "sourceFile": "Amudi/data/rights/english-candidate-review-20261030/d93fce25a4b1b2995927.json",
+  "sourceRawSha256": "66596d405a4d7002bf48383c0c0277f56e4367f021089e6e13dd4c5df4ea89c9",
+  "apiEvidence": {
+    "url": "https://www.sefaria.org/api/texts/versions/Kohelet%20Rabbah",
+    "rawSha256": "960b1447673700e2b8f3cdb3f0d202a011f2c16eb9740f24a8bfd178b75c67a6",
+    "sourceFile": "C:/Users/meirt/OneDrive/Documents/Torahtranslation/Amudi/data/rights/generic-english-mapping-cache-20261030/versions-d55681d5a27f005879f0.json",
+    "versionTitle": "Sefaria Community Translation",
+    "language": "en",
+    "actualLanguage": "en",
+    "license": "CC0"
+  },
+  "mappingAudit": "Amudi/data/rights/beit-midrash-generic-english-mapping-audit-20261030.json",
+  "oldIdsAndEditionsPreserved": true,
+  "entries": [
+    {
+      "localChapter": 1,
+      "localParagraph": 1,
+      "sourcePosition": [
+        1,
+        1,
+        1
+      ],
+      "sourceTextSha256": "dea95bf102e9c5ace0cd445f0ce3b0c94cc1d6463b6f1cd31828499512b5726a",
+      "retainedTextSha256": "dea95bf102e9c5ace0cd445f0ce3b0c94cc1d6463b6f1cd31828499512b5726a",
+      "originalAnchorSha256": "e753541ca5bb335e70d4deaa21e145aebd52722c79175bbadb5315430a006140",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 1,
+      "localParagraph": 20,
+      "sourcePosition": [
+        1,
+        7,
+        8
+      ],
+      "sourceTextSha256": "18c57f8e5a2c6ad1b20c6bd3ae6c2480d0d44728c29191ff3883f6cafdf51eea",
+      "retainedTextSha256": "18c57f8e5a2c6ad1b20c6bd3ae6c2480d0d44728c29191ff3883f6cafdf51eea",
+      "originalAnchorSha256": "35df83e6c28858fdd7c36e02848c2b28b975bfe102eaa9b6efea9aa68511d0e2",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 3,
+      "localParagraph": 11,
+      "sourcePosition": [
+        3,
+        8,
+        2
+      ],
+      "sourceTextSha256": "716a3e1506ae55972db488c9a4b8dcad5cbc9927b28bc7c44ea9f0a9b317aa06",
+      "retainedTextSha256": "716a3e1506ae55972db488c9a4b8dcad5cbc9927b28bc7c44ea9f0a9b317aa06",
+      "originalAnchorSha256": "7604644a0dc5134800d302239937b8f554a8157ef5cb51b2294b5a40b2261771",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 7,
+      "localParagraph": 19,
+      "sourcePosition": [
+        7,
+        13,
+        1
+      ],
+      "sourceTextSha256": "c46163a520c609bd272cc63f3bcbe826dd7f9bc7e3c0dda69879e47840c37893",
+      "retainedTextSha256": "c46163a520c609bd272cc63f3bcbe826dd7f9bc7e3c0dda69879e47840c37893",
+      "originalAnchorSha256": "9c51774500d6217568db3d33822752f5a0d24770dd18c1d894cfd7098c4d51e9",
+      "originalSourceLanguage": "he"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "sourcePosition": [
+        1
+      ],
+      "payloadSha256": "dabdb98cee2acf05bff4aa6c8abbf421ee3b4bbca9bef57ad6a5024a0ef5266a",
+      "mappedEntries": 2
+    },
+    {
+      "chapter": 2,
+      "sourcePosition": [
+        2
+      ],
+      "payloadSha256": "e08ffd2f21eda4a69563fc12425fc61df2a05b4df64fe934d249caf96ce35ce5",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 3,
+      "sourcePosition": [
+        3
+      ],
+      "payloadSha256": "15abec71d9fc0bb254a71fc2f80d4894ddc4d6555ef15daeebac9e205248e2f4",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 4,
+      "sourcePosition": [
+        4
+      ],
+      "payloadSha256": "8b628e674b3d23a1a0f7f5ecb4773de2f8d8c81f687e7811f7ebf04452d6e911",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 5,
+      "sourcePosition": [
+        5
+      ],
+      "payloadSha256": "87b99d8722ceaa073adaf9aaacefacef68696ccca3066335f5fcf23dffc9245a",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 6,
+      "sourcePosition": [
+        6
+      ],
+      "payloadSha256": "67d95b0a5c6631ea6a0f5177a3efd9d5f029dc120b256eb2a081542d7fa2aa08",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 7,
+      "sourcePosition": [
+        7
+      ],
+      "payloadSha256": "931b849f47bd6ecfcd20a669eb557274c4842c0c64445cbf1d50e1952d61aae2",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 8,
+      "sourcePosition": [
+        8
+      ],
+      "payloadSha256": "f52562b58100ee2330073a5e6397060ea3997b0619bf95b4ccd4000d477de82a",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 9,
+      "sourcePosition": [
+        9
+      ],
+      "payloadSha256": "d1bd1de6d0aa1ca6fb1cbeaece5df1d3a967f73cbe9023fe0e92cac0c2ae1884",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 10,
+      "sourcePosition": [
+        10
+      ],
+      "payloadSha256": "e5f4a9d686ea519870d3b92603a6e793ff26ff8219c45d28c14403af3855e7ae",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 11,
+      "sourcePosition": [
+        11
+      ],
+      "payloadSha256": "805074d09b3b711a3c2079b50268e008773f334c390902d0995ce658c83d8932",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 12,
+      "sourcePosition": [
+        12
+      ],
+      "payloadSha256": "2995c4db60fc5fdfe97c320634c8c95a6a5758d05eefcb7398cc8ab9fe3f6a1e",
+      "mappedEntries": 0
+    }
+  ],
+  "unmappedSourceEntries": [],
+  "originalSource": "https://storage.googleapis.com/sefaria-export/json/Midrash/Aggadah/Midrash Rabbah/Kohelet Rabbah/Hebrew/Midrash Rabbah -- TE.json",
+  "originalSourceRawSha256": "0f3e83e4eead6ff6b930349d68a48e8c4d47f815174f0dbe387d956f25e57e30",
+  "originalSourceLanguage": "he"
+}

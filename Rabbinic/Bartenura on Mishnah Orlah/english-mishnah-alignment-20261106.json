@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "parentPath": "Rabbinic/Bartenura on Mishnah Orlah",
+  "translationPath": "Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020",
+  "source": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim on Mishnah/Bartenura/Seder Zeraim/Bartenura on Mishnah Orlah/English/Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020.json",
+  "license": "CC-BY",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "attribution": "Bartenura on Mishnah Orlah; Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; supplied by Sefaria Export under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).",
+  "changes": "Existing English passages were repositioned to matching source Hebrew coordinates; untranslated slots remain blank.",
+  "chapterFingerprints": {
+    "1": {
+      "original": "1fc663d676be0d186e887f304938e69adeb869a0afe47757d41d517478d28262",
+      "translation": "be780ca49fe6f567c8a437e8dbc83728939f8b217ebc44348ac2e0e5835f515d"
+    },
+    "2": {
+      "original": "98d4f349cb21f884bf3a35d829289bbe88abf9b41d549c59b0d3d95f6cae6388",
+      "translation": "bfa58aa56605ca1472668f7e932cc81bb9df9e73c4c5e0733d60d3bdd43398cd"
+    },
+    "3": {
+      "original": "f1970afd313646c9eb132d2efa5fe6540a740b7fcdeff5fd31f6c3355ea33a61",
+      "translation": "f24dddcc1f61acc27fb045482893331a5fd1a9cdbc6983168da0b8ea5cb90906"
+    }
+  },
+  "evidence": "Amudi/data/rights/remaining-linked-english-coordinate-repairs-20261106.json",
+  "sourceSnapshot": "Amudi/data/rights/linked-english-coordinate-source-snapshots-20261106/1e7ce1b8b045a1b8"
+}

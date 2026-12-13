@@ -1,0 +1,36 @@
+{
+  "parentPath": "Rabbinic/Tosafot on Sanhedrin",
+  "translationPath": "Sefaria Community Translation (source-aligned)",
+  "chapterFingerprints": {
+    "6": {
+      "original": "88cadd27e431eccf92d3fca9aefa41bffd90ba7800e0789f5c6d9ebb0a149fd0",
+      "translation": "66f6c74d5fa64fefaec1db1d0cedf3f67f9e14b2eddfde360c0c2eeb3996c1b0"
+    },
+    "31": {
+      "original": "6914a8b47ca82538592412c790590efdc6ab74700ac217987353b9c5ac8f5544",
+      "translation": "5c9765157c5c917ae3ef753bf7ccbc90f128245143d85ae467e9ff0586c6bf87"
+    },
+    "46": {
+      "original": "b4530364e4412349a5a42d35eebbe92f8231a7abb908f6c408f29d60b3b87f89",
+      "translation": "603bdf5b6d71883baba5d250132eb003ff7a7bb1eddb465a053ef7ba0c84c532"
+    },
+    "75": {
+      "original": "ba6c393bf223dd0a6b3ae4ce56564f8e8cbada7e2762b530287d7fc70241dd3e",
+      "translation": "52ef3db21f7de84b4e575d6d2616adf52449cba3daef80f1a3850f7043ea2d52"
+    },
+    "114": {
+      "original": "85a3181699a700a5270ccee8972ef34c4fe56bb8220548a266f08a6e7f817105",
+      "translation": "532f5b66666bc668b12a0af956327b789e3b265558c575407d4f205511fc3712"
+    },
+    "131": {
+      "original": "aabf0242e9ee0e8fe56887c33cf05a4b17c75041de2820175072e3c4231bb33d",
+      "translation": "2f87a23ed8b233491e4402dc6fb3ceb4d6ee8efa072c6b5c840200b2a37be411"
+    }
+  },
+  "sourceEnglish": "https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim on Talmud/Tosafot/Seder Nezikin/Tosafot on Sanhedrin/English/Sefaria Community Translation.json",
+  "sourceHebrew": "https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim on Talmud/Tosafot/Seder Nezikin/Tosafot on Sanhedrin/Hebrew/Vilna Edition.json",
+  "license": "CC0 1.0",
+  "matchingMethod": "Provider nested Hebrew coordinates matched uniquely across the local work after HTML, entity and whitespace normalization.",
+  "changes": "Aligned 9 source passages by unique Hebrew match; added 0, moved 0, and withheld 0 without a unique local Hebrew match. No OCR or new translation.",
+  "limitations": "Source placement only, not translation quality, independent rights authority or final release compliance."
+}

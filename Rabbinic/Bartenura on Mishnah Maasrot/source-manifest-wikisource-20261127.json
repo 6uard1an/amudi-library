@@ -1,0 +1,52 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על מעשרות א",
+   "revisionId": 1427629,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427629",
+   "textSha256": "fa9f435208b0a36cc8e4f4201b3db6bb3322b8075446194bad19b1b3936e9a5c"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על מעשרות ב",
+   "revisionId": 1427634,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427634",
+   "textSha256": "9590bf0564ce3a2a397678242cf48ee308a3fa7025ff534e96554c7f360b9a70"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על מעשרות ג",
+   "revisionId": 1427639,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427639",
+   "textSha256": "5015ec7e7ce67cc4973ad4ac02faf8db561909c60ea2d8ab423e964ef68b5590"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על מעשרות ד",
+   "revisionId": 1427644,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427644",
+   "textSha256": "ebdc31387fd980f483b9d751397a0cc113b1498daaa836ef65a64de4c0190e0f"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על מעשרות ה",
+   "revisionId": 2848759,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2848759",
+   "textSha256": "103e96c4a2d3de8332e90005329faf079752f285eace94a5416bfff12a599ff0"
+  }
+ ],
+ "passages": 244,
+ "filledFromWikisource": 240,
+ "emptyPassages": 4,
+ "builtAt": "2026-11-27"
+}

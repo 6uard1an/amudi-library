@@ -1,0 +1,73 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על עדויות א",
+   "revisionId": 2876173,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2876173",
+   "textSha256": "85afb122d2b26c713d695041d644a3364d599e46a57bd47467f245e65bf30ec5"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על עדויות ב",
+   "revisionId": 2876195,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2876195",
+   "textSha256": "aadfdb519684c57ba891f5ed954061db86f1b8063ff5b9bea318279e97e59dbe"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על עדויות ג",
+   "revisionId": 2876215,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2876215",
+   "textSha256": "d0562d200e9dbd5e2dbf986fdf81cc22a0fc172a526dd9d6c3004373fef84c21"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על עדויות ד",
+   "revisionId": 2876236,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2876236",
+   "textSha256": "8c6bbca5bf60439b0ce0b2016e6f1e44530c170337b2ef0695b3e8dfd01b8d96"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על עדויות ה",
+   "revisionId": 2876256,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2876256",
+   "textSha256": "edd09e1c205e4953e00432bbe41c13f51c02a339b24aa4b591d63c0cfd1d61cb"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על עדויות ו",
+   "revisionId": 2876271,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2876271",
+   "textSha256": "83cacbcdad8d7ddf1a86e666fefa097a3b0ec72559202fc24b65cb25ec55f27d"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על עדויות ז",
+   "revisionId": 2876282,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2876282",
+   "textSha256": "94e857135ab716b58b1b618ee724b4c16fd0d9770529d0ff97a1256a4683a6d5"
+  },
+  {
+   "chapter": 8,
+   "title": "ברטנורא על עדויות ח",
+   "revisionId": 2876299,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2876299",
+   "textSha256": "5e12ff43410c008055a921a5686e92cc91bcee7c6c166eb8c1917d97a626fc91"
+  }
+ ],
+ "passages": 403,
+ "filledFromWikisource": 401,
+ "emptyPassages": 2,
+ "builtAt": "2026-11-27"
+}

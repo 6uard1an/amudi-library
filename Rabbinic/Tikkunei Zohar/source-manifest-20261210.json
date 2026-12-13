@@ -1,0 +1,1822 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Tikkunei Zohar - Vocalized",
+  "reason": "the old source (Torat Emet) allows only non-commercial use"
+ },
+ "source": "https://he.wikisource.org/w/index.php?oldid=1036022",
+ "versionTitle": "Hebrew Wikisource",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "תיקוני זהר א א",
+   "revisionId": 1036022,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1036022"
+  },
+  {
+   "chapter": 2,
+   "title": "תיקוני זהר א ב",
+   "revisionId": 1036023,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1036023"
+  },
+  {
+   "chapter": 3,
+   "title": "תיקוני זהר ב א",
+   "revisionId": 1036024,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1036024"
+  },
+  {
+   "chapter": 4,
+   "title": "תיקוני זהר ב ב",
+   "revisionId": 1098530,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1098530"
+  },
+  {
+   "chapter": 5,
+   "title": "תיקוני זהר ג א",
+   "revisionId": 3037736,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=3037736"
+  },
+  {
+   "chapter": 6,
+   "title": "תיקוני זהר ג ב",
+   "revisionId": 1131063,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1131063"
+  },
+  {
+   "chapter": 7,
+   "title": "תיקוני זהר ד א",
+   "revisionId": 1272642,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1272642"
+  },
+  {
+   "chapter": 8,
+   "title": "תיקוני זהר ד ב",
+   "revisionId": 365553,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365553"
+  },
+  {
+   "chapter": 9,
+   "title": "תיקוני זהר ה א",
+   "revisionId": 2801235,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2801235"
+  },
+  {
+   "chapter": 10,
+   "title": "תיקוני זהר ה ב",
+   "revisionId": 370847,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=370847"
+  },
+  {
+   "chapter": 11,
+   "title": "תיקוני זהר ו א",
+   "revisionId": 1131057,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1131057"
+  },
+  {
+   "chapter": 12,
+   "title": "תיקוני זהר ו ב",
+   "revisionId": 1131058,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1131058"
+  },
+  {
+   "chapter": 13,
+   "title": "תיקוני זהר ז א",
+   "revisionId": 1098526,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1098526"
+  },
+  {
+   "chapter": 14,
+   "title": "תיקוני זהר ז ב",
+   "revisionId": 1098524,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1098524"
+  },
+  {
+   "chapter": 15,
+   "title": "תיקוני זהר ח א",
+   "revisionId": 1098522,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1098522"
+  },
+  {
+   "chapter": 16,
+   "title": "תיקוני זהר ח ב",
+   "revisionId": 1134045,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1134045"
+  },
+  {
+   "chapter": 17,
+   "title": "תיקוני זהר ט א",
+   "revisionId": 1098533,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1098533"
+  },
+  {
+   "chapter": 18,
+   "title": "תיקוני זהר ט ב",
+   "revisionId": 1134044,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1134044"
+  },
+  {
+   "chapter": 19,
+   "title": "תיקוני זהר י א",
+   "revisionId": 1098535,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1098535"
+  },
+  {
+   "chapter": 20,
+   "title": "תיקוני זהר י ב",
+   "revisionId": 1098536,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1098536"
+  },
+  {
+   "chapter": 21,
+   "title": "תיקוני זהר יא א",
+   "revisionId": 1098537,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1098537"
+  },
+  {
+   "chapter": 22,
+   "title": "תיקוני זהר יא ב",
+   "revisionId": 369246,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=369246"
+  },
+  {
+   "chapter": 23,
+   "title": "תיקוני זהר יב א",
+   "revisionId": 370650,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=370650"
+  },
+  {
+   "chapter": 24,
+   "title": "תיקוני זהר יב ב",
+   "revisionId": 370651,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=370651"
+  },
+  {
+   "chapter": 25,
+   "title": "תיקוני זהר יג א",
+   "revisionId": 411581,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=411581"
+  },
+  {
+   "chapter": 26,
+   "title": "תיקוני זהר יג ב",
+   "revisionId": 411580,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=411580"
+  },
+  {
+   "chapter": 27,
+   "title": "תיקוני זהר יד א",
+   "revisionId": 411578,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=411578"
+  },
+  {
+   "chapter": 28,
+   "title": "תיקוני זהר יד ב",
+   "revisionId": 411577,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=411577"
+  },
+  {
+   "chapter": 29,
+   "title": "תיקוני זהר טו א",
+   "revisionId": 725123,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=725123"
+  },
+  {
+   "chapter": 30,
+   "title": "תיקוני זהר טו ב",
+   "revisionId": 1137550,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1137550"
+  },
+  {
+   "chapter": 31,
+   "title": "תיקוני זהר טז א",
+   "revisionId": 1137553,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1137553"
+  },
+  {
+   "chapter": 32,
+   "title": "תיקוני זהר טז ב",
+   "revisionId": 1137554,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1137554"
+  },
+  {
+   "chapter": 33,
+   "title": "תיקוני זהר יז א",
+   "revisionId": 370845,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=370845"
+  },
+  {
+   "chapter": 34,
+   "title": "תיקוני זהר יז ב",
+   "revisionId": 1290284,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1290284"
+  },
+  {
+   "chapter": 35,
+   "title": "תיקוני זהר יח א",
+   "revisionId": 1137557,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1137557"
+  },
+  {
+   "chapter": 36,
+   "title": "תיקוני זהר יח ב",
+   "revisionId": 365565,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365565"
+  },
+  {
+   "chapter": 37,
+   "title": "תיקוני זהר יט א",
+   "revisionId": 365566,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365566"
+  },
+  {
+   "chapter": 38,
+   "title": "תיקוני זהר יט ב",
+   "revisionId": 872159,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872159"
+  },
+  {
+   "chapter": 39,
+   "title": "תיקוני זהר כ א",
+   "revisionId": 1137951,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1137951"
+  },
+  {
+   "chapter": 40,
+   "title": "תיקוני זהר כ ב",
+   "revisionId": 1137952,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1137952"
+  },
+  {
+   "chapter": 41,
+   "title": "תיקוני זהר כא א",
+   "revisionId": 1144707,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1144707"
+  },
+  {
+   "chapter": 42,
+   "title": "תיקוני זהר כא ב",
+   "revisionId": 1144708,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1144708"
+  },
+  {
+   "chapter": 43,
+   "title": "תיקוני זהר כב א",
+   "revisionId": 2884790,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2884790"
+  },
+  {
+   "chapter": 44,
+   "title": "תיקוני זהר כב ב",
+   "revisionId": 2984917,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2984917"
+  },
+  {
+   "chapter": 45,
+   "title": "תיקוני זהר כג א",
+   "revisionId": 1144702,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1144702"
+  },
+  {
+   "chapter": 46,
+   "title": "תיקוני זהר כג ב",
+   "revisionId": 1144704,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1144704"
+  },
+  {
+   "chapter": 47,
+   "title": "תיקוני זהר כד א",
+   "revisionId": 1144705,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1144705"
+  },
+  {
+   "chapter": 48,
+   "title": "תיקוני זהר כד ב",
+   "revisionId": 365573,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365573"
+  },
+  {
+   "chapter": 49,
+   "title": "תיקוני זהר כה א",
+   "revisionId": 536911,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=536911"
+  },
+  {
+   "chapter": 50,
+   "title": "תיקוני זהר כה ב",
+   "revisionId": 1168134,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1168134"
+  },
+  {
+   "chapter": 51,
+   "title": "תיקוני זהר כו א",
+   "revisionId": 494200,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=494200"
+  },
+  {
+   "chapter": 52,
+   "title": "תיקוני זהר כו ב",
+   "revisionId": 1291655,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1291655"
+  },
+  {
+   "chapter": 53,
+   "title": "תיקוני זהר כז א",
+   "revisionId": 494201,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=494201"
+  },
+  {
+   "chapter": 54,
+   "title": "תיקוני זהר כז ב",
+   "revisionId": 643159,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=643159"
+  },
+  {
+   "chapter": 55,
+   "title": "תיקוני זהר כח א",
+   "revisionId": 872163,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872163"
+  },
+  {
+   "chapter": 56,
+   "title": "תיקוני זהר כח ב",
+   "revisionId": 643181,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=643181"
+  },
+  {
+   "chapter": 57,
+   "title": "תיקוני זהר כט א",
+   "revisionId": 362802,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=362802"
+  },
+  {
+   "chapter": 58,
+   "title": "תיקוני זהר כט ב",
+   "revisionId": 643160,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=643160"
+  },
+  {
+   "chapter": 59,
+   "title": "תיקוני זהר ל א",
+   "revisionId": 872164,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872164"
+  },
+  {
+   "chapter": 60,
+   "title": "תיקוני זהר ל ב",
+   "revisionId": 1168844,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1168844"
+  },
+  {
+   "chapter": 61,
+   "title": "תיקוני זהר לא א",
+   "revisionId": 872165,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872165"
+  },
+  {
+   "chapter": 62,
+   "title": "תיקוני זהר לא ב",
+   "revisionId": 1169198,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1169198"
+  },
+  {
+   "chapter": 63,
+   "title": "תיקוני זהר לב א",
+   "revisionId": 350599,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=350599"
+  },
+  {
+   "chapter": 64,
+   "title": "תיקוני זהר לב ב",
+   "revisionId": 643176,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=643176"
+  },
+  {
+   "chapter": 65,
+   "title": "תיקוני זהר לג א",
+   "revisionId": 761640,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=761640"
+  },
+  {
+   "chapter": 66,
+   "title": "תיקוני זהר לג ב",
+   "revisionId": 761645,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=761645"
+  },
+  {
+   "chapter": 67,
+   "title": "תיקוני זהר לד א",
+   "revisionId": 611591,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=611591"
+  },
+  {
+   "chapter": 68,
+   "title": "תיקוני זהר לד ב",
+   "revisionId": 782736,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=782736"
+  },
+  {
+   "chapter": 69,
+   "title": "תיקוני זהר לה א",
+   "revisionId": 1082690,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1082690"
+  },
+  {
+   "chapter": 70,
+   "title": "תיקוני זהר לה ב",
+   "revisionId": 372113,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=372113"
+  },
+  {
+   "chapter": 71,
+   "title": "תיקוני זהר לו א",
+   "revisionId": 365467,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365467"
+  },
+  {
+   "chapter": 72,
+   "title": "תיקוני זהר לו ב",
+   "revisionId": 725097,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=725097"
+  },
+  {
+   "chapter": 73,
+   "title": "תיקוני זהר לז א",
+   "revisionId": 872168,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872168"
+  },
+  {
+   "chapter": 74,
+   "title": "תיקוני זהר לז ב",
+   "revisionId": 643114,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=643114"
+  },
+  {
+   "chapter": 75,
+   "title": "תיקוני זהר לח א",
+   "revisionId": 339958,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=339958"
+  },
+  {
+   "chapter": 76,
+   "title": "תיקוני זהר לח ב",
+   "revisionId": 339960,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=339960"
+  },
+  {
+   "chapter": 77,
+   "title": "תיקוני זהר לט א",
+   "revisionId": 872169,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872169"
+  },
+  {
+   "chapter": 78,
+   "title": "תיקוני זהר לט ב",
+   "revisionId": 494219,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=494219"
+  },
+  {
+   "chapter": 79,
+   "title": "תיקוני זהר מ א",
+   "revisionId": 724143,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=724143"
+  },
+  {
+   "chapter": 80,
+   "title": "תיקוני זהר מ ב",
+   "revisionId": 725099,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=725099"
+  },
+  {
+   "chapter": 81,
+   "title": "תיקוני זהר מא א",
+   "revisionId": 725101,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=725101"
+  },
+  {
+   "chapter": 82,
+   "title": "תיקוני זהר מא ב",
+   "revisionId": 364856,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=364856"
+  },
+  {
+   "chapter": 83,
+   "title": "תיקוני זהר מב א",
+   "revisionId": 872170,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872170"
+  },
+  {
+   "chapter": 84,
+   "title": "תיקוני זהר מב ב",
+   "revisionId": 1059089,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1059089"
+  },
+  {
+   "chapter": 85,
+   "title": "תיקוני זהר מג א",
+   "revisionId": 872171,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872171"
+  },
+  {
+   "chapter": 86,
+   "title": "תיקוני זהר מג ב",
+   "revisionId": 365161,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365161"
+  },
+  {
+   "chapter": 87,
+   "title": "תיקוני זהר מד א",
+   "revisionId": 872172,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872172"
+  },
+  {
+   "chapter": 88,
+   "title": "תיקוני זהר מד ב",
+   "revisionId": 757581,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=757581"
+  },
+  {
+   "chapter": 89,
+   "title": "תיקוני זהר מה א",
+   "revisionId": 757583,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=757583"
+  },
+  {
+   "chapter": 90,
+   "title": "תיקוני זהר מה ב",
+   "revisionId": 872116,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872116"
+  },
+  {
+   "chapter": 91,
+   "title": "תיקוני זהר מו א",
+   "revisionId": 757585,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=757585"
+  },
+  {
+   "chapter": 92,
+   "title": "תיקוני זהר מו ב",
+   "revisionId": 874151,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=874151"
+  },
+  {
+   "chapter": 93,
+   "title": "תיקוני זהר מז א",
+   "revisionId": 1290437,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1290437"
+  },
+  {
+   "chapter": 94,
+   "title": "תיקוני זהר מז ב",
+   "revisionId": 874153,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=874153"
+  },
+  {
+   "chapter": 95,
+   "title": "תיקוני זהר מח א",
+   "revisionId": 2842276,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2842276"
+  },
+  {
+   "chapter": 96,
+   "title": "תיקוני זהר מח ב",
+   "revisionId": 369242,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=369242"
+  },
+  {
+   "chapter": 97,
+   "title": "תיקוני זהר מט א",
+   "revisionId": 874154,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=874154"
+  },
+  {
+   "chapter": 98,
+   "title": "תיקוני זהר מט ב",
+   "revisionId": 874155,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=874155"
+  },
+  {
+   "chapter": 99,
+   "title": "תיקוני זהר נ א",
+   "revisionId": 874156,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=874156"
+  },
+  {
+   "chapter": 100,
+   "title": "תיקוני זהר נ ב",
+   "revisionId": 874157,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=874157"
+  },
+  {
+   "chapter": 101,
+   "title": "תיקוני זהר נא א",
+   "revisionId": 874158,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=874158"
+  },
+  {
+   "chapter": 102,
+   "title": "תיקוני זהר נא ב",
+   "revisionId": 874159,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=874159"
+  },
+  {
+   "chapter": 103,
+   "title": "תיקוני זהר נב א",
+   "revisionId": 516659,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=516659"
+  },
+  {
+   "chapter": 104,
+   "title": "תיקוני זהר נב ב",
+   "revisionId": 872121,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872121"
+  },
+  {
+   "chapter": 105,
+   "title": "תיקוני זהר נג א",
+   "revisionId": 725043,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=725043"
+  },
+  {
+   "chapter": 106,
+   "title": "תיקוני זהר נג ב",
+   "revisionId": 643184,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=643184"
+  },
+  {
+   "chapter": 107,
+   "title": "תיקוני זהר נד א",
+   "revisionId": 345187,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=345187"
+  },
+  {
+   "chapter": 108,
+   "title": "תיקוני זהר נד ב",
+   "revisionId": 1076353,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1076353"
+  },
+  {
+   "chapter": 109,
+   "title": "תיקוני זהר נה א",
+   "revisionId": 1076354,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1076354"
+  },
+  {
+   "chapter": 110,
+   "title": "תיקוני זהר נה ב",
+   "revisionId": 871969,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=871969"
+  },
+  {
+   "chapter": 111,
+   "title": "תיקוני זהר נו א",
+   "revisionId": 871971,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=871971"
+  },
+  {
+   "chapter": 112,
+   "title": "תיקוני זהר נו ב",
+   "revisionId": 871973,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=871973"
+  },
+  {
+   "chapter": 113,
+   "title": "תיקוני זהר נז א",
+   "revisionId": 871977,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=871977"
+  },
+  {
+   "chapter": 114,
+   "title": "תיקוני זהר נז ב",
+   "revisionId": 1076355,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1076355"
+  },
+  {
+   "chapter": 115,
+   "title": "תיקוני זהר נח א",
+   "revisionId": 1388188,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1388188"
+  },
+  {
+   "chapter": 116,
+   "title": "תיקוני זהר נח ב",
+   "revisionId": 871978,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=871978"
+  },
+  {
+   "chapter": 117,
+   "title": "תיקוני זהר נט א",
+   "revisionId": 1076356,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1076356"
+  },
+  {
+   "chapter": 118,
+   "title": "תיקוני זהר נט ב",
+   "revisionId": 420347,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=420347"
+  },
+  {
+   "chapter": 119,
+   "title": "תיקוני זהר ס א",
+   "revisionId": 1076357,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1076357"
+  },
+  {
+   "chapter": 120,
+   "title": "תיקוני זהר ס ב",
+   "revisionId": 650264,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=650264"
+  },
+  {
+   "chapter": 121,
+   "title": "תיקוני זהר סא א",
+   "revisionId": 2828271,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2828271"
+  },
+  {
+   "chapter": 122,
+   "title": "תיקוני זהר סא ב",
+   "revisionId": 1295664,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1295664"
+  },
+  {
+   "chapter": 123,
+   "title": "תיקוני זהר סב א",
+   "revisionId": 1394048,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1394048"
+  },
+  {
+   "chapter": 124,
+   "title": "תיקוני זהר סב ב",
+   "revisionId": 719140,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=719140"
+  },
+  {
+   "chapter": 125,
+   "title": "תיקוני זהר סג א",
+   "revisionId": 1394889,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1394889"
+  },
+  {
+   "chapter": 126,
+   "title": "תיקוני זהר סג ב",
+   "revisionId": 757586,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=757586"
+  },
+  {
+   "chapter": 127,
+   "title": "תיקוני זהר סד א",
+   "revisionId": 342727,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=342727"
+  },
+  {
+   "chapter": 128,
+   "title": "תיקוני זהר סד ב",
+   "revisionId": 872124,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872124"
+  },
+  {
+   "chapter": 129,
+   "title": "תיקוני זהר סה א",
+   "revisionId": 872125,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872125"
+  },
+  {
+   "chapter": 130,
+   "title": "תיקוני זהר סה ב",
+   "revisionId": 872126,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872126"
+  },
+  {
+   "chapter": 131,
+   "title": "תיקוני זהר סו א",
+   "revisionId": 872127,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872127"
+  },
+  {
+   "chapter": 132,
+   "title": "תיקוני זהר סו ב",
+   "revisionId": 647204,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=647204"
+  },
+  {
+   "chapter": 133,
+   "title": "תיקוני זהר סז א",
+   "revisionId": 643161,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=643161"
+  },
+  {
+   "chapter": 134,
+   "title": "תיקוני זהר סז ב",
+   "revisionId": 643180,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=643180"
+  },
+  {
+   "chapter": 135,
+   "title": "תיקוני זהר סח א",
+   "revisionId": 370854,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=370854"
+  },
+  {
+   "chapter": 136,
+   "title": "תיקוני זהר סח ב",
+   "revisionId": 370855,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=370855"
+  },
+  {
+   "chapter": 137,
+   "title": "תיקוני זהר סט א",
+   "revisionId": 871968,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=871968"
+  },
+  {
+   "chapter": 138,
+   "title": "תיקוני זהר סט ב",
+   "revisionId": 725054,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=725054"
+  },
+  {
+   "chapter": 139,
+   "title": "תיקוני זהר ע א",
+   "revisionId": 725053,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=725053"
+  },
+  {
+   "chapter": 140,
+   "title": "תיקוני זהר ע ב",
+   "revisionId": 725052,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=725052"
+  },
+  {
+   "chapter": 141,
+   "title": "תיקוני זהר עא א",
+   "revisionId": 365168,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365168"
+  },
+  {
+   "chapter": 142,
+   "title": "תיקוני זהר עא ב",
+   "revisionId": 364342,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=364342"
+  },
+  {
+   "chapter": 143,
+   "title": "תיקוני זהר עב א",
+   "revisionId": 397162,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=397162"
+  },
+  {
+   "chapter": 144,
+   "title": "תיקוני זהר עב ב",
+   "revisionId": 365169,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365169"
+  },
+  {
+   "chapter": 145,
+   "title": "תיקוני זהר עג א",
+   "revisionId": 872129,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872129"
+  },
+  {
+   "chapter": 146,
+   "title": "תיקוני זהר עג ב",
+   "revisionId": 385262,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=385262"
+  },
+  {
+   "chapter": 147,
+   "title": "תיקוני זהר עד א",
+   "revisionId": 725044,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=725044"
+  },
+  {
+   "chapter": 148,
+   "title": "תיקוני זהר עד ב",
+   "revisionId": 1076358,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1076358"
+  },
+  {
+   "chapter": 149,
+   "title": "תיקוני זהר עה א",
+   "revisionId": 725049,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=725049"
+  },
+  {
+   "chapter": 150,
+   "title": "תיקוני זהר עה ב",
+   "revisionId": 725056,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=725056"
+  },
+  {
+   "chapter": 151,
+   "title": "תיקוני זהר עו א",
+   "revisionId": 725057,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=725057"
+  },
+  {
+   "chapter": 152,
+   "title": "תיקוני זהר עו ב",
+   "revisionId": 725058,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=725058"
+  },
+  {
+   "chapter": 153,
+   "title": "תיקוני זהר עז א",
+   "revisionId": 758954,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=758954"
+  },
+  {
+   "chapter": 154,
+   "title": "תיקוני זהר עז ב",
+   "revisionId": 362792,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=362792"
+  },
+  {
+   "chapter": 155,
+   "title": "תיקוני זהר עח א",
+   "revisionId": 813274,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=813274"
+  },
+  {
+   "chapter": 156,
+   "title": "תיקוני זהר עח ב",
+   "revisionId": 813275,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=813275"
+  },
+  {
+   "chapter": 157,
+   "title": "תיקוני זהר עט א",
+   "revisionId": 813276,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=813276"
+  },
+  {
+   "chapter": 158,
+   "title": "תיקוני זהר עט ב",
+   "revisionId": 872131,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872131"
+  },
+  {
+   "chapter": 159,
+   "title": "תיקוני זהר פ א",
+   "revisionId": 761647,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=761647"
+  },
+  {
+   "chapter": 160,
+   "title": "תיקוני זהר פ ב",
+   "revisionId": 761646,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=761646"
+  },
+  {
+   "chapter": 161,
+   "title": "תיקוני זהר פא א",
+   "revisionId": 365158,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365158"
+  },
+  {
+   "chapter": 162,
+   "title": "תיקוני זהר פא ב",
+   "revisionId": 872132,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872132"
+  },
+  {
+   "chapter": 163,
+   "title": "תיקוני זהר פב א",
+   "revisionId": 725059,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=725059"
+  },
+  {
+   "chapter": 164,
+   "title": "תיקוני זהר פב ב",
+   "revisionId": 341033,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=341033"
+  },
+  {
+   "chapter": 165,
+   "title": "תיקוני זהר פג א",
+   "revisionId": 872096,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872096"
+  },
+  {
+   "chapter": 166,
+   "title": "תיקוני זהר פג ב",
+   "revisionId": 354112,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=354112"
+  },
+  {
+   "chapter": 167,
+   "title": "תיקוני זהר פד א",
+   "revisionId": 418420,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=418420"
+  },
+  {
+   "chapter": 168,
+   "title": "תיקוני זהר פד ב",
+   "revisionId": 872111,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872111"
+  },
+  {
+   "chapter": 169,
+   "title": "תיקוני זהר פה א",
+   "revisionId": 965300,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=965300"
+  },
+  {
+   "chapter": 170,
+   "title": "תיקוני זהר פה ב",
+   "revisionId": 872110,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872110"
+  },
+  {
+   "chapter": 171,
+   "title": "תיקוני זהר פו א",
+   "revisionId": 941110,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=941110"
+  },
+  {
+   "chapter": 172,
+   "title": "תיקוני זהר פו ב",
+   "revisionId": 761650,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=761650"
+  },
+  {
+   "chapter": 173,
+   "title": "תיקוני זהר פז א",
+   "revisionId": 872098,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872098"
+  },
+  {
+   "chapter": 174,
+   "title": "תיקוני זהר פז ב",
+   "revisionId": 365894,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365894"
+  },
+  {
+   "chapter": 175,
+   "title": "תיקוני זהר פח א",
+   "revisionId": 872099,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872099"
+  },
+  {
+   "chapter": 176,
+   "title": "תיקוני זהר פח ב",
+   "revisionId": 872134,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872134"
+  },
+  {
+   "chapter": 177,
+   "title": "תיקוני זהר פט א",
+   "revisionId": 872100,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872100"
+  },
+  {
+   "chapter": 178,
+   "title": "תיקוני זהר פט ב",
+   "revisionId": 366970,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=366970"
+  },
+  {
+   "chapter": 179,
+   "title": "תיקוני זהר צ א",
+   "revisionId": 366972,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=366972"
+  },
+  {
+   "chapter": 180,
+   "title": "תיקוני זהר צ ב",
+   "revisionId": 366968,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=366968"
+  },
+  {
+   "chapter": 181,
+   "title": "תיקוני זהר צא א",
+   "revisionId": 872101,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872101"
+  },
+  {
+   "chapter": 182,
+   "title": "תיקוני זהר צא ב",
+   "revisionId": 1102299,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1102299"
+  },
+  {
+   "chapter": 183,
+   "title": "תיקוני זהר צב א",
+   "revisionId": 839997,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=839997"
+  },
+  {
+   "chapter": 184,
+   "title": "תיקוני זהר צב ב",
+   "revisionId": 761652,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=761652"
+  },
+  {
+   "chapter": 185,
+   "title": "תיקוני זהר צג א",
+   "revisionId": 1076359,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1076359"
+  },
+  {
+   "chapter": 186,
+   "title": "תיקוני זהר צג ב",
+   "revisionId": 872107,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872107"
+  },
+  {
+   "chapter": 187,
+   "title": "תיקוני זהר צד א",
+   "revisionId": 872135,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872135"
+  },
+  {
+   "chapter": 188,
+   "title": "תיקוני זהר צד ב",
+   "revisionId": 872136,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872136"
+  },
+  {
+   "chapter": 189,
+   "title": "תיקוני זהר צה א",
+   "revisionId": 872137,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872137"
+  },
+  {
+   "chapter": 190,
+   "title": "תיקוני זהר צה ב",
+   "revisionId": 872105,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872105"
+  },
+  {
+   "chapter": 191,
+   "title": "תיקוני זהר צו א",
+   "revisionId": 872138,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872138"
+  },
+  {
+   "chapter": 192,
+   "title": "תיקוני זהר צו ב",
+   "revisionId": 872095,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872095"
+  },
+  {
+   "chapter": 193,
+   "title": "תיקוני זהר צז א",
+   "revisionId": 872021,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872021"
+  },
+  {
+   "chapter": 194,
+   "title": "תיקוני זהר צז ב",
+   "revisionId": 872139,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872139"
+  },
+  {
+   "chapter": 195,
+   "title": "תיקוני זהר צח א",
+   "revisionId": 872042,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872042"
+  },
+  {
+   "chapter": 196,
+   "title": "תיקוני זהר צח ב",
+   "revisionId": 872024,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872024"
+  },
+  {
+   "chapter": 197,
+   "title": "תיקוני זהר צט א",
+   "revisionId": 2833867,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2833867"
+  },
+  {
+   "chapter": 198,
+   "title": "תיקוני זהר צט ב",
+   "revisionId": 872025,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872025"
+  },
+  {
+   "chapter": 199,
+   "title": "תיקוני זהר ק א",
+   "revisionId": 872041,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872041"
+  },
+  {
+   "chapter": 200,
+   "title": "תיקוני זהר ק ב",
+   "revisionId": 2984918,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2984918"
+  },
+  {
+   "chapter": 201,
+   "title": "תיקוני זהר קא א",
+   "revisionId": 872028,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872028"
+  },
+  {
+   "chapter": 202,
+   "title": "תיקוני זהר קא ב",
+   "revisionId": 347183,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=347183"
+  },
+  {
+   "chapter": 203,
+   "title": "תיקוני זהר קב א",
+   "revisionId": 872029,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872029"
+  },
+  {
+   "chapter": 204,
+   "title": "תיקוני זהר קב ב",
+   "revisionId": 361671,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=361671"
+  },
+  {
+   "chapter": 205,
+   "title": "תיקוני זהר קג א",
+   "revisionId": 1290777,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1290777"
+  },
+  {
+   "chapter": 206,
+   "title": "תיקוני זהר קג ב",
+   "revisionId": 872030,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872030"
+  },
+  {
+   "chapter": 207,
+   "title": "תיקוני זהר קד א",
+   "revisionId": 872031,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872031"
+  },
+  {
+   "chapter": 208,
+   "title": "תיקוני זהר קד ב",
+   "revisionId": 872039,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872039"
+  },
+  {
+   "chapter": 209,
+   "title": "תיקוני זהר קה א",
+   "revisionId": 872038,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872038"
+  },
+  {
+   "chapter": 210,
+   "title": "תיקוני זהר קה ב",
+   "revisionId": 725060,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=725060"
+  },
+  {
+   "chapter": 211,
+   "title": "תיקוני זהר קו א",
+   "revisionId": 872036,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872036"
+  },
+  {
+   "chapter": 212,
+   "title": "תיקוני זהר קו ב",
+   "revisionId": 872043,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872043"
+  },
+  {
+   "chapter": 213,
+   "title": "תיקוני זהר קז א",
+   "revisionId": 872113,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872113"
+  },
+  {
+   "chapter": 214,
+   "title": "תיקוני זהר קז ב",
+   "revisionId": 872140,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872140"
+  },
+  {
+   "chapter": 215,
+   "title": "תיקוני זהר קח א",
+   "revisionId": 385250,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=385250"
+  },
+  {
+   "chapter": 216,
+   "title": "תיקוני זהר קח ב",
+   "revisionId": 385249,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=385249"
+  },
+  {
+   "chapter": 217,
+   "title": "תיקוני זהר קט א",
+   "revisionId": 1419716,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1419716"
+  },
+  {
+   "chapter": 218,
+   "title": "תיקוני זהר קט ב",
+   "revisionId": 354403,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=354403"
+  },
+  {
+   "chapter": 219,
+   "title": "תיקוני זהר קי א",
+   "revisionId": 347925,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=347925"
+  },
+  {
+   "chapter": 220,
+   "title": "תיקוני זהר קי ב",
+   "revisionId": 354399,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=354399"
+  },
+  {
+   "chapter": 221,
+   "title": "תיקוני זהר קיא א",
+   "revisionId": 354401,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=354401"
+  },
+  {
+   "chapter": 222,
+   "title": "תיקוני זהר קיא ב",
+   "revisionId": 354398,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=354398"
+  },
+  {
+   "chapter": 223,
+   "title": "תיקוני זהר קיב א",
+   "revisionId": 370852,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=370852"
+  },
+  {
+   "chapter": 224,
+   "title": "תיקוני זהר קיב ב",
+   "revisionId": 354396,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=354396"
+  },
+  {
+   "chapter": 225,
+   "title": "תיקוני זהר קיג א",
+   "revisionId": 354395,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=354395"
+  },
+  {
+   "chapter": 226,
+   "title": "תיקוני זהר קיג ב",
+   "revisionId": 354393,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=354393"
+  },
+  {
+   "chapter": 227,
+   "title": "תיקוני זהר קיד א",
+   "revisionId": 354392,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=354392"
+  },
+  {
+   "chapter": 228,
+   "title": "תיקוני זהר קיד ב",
+   "revisionId": 354390,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=354390"
+  },
+  {
+   "chapter": 229,
+   "title": "תיקוני זהר קטו א",
+   "revisionId": 872064,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872064"
+  },
+  {
+   "chapter": 230,
+   "title": "תיקוני זהר קטו ב",
+   "revisionId": 1075789,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1075789"
+  },
+  {
+   "chapter": 231,
+   "title": "תיקוני זהר קטז א",
+   "revisionId": 349563,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=349563"
+  },
+  {
+   "chapter": 232,
+   "title": "תיקוני זהר קטז ב",
+   "revisionId": 349185,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=349185"
+  },
+  {
+   "chapter": 233,
+   "title": "תיקוני זהר קיז א",
+   "revisionId": 872065,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872065"
+  },
+  {
+   "chapter": 234,
+   "title": "תיקוני זהר קיז ב",
+   "revisionId": 872045,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872045"
+  },
+  {
+   "chapter": 235,
+   "title": "תיקוני זהר קיח א",
+   "revisionId": 872066,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872066"
+  },
+  {
+   "chapter": 236,
+   "title": "תיקוני זהר קיח ב",
+   "revisionId": 362110,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=362110"
+  },
+  {
+   "chapter": 237,
+   "title": "תיקוני זהר קיט א",
+   "revisionId": 872067,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872067"
+  },
+  {
+   "chapter": 238,
+   "title": "תיקוני זהר קיט ב",
+   "revisionId": 349610,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=349610"
+  },
+  {
+   "chapter": 239,
+   "title": "תיקוני זהר קכ א",
+   "revisionId": 899673,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=899673"
+  },
+  {
+   "chapter": 240,
+   "title": "תיקוני זהר קכ ב",
+   "revisionId": 872143,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872143"
+  },
+  {
+   "chapter": 241,
+   "title": "תיקוני זהר קכא א",
+   "revisionId": 872145,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872145"
+  },
+  {
+   "chapter": 242,
+   "title": "תיקוני זהר קכא ב",
+   "revisionId": 872146,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872146"
+  },
+  {
+   "chapter": 243,
+   "title": "תיקוני זהר קכב א",
+   "revisionId": 872070,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872070"
+  },
+  {
+   "chapter": 244,
+   "title": "תיקוני זהר קכב ב",
+   "revisionId": 872148,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872148"
+  },
+  {
+   "chapter": 245,
+   "title": "תיקוני זהר קכג א",
+   "revisionId": 872071,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872071"
+  },
+  {
+   "chapter": 246,
+   "title": "תיקוני זהר קכג ב",
+   "revisionId": 872149,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872149"
+  },
+  {
+   "chapter": 247,
+   "title": "תיקוני זהר קכד א",
+   "revisionId": 872072,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872072"
+  },
+  {
+   "chapter": 248,
+   "title": "תיקוני זהר קכד ב",
+   "revisionId": 872150,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872150"
+  },
+  {
+   "chapter": 249,
+   "title": "תיקוני זהר קכה א",
+   "revisionId": 872073,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872073"
+  },
+  {
+   "chapter": 250,
+   "title": "תיקוני זהר קכה ב",
+   "revisionId": 872051,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872051"
+  },
+  {
+   "chapter": 251,
+   "title": "תיקוני זהר קכו א",
+   "revisionId": 761642,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=761642"
+  },
+  {
+   "chapter": 252,
+   "title": "תיקוני זהר קכו ב",
+   "revisionId": 761644,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=761644"
+  },
+  {
+   "chapter": 253,
+   "title": "תיקוני זהר קכז א",
+   "revisionId": 872074,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872074"
+  },
+  {
+   "chapter": 254,
+   "title": "תיקוני זהר קכז ב",
+   "revisionId": 872052,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872052"
+  },
+  {
+   "chapter": 255,
+   "title": "תיקוני זהר קכח א",
+   "revisionId": 1076360,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1076360"
+  },
+  {
+   "chapter": 256,
+   "title": "תיקוני זהר קכח ב",
+   "revisionId": 1420043,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1420043"
+  },
+  {
+   "chapter": 257,
+   "title": "תיקוני זהר קכט א",
+   "revisionId": 872076,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872076"
+  },
+  {
+   "chapter": 258,
+   "title": "תיקוני זהר קכט ב",
+   "revisionId": 872152,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872152"
+  },
+  {
+   "chapter": 259,
+   "title": "תיקוני זהר קל א",
+   "revisionId": 350601,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=350601"
+  },
+  {
+   "chapter": 260,
+   "title": "תיקוני זהר קל ב",
+   "revisionId": 872153,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872153"
+  },
+  {
+   "chapter": 261,
+   "title": "תיקוני זהר קלא א",
+   "revisionId": 872077,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872077"
+  },
+  {
+   "chapter": 262,
+   "title": "תיקוני זהר קלא ב",
+   "revisionId": 872086,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872086"
+  },
+  {
+   "chapter": 263,
+   "title": "תיקוני זהר קלב א",
+   "revisionId": 872078,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872078"
+  },
+  {
+   "chapter": 264,
+   "title": "תיקוני זהר קלב ב",
+   "revisionId": 872087,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872087"
+  },
+  {
+   "chapter": 265,
+   "title": "תיקוני זהר קלג א",
+   "revisionId": 1271984,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1271984"
+  },
+  {
+   "chapter": 266,
+   "title": "תיקוני זהר קלג ב",
+   "revisionId": 1271985,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1271985"
+  },
+  {
+   "chapter": 267,
+   "title": "תיקוני זהר קלד א",
+   "revisionId": 365440,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365440"
+  },
+  {
+   "chapter": 268,
+   "title": "תיקוני זהר קלד ב",
+   "revisionId": 365426,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365426"
+  },
+  {
+   "chapter": 269,
+   "title": "תיקוני זהר קלה א",
+   "revisionId": 339948,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=339948"
+  },
+  {
+   "chapter": 270,
+   "title": "תיקוני זהר קלה ב",
+   "revisionId": 923099,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=923099"
+  },
+  {
+   "chapter": 271,
+   "title": "תיקוני זהר קלו א",
+   "revisionId": 339952,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=339952"
+  },
+  {
+   "chapter": 272,
+   "title": "תיקוני זהר קלו ב",
+   "revisionId": 339953,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=339953"
+  },
+  {
+   "chapter": 273,
+   "title": "תיקוני זהר קלז א",
+   "revisionId": 339954,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=339954"
+  },
+  {
+   "chapter": 274,
+   "title": "תיקוני זהר קלז ב",
+   "revisionId": 386782,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=386782"
+  },
+  {
+   "chapter": 275,
+   "title": "תיקוני זהר קלח א",
+   "revisionId": 339957,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=339957"
+  },
+  {
+   "chapter": 276,
+   "title": "תיקוני זהר קלח ב",
+   "revisionId": 872057,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872057"
+  },
+  {
+   "chapter": 277,
+   "title": "תיקוני זהר קלט א",
+   "revisionId": 872088,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872088"
+  },
+  {
+   "chapter": 278,
+   "title": "תיקוני זהר קלט ב",
+   "revisionId": 872089,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872089"
+  },
+  {
+   "chapter": 279,
+   "title": "תיקוני זהר קמ א",
+   "revisionId": 872090,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872090"
+  },
+  {
+   "chapter": 280,
+   "title": "תיקוני זהר קמ ב",
+   "revisionId": 872060,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872060"
+  },
+  {
+   "chapter": 281,
+   "title": "תיקוני זהר קמא א",
+   "revisionId": 872091,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872091"
+  },
+  {
+   "chapter": 282,
+   "title": "תיקוני זהר קמא ב",
+   "revisionId": 872092,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872092"
+  },
+  {
+   "chapter": 283,
+   "title": "תיקוני זהר קמב א",
+   "revisionId": 339962,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=339962"
+  },
+  {
+   "chapter": 284,
+   "title": "תיקוני זהר קמב ב",
+   "revisionId": 494505,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=494505"
+  },
+  {
+   "chapter": 285,
+   "title": "תיקוני זהר קמג א",
+   "revisionId": 370856,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=370856"
+  },
+  {
+   "chapter": 286,
+   "title": "תיקוני זהר קמג ב",
+   "revisionId": 370857,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=370857"
+  },
+  {
+   "chapter": 287,
+   "title": "תיקוני זהר קמד א",
+   "revisionId": 1076361,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1076361"
+  },
+  {
+   "chapter": 288,
+   "title": "תיקוני זהר קמד ב",
+   "revisionId": 1076362,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1076362"
+  },
+  {
+   "chapter": 289,
+   "title": "תיקוני זהר קמה א",
+   "revisionId": 339896,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=339896"
+  },
+  {
+   "chapter": 290,
+   "title": "תיקוני זהר קמה ב",
+   "revisionId": 339900,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=339900"
+  },
+  {
+   "chapter": 291,
+   "title": "תיקוני זהר קמו א",
+   "revisionId": 1076363,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1076363"
+  },
+  {
+   "chapter": 292,
+   "title": "תיקוני זהר קמו ב",
+   "revisionId": 872094,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872094"
+  },
+  {
+   "chapter": 293,
+   "title": "תיקוני זהר קמז א",
+   "revisionId": 872085,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872085"
+  },
+  {
+   "chapter": 294,
+   "title": "תיקוני זהר קמז ב",
+   "revisionId": 872063,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872063"
+  },
+  {
+   "chapter": 295,
+   "title": "תיקוני זהר קמח א",
+   "revisionId": 872081,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=872081"
+  }
+ ],
+ "emptyPassages": [
+  "16:1",
+  "73:20",
+  "73:21",
+  "73:22",
+  "73:23",
+  "74:1",
+  "74:2",
+  "74:3",
+  "74:4",
+  "74:5",
+  "74:6",
+  "74:7",
+  "74:8",
+  "74:9",
+  "74:10",
+  "77:5",
+  "82:18",
+  "108:16",
+  "108:17",
+  "109:1",
+  "109:2",
+  "109:3",
+  "109:4",
+  "109:5",
+  "109:6",
+  "109:7",
+  "176:2",
+  "176:3",
+  "205:4",
+  "218:2",
+  "223:4",
+  "255:7",
+  "256:1",
+  "275:2",
+  "286:4"
+ ],
+ "changes": "Page markup, headings and notes removed; text divided into Amudi passages; words unchanged. Vowel points removed. Passages missing at the source are left blank.",
+ "builtAt": "2026-12-10"
+}

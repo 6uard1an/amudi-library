@@ -1,0 +1,23 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Torat Emet 363",
+  "versionSource": "http://www.toratemetfreeware.com/index.html?downloads",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "כסף משנה/הלכות ממרים",
+   "revisionId": 2766934,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2766934",
+   "textSha256": "38695d2cddfbdd33015fa207bcb84d883a8071e7bc45108091b18c7d2d7bd21f"
+  }
+ ],
+ "passages": 134,
+ "filledFromWikisource": 133,
+ "emptyPassages": 1,
+ "builtAt": "2026-11-27"
+}

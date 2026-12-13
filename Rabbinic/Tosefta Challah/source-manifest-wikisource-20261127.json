@@ -1,0 +1,29 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Tosefta Challah",
+  "versionSource": "http://www.mechon-mamre.org/b/f/f19.htm",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "תוספתא/חלה/א",
+   "revisionId": 579490,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=579490",
+   "textSha256": "803a482264ed867ba159863294510d16bb5f79dd62c9e8c0319628256ca1eb30"
+  },
+  {
+   "title": "תוספתא/חלה/ב",
+   "revisionId": 579494,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=579494",
+   "textSha256": "5cef679b138da2b132a197ceaf322357cd396de29991922567112442abf90bb6"
+  }
+ ],
+ "passages": 22,
+ "filledFromWikisource": 22,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

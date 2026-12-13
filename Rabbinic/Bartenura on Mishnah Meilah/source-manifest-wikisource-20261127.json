@@ -1,0 +1,59 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על מעילה א",
+   "revisionId": 1429236,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429236",
+   "textSha256": "dc6fa2d75fc35d924e1141ef230059a30efd8474477419c3b44a7ddb7fddfd65"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על מעילה ב",
+   "revisionId": 1429241,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429241",
+   "textSha256": "ff428b91d0d7ed870eb4bdbc1843f35f46417ee0dcc70f7574864730a151b4b7"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על מעילה ג",
+   "revisionId": 1429246,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429246",
+   "textSha256": "ad320a3fce69d636039256301486ffad9be130ab61cef3d59993fbc8dcb172d6"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על מעילה ד",
+   "revisionId": 1429251,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429251",
+   "textSha256": "4686ec71f889074a97770dc1bcb8f27ae07f072ab544441298679146572db1ca"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על מעילה ה",
+   "revisionId": 1429256,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429256",
+   "textSha256": "d340d378837c259eb2dee793c6ac61a33d19d1ba02fe0fc32b3d3ff2b1f1c9d9"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על מעילה ו",
+   "revisionId": 1429261,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429261",
+   "textSha256": "2b66cb3066030efc95b50c10e248cb432e082042a35fe528c4fdbba49b2eb3f6"
+  }
+ ],
+ "passages": 186,
+ "filledFromWikisource": 186,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

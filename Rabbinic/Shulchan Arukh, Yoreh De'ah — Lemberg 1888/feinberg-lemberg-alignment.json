@@ -1,0 +1,1504 @@
+{
+  "basePath": "Rabbinic/Shulchan Arukh, Yoreh De'ah — Lemberg 1888",
+  "translationPath": "Louis Feinberg 1915 (matched passages)",
+  "sourceReview": "Amudi/data/rights/yoreh-deah-feinberg-charity-20261107/review.json",
+  "englishSource": "https://storage.googleapis.com/sefaria-export/json/Halakhah/Shulchan%20Arukh/Shulchan%20Arukh%2C%20Yoreh%20De%27ah/English/Section%20on%20Charity%2C%20trans.%20Louis%20Feinberg.%20N.Y.%20School%20of%20Philanthropy%2C%201915.json",
+  "englishSourceSha256": "55d3a73eb9d7fb81daeb1528f8fdc29ab30cbea0b58dc750b83cdfc94a9fa470",
+  "providerLicense": "Public Domain",
+  "attribution": "Shulchan Arukh, Yoreh De’ah, Section on Charity, translated by Louis Feinberg; New York School of Philanthropy, 1915; digitized by Sefaria.",
+  "hebrewSource": "https://storage.googleapis.com/sefaria-export/json/Halakhah/Shulchan%20Arukh/Shulchan%20Arukh%2C%20Yoreh%20De%27ah/Hebrew/Torat%20Emet%20Freeware%20Shulchan%20Aruch.json",
+  "hebrewSourceSha256": "ab03d273ca4ae20226ee4c477a640f8e0b702f2b6d57d1a9df742f64d2258e64",
+  "matchingRule": "Same siman and seif; exact normalized Hebrew, heading-only differences, or individually reviewed variants. English follows its source edition; two incomplete translations are explicitly labeled. Not independent translation proofreading.",
+  "mapped": [
+    {
+      "sourceCoordinate": [
+        247,
+        2
+      ],
+      "localCoordinate": [
+        247,
+        2
+      ],
+      "englishSha256": "303f90259b00889b5ef7fb42e4e91f87149b6dba9670538c78e3d8c65e8e400a",
+      "localHebrewSha256": "29743c462e2180fc883b6001eaf1247a78c039034221b0232700fcd36e55e833",
+      "sourceHebrewSha256": "bd93ee628a19925da36164a2b5a73d42d9014849e18e81c8eec745d23424059c"
+    },
+    {
+      "sourceCoordinate": [
+        247,
+        4
+      ],
+      "localCoordinate": [
+        247,
+        4
+      ],
+      "englishSha256": "938e9f9df39e30579a30fe006c882cd3905cc2fad72b61855b9c6e2f3b7859f4",
+      "localHebrewSha256": "4558e8b2f7434e6607dd587f0b9a24249b714257bd44c17f4444a599d7837611",
+      "sourceHebrewSha256": "95c2579754b297d6ff0a7f63ac393c0de9bae1c76b76eb878ff306ea636c9ba3"
+    },
+    {
+      "sourceCoordinate": [
+        248,
+        2
+      ],
+      "localCoordinate": [
+        248,
+        2
+      ],
+      "englishSha256": "decece227ce2273f02779bbfc44b7ad754f4d2d1410cafbeff2c54f49682f00e",
+      "localHebrewSha256": "fc213139d186b18028930256124a2b87f8af4cb7dccc51d0b4de2ad98ee1dfcf",
+      "sourceHebrewSha256": "6562395ec56abafe2bf9318a8a22d83dbf950d3aefeefe489069516fa9731852"
+    },
+    {
+      "sourceCoordinate": [
+        248,
+        3
+      ],
+      "localCoordinate": [
+        248,
+        3
+      ],
+      "englishSha256": "3b37d204bff11e5071dd77eb54e4afd65fbdd80131180b2b7a1f896bb93a3cd4",
+      "localHebrewSha256": "71c88ed17fe067158848463b054775c98d3a4d28f3a9e33c3b48ba14e2b9e289",
+      "sourceHebrewSha256": "1d07da67b4272cbd99b27df4232fbd0d1c04fff6d459493e3b61f572ed23767c"
+    },
+    {
+      "sourceCoordinate": [
+        248,
+        4
+      ],
+      "localCoordinate": [
+        248,
+        4
+      ],
+      "englishSha256": "6df1cd556f9e16ef084dd4b85c481007093de4ff987e6254e78459240062f832",
+      "localHebrewSha256": "dd07d5818ebf8d7fb6804e10c1f922c6534ff52e6384784fb82784179b0db31a",
+      "sourceHebrewSha256": "eac19cdadf3d1f19491bdff1357fae983efa23e23873eef0d962e476445e098d"
+    },
+    {
+      "sourceCoordinate": [
+        248,
+        5
+      ],
+      "localCoordinate": [
+        248,
+        5
+      ],
+      "englishSha256": "bc5c38694df6e15e58dbfb0a5c1f0626811b9c03b90ae4deea6c0ae610544b33",
+      "localHebrewSha256": "86a0e03c7a8081099892561975aaea0d3eff2cbca7b666d9860cb200b13d3bb0",
+      "sourceHebrewSha256": "d2d908ac19628bf1eeb2b7242fcd6eeabbefdf8f436a0388059317d76cbbd367"
+    },
+    {
+      "sourceCoordinate": [
+        248,
+        6
+      ],
+      "localCoordinate": [
+        248,
+        6
+      ],
+      "englishSha256": "1ad2c0c32dbb028f4ac3334da734f364548aa36e3a243da8968b55839fa74758",
+      "localHebrewSha256": "6fd6ff1886156b5c192e5239473b6032f5202c018d1aecd364de8171658c0c9f",
+      "sourceHebrewSha256": "dabc6dd86978d43e83709305247187036541bb41c629405f91938791c2bb54b5"
+    },
+    {
+      "sourceCoordinate": [
+        248,
+        7
+      ],
+      "localCoordinate": [
+        248,
+        7
+      ],
+      "englishSha256": "872e99622b425fdbe8efdf975300cf55dfa257ce2311b18e676a87b613443cae",
+      "localHebrewSha256": "7a8be6529e1ccc2b60d23bea6b39bc11970d32537aae5432e77f320d5b24ad5a",
+      "sourceHebrewSha256": "fae56c0b1df5f56e2df28c47ca9a8c6c423ddc4df9ee046eb30c67e1ab45afee"
+    },
+    {
+      "sourceCoordinate": [
+        248,
+        8
+      ],
+      "localCoordinate": [
+        248,
+        8
+      ],
+      "englishSha256": "c2c80f9c8be3dfdbaf24beb9e1b9388f21355e5bcad807664441c1818266d446",
+      "localHebrewSha256": "554a62ed81581095b52eef4178190f79ced11753cc0959ad4b4e97b83b431e76",
+      "sourceHebrewSha256": "a312d7dcdf883064bce19476b506232cffe0b6bccd24514d656d810a2fc72293"
+    },
+    {
+      "sourceCoordinate": [
+        249,
+        2
+      ],
+      "localCoordinate": [
+        249,
+        2
+      ],
+      "englishSha256": "9b2c5922df2d66576ec04865e93054d4476ba0ffcbe7e9f71e3b6cbdcbc4688c",
+      "localHebrewSha256": "afa1f2bef3d90bb8098bc9a4bcc3552b4141a4e52a7bbde4636a6bdaa1118e05",
+      "sourceHebrewSha256": "56aadcbd9a5d8ab42a7f0e6794a62987b0d692953f3e5303464d894d305e3587"
+    },
+    {
+      "sourceCoordinate": [
+        249,
+        3
+      ],
+      "localCoordinate": [
+        249,
+        3
+      ],
+      "englishSha256": "0aafef27868812b4034b411c2f91e54d9ab49f6a79cef4eb0f7c82b95c336bee",
+      "localHebrewSha256": "e2bd5f3f171bdfb51a838593586c08eff7e60d6b2cb0f57ad23f922eb9b0072b",
+      "sourceHebrewSha256": "3e061d95dc75496f5f728f41baad84949e68e957117e911409b5a7a1186a8912"
+    },
+    {
+      "sourceCoordinate": [
+        249,
+        4
+      ],
+      "localCoordinate": [
+        249,
+        4
+      ],
+      "englishSha256": "f39e2c7ec6fad5c6786e12eaf581f8581c53d67439e3e6ab1e0e3f6e2b19f597",
+      "localHebrewSha256": "e9dd4eaa53de216ce243cced184f27b3eb91987a5416cfbcc160cbfe96b5aba8",
+      "sourceHebrewSha256": "fdfbdba4b8c8fd8a898486c81453bd0dc3e46035c89608afa8eef6a984a59d8d"
+    },
+    {
+      "sourceCoordinate": [
+        249,
+        5
+      ],
+      "localCoordinate": [
+        249,
+        5
+      ],
+      "englishSha256": "39a084ce7d0f767aa964765aeefbfa256623db09f1cd6c5cff67bd207ff2ffb3",
+      "localHebrewSha256": "80ba189a606b8158de4765f47c0635dab814a8bd1303b2b7067ea681027fb739",
+      "sourceHebrewSha256": "5637b0e5c6aa551603fc0c3ca98bede0f5478a3eee27f01560f38296c0689132"
+    },
+    {
+      "sourceCoordinate": [
+        249,
+        6
+      ],
+      "localCoordinate": [
+        249,
+        6
+      ],
+      "englishSha256": "0c7a7cbb10eadac3db1eb0644aee4e807ea234fef7a0057ed0927ef021315837",
+      "localHebrewSha256": "ce00324b2732bb344783ebaa2819ba857b2d51eb2e6fcd27709bbc41179a6d7d",
+      "sourceHebrewSha256": "c2ee3f1348d2083045db2ec07cf63379585a92b4bf313bcb88abe40e51c0dad8"
+    },
+    {
+      "sourceCoordinate": [
+        249,
+        7
+      ],
+      "localCoordinate": [
+        249,
+        7
+      ],
+      "englishSha256": "858397e8d7526d5631a4c12c82f8d11758320a8bba77ac1a08fa8f1b29b3da18",
+      "localHebrewSha256": "d3317d18e9a8b37ed6e3ad99adb4253eb2df9c6bf757cf4e9c891eeb1ec30a8b",
+      "sourceHebrewSha256": "27a7af5c8a61f7526819a9f23d69a8d7f1b0ab540a0504f8d4dafa02c486400c"
+    },
+    {
+      "sourceCoordinate": [
+        249,
+        8
+      ],
+      "localCoordinate": [
+        249,
+        8
+      ],
+      "englishSha256": "711c2518e513758e89f111c5d335f6f5680f1b316e2d0121782e1686a21ac2e5",
+      "localHebrewSha256": "fc3b5988c803a8b1717d0350a10e8af2ac44ffa16324d9c0de3fc1561bc86cce",
+      "sourceHebrewSha256": "5c6a37b58935932bf7496eff978e3b27c3120f78a21d24699bdc2d59ed65fee5"
+    },
+    {
+      "sourceCoordinate": [
+        249,
+        9
+      ],
+      "localCoordinate": [
+        249,
+        9
+      ],
+      "englishSha256": "05e565e3464165c530bbfd42a5b5d8ff33de2884f506d24af432a27c11e1ee9c",
+      "localHebrewSha256": "abaee89a7ab5ef8371ca994a83f5149a711fe21fa7ccb4dd727c17184caaf326",
+      "sourceHebrewSha256": "2298fceadca84b739b5498c1fadf815395f0943a517100e4f461545d959413f6"
+    },
+    {
+      "sourceCoordinate": [
+        249,
+        10
+      ],
+      "localCoordinate": [
+        249,
+        10
+      ],
+      "englishSha256": "41ebaac8fbace3e7f050d75c6eb3430e00cfc54012438e2d157c65a28efcf96f",
+      "localHebrewSha256": "9a1789d12cdf34d19477fa9cd8fa0810fe767df65846a67ddaddc17dff5109a6",
+      "sourceHebrewSha256": "2485d29af446764d7ed19b91aadb11dbf5b4abc5363510f2348bba62793a44f0"
+    },
+    {
+      "sourceCoordinate": [
+        249,
+        11
+      ],
+      "localCoordinate": [
+        249,
+        11
+      ],
+      "englishSha256": "6e75a34e524ac517a019d69602a8694271e504399b6e2445c45e0199e1e32128",
+      "localHebrewSha256": "01202c426766c3b17cf811c710859b4bd22c56524e7227a64d0dd4de8f910274",
+      "sourceHebrewSha256": "1845b4dbd1c979c75440762a3ce984b44594cfa2132339a7027a01c9e544402d"
+    },
+    {
+      "sourceCoordinate": [
+        249,
+        12
+      ],
+      "localCoordinate": [
+        249,
+        12
+      ],
+      "englishSha256": "b327186e9e6e189bcb7253e02875383913230d5556bc100de8c62d8968be4fa4",
+      "localHebrewSha256": "c8d5867ad8553e252eac21fd59de4866d680d0f72f63b54539e0cde38263c134",
+      "sourceHebrewSha256": "d0448b82f9053cd93723a794a59f6504707ec1b946c9740730349626763e11cd"
+    },
+    {
+      "sourceCoordinate": [
+        249,
+        13
+      ],
+      "localCoordinate": [
+        249,
+        13
+      ],
+      "englishSha256": "8b074bf40b8cdf3a70d0a75548a20e2c982b514bbd317d025587dd34cdd389b5",
+      "localHebrewSha256": "9315688f16f4e9f8e2bb0290eaa46497b1d8cc07fdb10237a39ebb9f000c159d",
+      "sourceHebrewSha256": "917346b0759aeba4a149358083d89d8a9cb234881e9e4aea169bd325cf9c86af"
+    },
+    {
+      "sourceCoordinate": [
+        249,
+        14
+      ],
+      "localCoordinate": [
+        249,
+        14
+      ],
+      "englishSha256": "2fc19fe2678599940cb73d5879fb71596d8a5db1e40d5f8a792b6e062d76d002",
+      "localHebrewSha256": "1ad80885afb07ac937fb6132e814c31c941b62fd8f656e5eb07059cea7f11fcd",
+      "sourceHebrewSha256": "e7025018af012e0df797e2fabd1af61d3ea0943d59f263f5730673248cf5f959"
+    },
+    {
+      "sourceCoordinate": [
+        249,
+        15
+      ],
+      "localCoordinate": [
+        249,
+        15
+      ],
+      "englishSha256": "89f4cfbdccb21f6672b484ce64b42c44f94fead56cbbb4e24f89f548a96a79cf",
+      "localHebrewSha256": "a844eac681f699bb20e82a43ee8ab387bb5f10b0774dc6995e96905d0ca86f0c",
+      "sourceHebrewSha256": "db94b0af9bc1d8feeeb123f5ebc88c499119d061bdf15254e921878d5d0a0897"
+    },
+    {
+      "sourceCoordinate": [
+        249,
+        16
+      ],
+      "localCoordinate": [
+        249,
+        16
+      ],
+      "englishSha256": "3669ca66f1288fbc43d8334648c4e421a02b3703ad5981d5891895bed523d750",
+      "localHebrewSha256": "6dd9abafade0bbc35b73e40ae738c619904491741680f069c1ae833905c0f852",
+      "sourceHebrewSha256": "84eac73179480cc96fd484b80f027e61e940c8fe14374d20b4921fe316a3846c"
+    },
+    {
+      "sourceCoordinate": [
+        250,
+        2
+      ],
+      "localCoordinate": [
+        250,
+        2
+      ],
+      "englishSha256": "0163d939b0dc77f882c3e704c267f16617b79f077534afd6c7df8d2139b89217",
+      "localHebrewSha256": "65168764cdf69764ed190a8d023b2301c7ba4ca603ef127010b749e3e07d5461",
+      "sourceHebrewSha256": "00fb7d2c225f00de21345050682050cdfe4f6a202542facc28ea5aa080a3eff8"
+    },
+    {
+      "sourceCoordinate": [
+        250,
+        3
+      ],
+      "localCoordinate": [
+        250,
+        3
+      ],
+      "englishSha256": "e3069cde124722619f65dcd9a318715d75f2617225fc7f042970cf430846f508",
+      "localHebrewSha256": "5925f237d0f20a7aac2d58249ac3cce2f95b4814e05d9b9a77f17dfcef6783f4",
+      "sourceHebrewSha256": "f2f80df852d70f26ed256e8d1b4f236c2f637d4c5f256609ad7279dcaf890406"
+    },
+    {
+      "sourceCoordinate": [
+        250,
+        5
+      ],
+      "localCoordinate": [
+        250,
+        5
+      ],
+      "englishSha256": "4f114c2ba49ff172ee32f561eb71bd05c01d0c425ed9b06a51de252b324d6835",
+      "localHebrewSha256": "9987deee89ef1fbe5091d9ba8d403656c164c24b871a91407e8a6e99dc9e2a9a",
+      "sourceHebrewSha256": "a57d7e243ad890ce8361dfe032bf81c55aea606a0bcf97bf329a8e0874c1797b"
+    },
+    {
+      "sourceCoordinate": [
+        251,
+        4
+      ],
+      "localCoordinate": [
+        251,
+        4
+      ],
+      "englishSha256": "9e46cfbe4e4ee5fbaad80a6a7bfcb4a77223213abcdaed682a92e68c07055629",
+      "localHebrewSha256": "570ef9efc224e1944d6453783e3f922c0c8d175a6822acfba57394bf0618f711",
+      "sourceHebrewSha256": "781e91e9f5a02fbeca5fa78c460d5a1c92b8e5b3ea6e21f4822239cae9088007"
+    },
+    {
+      "sourceCoordinate": [
+        251,
+        6
+      ],
+      "localCoordinate": [
+        251,
+        6
+      ],
+      "englishSha256": "65c35e7f98afb2ca6e1fbaaffaf234ae07e23ef06892742e4f05a70b3fed0d74",
+      "localHebrewSha256": "32e7ec0904f4c650abd5fa11dc09bbc7bb3b1faea803b6d9b3ab60bd88a3b69b",
+      "sourceHebrewSha256": "f4c494e34bdfa65ce6d05aae59a55ad3233aabf10223d6689f72e8b659f4c2a8"
+    },
+    {
+      "sourceCoordinate": [
+        251,
+        7
+      ],
+      "localCoordinate": [
+        251,
+        7
+      ],
+      "englishSha256": "31d63c83e0845c4243a0dd592f9b217482f22951931dcb86cd1e38aa79646977",
+      "localHebrewSha256": "26206249eb619c68b85b9cf645164834444a23871e0b951f056a378953efed75",
+      "sourceHebrewSha256": "53cbb91f77b4f809bbd2aeb3e98735181f230645fc29391308eae3eabae4521a"
+    },
+    {
+      "sourceCoordinate": [
+        251,
+        8
+      ],
+      "localCoordinate": [
+        251,
+        8
+      ],
+      "englishSha256": "4d1fa9cd8f99c6295e1706579d283bfcfb27a069c1681a1967596e241b2f79cf",
+      "localHebrewSha256": "9b5f4b80317880b0a3a19ab1cdbbb89d4f4899b57ad945bd6f44bc9ad2180096",
+      "sourceHebrewSha256": "853da789ee391df298cb0ebe7b7031eb311c255da00db58cbbef8f9882879e33"
+    },
+    {
+      "sourceCoordinate": [
+        251,
+        9
+      ],
+      "localCoordinate": [
+        251,
+        9
+      ],
+      "englishSha256": "cc94c963936a5a0d746be2a766e2afafc31e6b951bcb0e3b0ad1e0de3079e9df",
+      "localHebrewSha256": "bdbea5f0a11bd0474ce6a1c8a2c368fc6c69bbe0a821c2190366f6020fb33a5d",
+      "sourceHebrewSha256": "227c0de7302c4c85042d2517f081d4614d384e148a67a793859c8f13fb4565b7"
+    },
+    {
+      "sourceCoordinate": [
+        251,
+        10
+      ],
+      "localCoordinate": [
+        251,
+        10
+      ],
+      "englishSha256": "91e6df624022e60dc978c290742db0fb2ba0d1a393abecbab6be22b9d6eb9c29",
+      "localHebrewSha256": "721a12d9d34ae187d927e7db6a4d4920659d89dcb2f7cc9109a314d87e403f49",
+      "sourceHebrewSha256": "bbdf87c761a8ec2823e031934ecf79268e82bc25f78473ab9a822366bf8f65ea"
+    },
+    {
+      "sourceCoordinate": [
+        251,
+        11
+      ],
+      "localCoordinate": [
+        251,
+        11
+      ],
+      "englishSha256": "c4011dc95ef7c97cae67d789916d2d4acc979f19021668dfb56f31caf3f4d8b0",
+      "localHebrewSha256": "6c4a13205ee702509dc0dc157822061d55c748efbacccb203b8d803c42f1fc30",
+      "sourceHebrewSha256": "7d781af4c0dd4ba544d63bf872d8929f765f50c69252b8edafef8d2cec35dee4"
+    },
+    {
+      "sourceCoordinate": [
+        251,
+        12
+      ],
+      "localCoordinate": [
+        251,
+        12
+      ],
+      "englishSha256": "7a003ef743c88aafd2339f971d778111d9af77e26773eaf6b55d46062bb3f967",
+      "localHebrewSha256": "0398ae99f66bd3ab8b371b93b0545cb1448f65bfc6302e7e310d4e63a4a78913",
+      "sourceHebrewSha256": "b6a6ff19fb2401b251a5555ac026c5ca930eead95d31b07b82fbb98a68df467f"
+    },
+    {
+      "sourceCoordinate": [
+        251,
+        13
+      ],
+      "localCoordinate": [
+        251,
+        13
+      ],
+      "englishSha256": "2c67e2d1cbd540fe60c6e94189f8f30ad3557f1c7cde72918dc2c28c94a0c1b3",
+      "localHebrewSha256": "f53c87242a703b24f791cf3664bcedf53366c46da73dde7d4c318e49084d6522",
+      "sourceHebrewSha256": "8c7abd79b47845bf293dbf8cf557dc05ce13e7b5fac422f31ac19d61cc36ef7d"
+    },
+    {
+      "sourceCoordinate": [
+        251,
+        14
+      ],
+      "localCoordinate": [
+        251,
+        14
+      ],
+      "englishSha256": "a102533382a53e45a7012aa123bc09845aebcbde91b69139619f1c90d5658cb8",
+      "localHebrewSha256": "8957274d72d24711ec614853e71c4f2942918b3356575fb7f374c2a3bec700eb",
+      "sourceHebrewSha256": "fd91be9f798b415c0795cc9ee0309c0311bf3f4ef9c8f2c1d936e2e301ee84f8"
+    },
+    {
+      "sourceCoordinate": [
+        252,
+        2
+      ],
+      "localCoordinate": [
+        252,
+        2
+      ],
+      "englishSha256": "c839fc58e7e6b10e67d499c74f63a650c41a0fff0678cde9d4b8bf683867642e",
+      "localHebrewSha256": "b3e8d9621146b710afd13c690708afe8b3bb443687665b53d406822e4d7fc44a",
+      "sourceHebrewSha256": "0e88caefcd071827a4c439f36aaf7a33e2dc793b28e3509d47aa328c3ead173f"
+    },
+    {
+      "sourceCoordinate": [
+        252,
+        3
+      ],
+      "localCoordinate": [
+        252,
+        3
+      ],
+      "englishSha256": "850fc8b4c63f4f1e0b887d7c5b580f7efa3419cc74ad8c33f618f5a06636d76b",
+      "localHebrewSha256": "526cf266dc1f61add88e3efed0622cf2e35c3a84a89b217484a9abb736becf63",
+      "sourceHebrewSha256": "652879ff9bb51b0df1893588c10992575588bd420dbdf1f738ca5e1cc55167d5"
+    },
+    {
+      "sourceCoordinate": [
+        252,
+        4
+      ],
+      "localCoordinate": [
+        252,
+        4
+      ],
+      "englishSha256": "62f8f52dab912a49f93fe4e5fd991136c66a8c3cdf20c08323d38e3e58355b2e",
+      "localHebrewSha256": "cec887d4246b09ed331727d273639dc60a068391cbac8bb4f0ea38f83da57c6a",
+      "sourceHebrewSha256": "1e0387c313e5cbb07545eaf447fe6197aa7ba5af4a6b86d46cc2e99ff3e23629"
+    },
+    {
+      "sourceCoordinate": [
+        252,
+        5
+      ],
+      "localCoordinate": [
+        252,
+        5
+      ],
+      "englishSha256": "9f5188b28bca9f6d4c5dde050a39ed18bf961fc7c1cd6db33983e47e8bf6da6a",
+      "localHebrewSha256": "eb3a36c724091c53144c867f354ffd675ca581622a45430c69a67d1c5fe9443d",
+      "sourceHebrewSha256": "218abf85f4f7f58830c132dbe4a438542389ec81ec714a9dfd93102fa7b8c3aa"
+    },
+    {
+      "sourceCoordinate": [
+        252,
+        6
+      ],
+      "localCoordinate": [
+        252,
+        6
+      ],
+      "englishSha256": "042d2195ddb45eeec2aed0f7f01cc35dfd1f64a3f7415ff675473dc4157da088",
+      "localHebrewSha256": "cc5c8cfe2ccfd45d3ae9a5a79207f1aa1227d0be962b170ca5619ecb18cf15e9",
+      "sourceHebrewSha256": "ef3fa3555791e5853b715e2a4eb707e84231c6718f2c5c206c2fe15be86d9a65"
+    },
+    {
+      "sourceCoordinate": [
+        252,
+        7
+      ],
+      "localCoordinate": [
+        252,
+        7
+      ],
+      "englishSha256": "018dbb2cb810b12e4a3a2a987e545d97323b11dce97f501a25769e353b7a14d4",
+      "localHebrewSha256": "f7037f389929fd5ffa8fc835d1bfc210089c00f694841b6bffe59db8a913f2bf",
+      "sourceHebrewSha256": "7f1ec70403d6d24f807b58025ba5dcf213fbff88d118e168eaed1127088fe513"
+    },
+    {
+      "sourceCoordinate": [
+        252,
+        8
+      ],
+      "localCoordinate": [
+        252,
+        8
+      ],
+      "englishSha256": "39f61e235d4e2fedba154b0e6513a20ad02579b5d3689afb3681bf79a4717ef8",
+      "localHebrewSha256": "12e855d82ce400123fecb5e66cc42bc415958bef4362803fde57d9cd7c8229d9",
+      "sourceHebrewSha256": "c50f94e9461ef10477e9a837138078a2c0f9d7e277436310a067bccb009526fc"
+    },
+    {
+      "sourceCoordinate": [
+        252,
+        9
+      ],
+      "localCoordinate": [
+        252,
+        9
+      ],
+      "englishSha256": "8fb8f8754a5c179003c1afe28b5c2b678f7ca6bb5dfca84e2fe6ef6960be8345",
+      "localHebrewSha256": "68ea02e12cec459a8f2d4a063841c6f466859077548b9e984275878c5a7903b3",
+      "sourceHebrewSha256": "ba1213f04d572d98607b9389372e5bdec3aa85712af1926a4e1265a72ac043da"
+    },
+    {
+      "sourceCoordinate": [
+        252,
+        10
+      ],
+      "localCoordinate": [
+        252,
+        10
+      ],
+      "englishSha256": "8ceaeea1935bf0f9440e2b5a453565b79c7e2f8ccbab9ca95c6fe738dafcff39",
+      "localHebrewSha256": "6c9f5cb660a8d493ec30efa84abb4cf02514bdadd3a1e3b7dc576e2528b5a513",
+      "sourceHebrewSha256": "c6fe8d92dccb1db1de5f8bacd64965eb9ef0499dc3e6927b9cd9d6d1a1fd36d1"
+    },
+    {
+      "sourceCoordinate": [
+        252,
+        11
+      ],
+      "localCoordinate": [
+        252,
+        11
+      ],
+      "englishSha256": "0fc4fe3be2eaace74eb2e025c5501e178f8b92090a6ec92f07e0c1f95e79b9f8",
+      "localHebrewSha256": "e7c9267b37d1e0b434cf0bc05f5baeef7e2308557c50e385ccfc8d78036a207d",
+      "sourceHebrewSha256": "7c39cd228c232d1ff19015aaabfcd8f5ecbdc2d58ca6330dab3dbd81eecedecb"
+    },
+    {
+      "sourceCoordinate": [
+        252,
+        12
+      ],
+      "localCoordinate": [
+        252,
+        12
+      ],
+      "englishSha256": "374b92f96126a866ac544cf08d72d75401ecb657e0464160075724c61f6c4d2f",
+      "localHebrewSha256": "9e9bfd68a5c64f6d952d6879b61d9afc34fa3f4c5ab4d1bda303f743555b665f",
+      "sourceHebrewSha256": "8d872040a96e307380b1be7164c9fb6e31e255e83c1b164be1a2725f350f3c2a"
+    },
+    {
+      "sourceCoordinate": [
+        253,
+        2
+      ],
+      "localCoordinate": [
+        253,
+        2
+      ],
+      "englishSha256": "d89e864acf89e983f93bfdb917acdfb43c1cdc61a3f47fc008390d2c623af4b3",
+      "localHebrewSha256": "05297726c7753bf07b42bef4bdb9d2b8bdeb4dc1f1e14d38d6eb77f593b6a3d0",
+      "sourceHebrewSha256": "2e74cf727475342ab7cdf28c7f70de553cb9df6408c7ee3f59e00504ae423887"
+    },
+    {
+      "sourceCoordinate": [
+        253,
+        3
+      ],
+      "localCoordinate": [
+        253,
+        3
+      ],
+      "englishSha256": "7057db5261605f3f10845af053c160f7625394b4955482416e9dc9d5d36b29f2",
+      "localHebrewSha256": "5f4aec9475a70895a8502e67eeefc5675718760531569e9b71beee0a0d600ae3",
+      "sourceHebrewSha256": "6c13730d2b7578d6486d17094628d9400dd7a2cf7e7e253497aa56ae5dce28ce"
+    },
+    {
+      "sourceCoordinate": [
+        253,
+        4
+      ],
+      "localCoordinate": [
+        253,
+        4
+      ],
+      "englishSha256": "e8a634a00d8c26751d2b4313c03e6b875f677c3e3fcf6f32c5701d73da5383f7",
+      "localHebrewSha256": "222cf10cea828e4524bfc533562c157bb7d3a6142c1b752ff455043b8900d0fd",
+      "sourceHebrewSha256": "1b9ca071a5a5e4bbb8b63982d0e74a0f4aa2ad4fc510812291970893f3db804c"
+    },
+    {
+      "sourceCoordinate": [
+        253,
+        5
+      ],
+      "localCoordinate": [
+        253,
+        5
+      ],
+      "englishSha256": "b9c891e99ed2f8ea5d0a4e35a7575ec5e420025af9f2000097d8a98053369c79",
+      "localHebrewSha256": "11d8d5468840e868ecdd069e029ea2902dc7292493322c8176d53fdb9d4c12d8",
+      "sourceHebrewSha256": "e3d0ecb386e41f7329a1ee6bc319a8a5465aceb9c6f82db6ddeb2aa1fdc5b132"
+    },
+    {
+      "sourceCoordinate": [
+        253,
+        6
+      ],
+      "localCoordinate": [
+        253,
+        6
+      ],
+      "englishSha256": "b219859f3c706823fc4edd8800e7e31a99ee303f5ee081c707c8f9f9fe164f4e",
+      "localHebrewSha256": "5940ed91cd7109b6a5ce7b739e1cd10db1911b58473478522f02952adad8d929",
+      "sourceHebrewSha256": "d7c7880e157c66a304b90b9d9f8f07dbcd5de7ef7536df3c2974af2d66c58d33"
+    },
+    {
+      "sourceCoordinate": [
+        253,
+        8
+      ],
+      "localCoordinate": [
+        253,
+        8
+      ],
+      "englishSha256": "5bbf65700501983368db3d4010caf2f7a4f50dca13d5648b59d6844eef33ecbc",
+      "localHebrewSha256": "3d531e914a99ee628eb967c0f768ed1c512f83f7ef8607463d2e29d81b89231b",
+      "sourceHebrewSha256": "736209bafc5a1400d5e1df3f23dd9a52774e090d83b3dc2f5eb32d665f62b6fc"
+    },
+    {
+      "sourceCoordinate": [
+        253,
+        9
+      ],
+      "localCoordinate": [
+        253,
+        9
+      ],
+      "englishSha256": "3fffd7c1e6fc1b7e623ab96ef8ecf728da45cfc3acd0854bd9d075f4e6a87f00",
+      "localHebrewSha256": "02021c14dcccca71051e657ca26f92ff6b51aa9889280532c0045102fa68a694",
+      "sourceHebrewSha256": "0ad98fb367eb81076bb166d301a2a4cc42208241a13b430101ac74f6be5a3acf"
+    },
+    {
+      "sourceCoordinate": [
+        253,
+        10
+      ],
+      "localCoordinate": [
+        253,
+        10
+      ],
+      "englishSha256": "8a2b894636db328edaf2f48f4769c7cecbcaa83829823efda79c253d52943b51",
+      "localHebrewSha256": "55ec882f31e5dc14916c8a546023027cdecd63c9715c722fe96905b0513ad70d",
+      "sourceHebrewSha256": "0053b572a4e798245947a28afbe5be89ee7037038aabd09818ec33fd11546324"
+    },
+    {
+      "sourceCoordinate": [
+        253,
+        11
+      ],
+      "localCoordinate": [
+        253,
+        11
+      ],
+      "englishSha256": "131a1d5a41e2132caac590c8c27dff6ccd81f4bbe3079e71ead94929dc2b9c47",
+      "localHebrewSha256": "3961926e5422f4ff9d62558313bf963ec623119e607c4dc3dd10ed5195de4552",
+      "sourceHebrewSha256": "f7906a69fc728bb5d6a263924cb1b4769d688f8fd819bb9d27dafb1179ad43cb"
+    },
+    {
+      "sourceCoordinate": [
+        253,
+        12
+      ],
+      "localCoordinate": [
+        253,
+        12
+      ],
+      "englishSha256": "8bd742df7a9292e24991733227a00dd9a94e87b9018fd2419ff53ca7b52b204f",
+      "localHebrewSha256": "8a805db5bae4894aa4329c2773edf2c3043e92fab87b6cd53eae01c65225c459",
+      "sourceHebrewSha256": "eda4ccaf5b994a782a578fd84687c712a75080c37728933582941b9fa3ea7faf"
+    },
+    {
+      "sourceCoordinate": [
+        255,
+        2
+      ],
+      "localCoordinate": [
+        255,
+        2
+      ],
+      "englishSha256": "4b05f147ee26eac406f818ecaaeee7139a236a0cf18a5760ad3283c2bc5f8c4d",
+      "localHebrewSha256": "a1bc18b9c10c6a6bb302f8ef357838b28e1079e7ded0e3ab5a8323f10bedbbb0",
+      "sourceHebrewSha256": "d863c843762d7e5143a1a044b0093b3bdb6939503bdd37bffa3c18db85678b54"
+    },
+    {
+      "sourceCoordinate": [
+        256,
+        2
+      ],
+      "localCoordinate": [
+        256,
+        2
+      ],
+      "englishSha256": "faab42e929d9f792eadde66b0b7ddc974ac2745e8ff13641e9d37798c16f0320",
+      "localHebrewSha256": "f2ded36f1edbc51ec72fdf05b90cbb98ef8bf22a2a982cfed379d17ae51abde6",
+      "sourceHebrewSha256": "b6242ab855ec0e08b5a43cfa89286059fb74ef35af967735030c2e4d6d008de1"
+    },
+    {
+      "sourceCoordinate": [
+        256,
+        3
+      ],
+      "localCoordinate": [
+        256,
+        3
+      ],
+      "englishSha256": "0a43eb84e989fcfc2487fce478bbdcacdeeb89a4701c83286f24d2a43ec3195a",
+      "localHebrewSha256": "a8cc35d0aa281c2e001897068c365d8e65975999b67e0c6731d151e46c1a35f9",
+      "sourceHebrewSha256": "399661a4f4d7ed5b9155c97395c38c8d5be195a36013a2d4eaf49d1d147f6046"
+    },
+    {
+      "sourceCoordinate": [
+        256,
+        4
+      ],
+      "localCoordinate": [
+        256,
+        4
+      ],
+      "englishSha256": "fd44a252b1d99cc6e83a02afc9692f2a58864134456730304a409b2f45c01ee9",
+      "localHebrewSha256": "6f05633c332995dcbf6f6360a24e139086cfb3aba1dca4eacc19a18411d92992",
+      "sourceHebrewSha256": "a90ee8d03d62da40e60a9406e704725d7fec2e0dde94b62aac6585b58404565a"
+    },
+    {
+      "sourceCoordinate": [
+        256,
+        5
+      ],
+      "localCoordinate": [
+        256,
+        5
+      ],
+      "englishSha256": "68ea1403832c7b2ec342bbf63ebfaf6e68665a3d3ed174dd2b251ea4ccb79de0",
+      "localHebrewSha256": "6a164d917d7e7d4c15d45c709eb35e7429cb70fdbf991bffa1fb60d7c4ad9e58",
+      "sourceHebrewSha256": "262f893f3e349bc07408ef132f71b9dfd3fbda71368a2352586277d39c7b2e18"
+    },
+    {
+      "sourceCoordinate": [
+        257,
+        2
+      ],
+      "localCoordinate": [
+        257,
+        2
+      ],
+      "englishSha256": "1d7c31e995a4c01478c4ece3346eab5d2a2213ff3a32c189e0a743b6211c92ce",
+      "localHebrewSha256": "8f4b82e322ff144202b8c54eaadbfffed7a62d06730ba31d9014c506eef70720",
+      "sourceHebrewSha256": "abaace4155c0103a797b54388825ed0d4274a1fdcfa63e3c99690a27c5a1e78a"
+    },
+    {
+      "sourceCoordinate": [
+        257,
+        3
+      ],
+      "localCoordinate": [
+        257,
+        3
+      ],
+      "englishSha256": "1b92641b21a530089b8209d08ea4de510dc9605ae99c351209589c2a376efec3",
+      "localHebrewSha256": "59a1db87a196ce7bee578abbb8f87e5c287745f9a6e07e5cacfcd24df5622f46",
+      "sourceHebrewSha256": "fdd043afed1e9fcd70a6ba0dba17394dbbac17714c176f522b6162d3eaf06246"
+    },
+    {
+      "sourceCoordinate": [
+        257,
+        4
+      ],
+      "localCoordinate": [
+        257,
+        4
+      ],
+      "englishSha256": "18fdf1c565ac8137b9693d32c25802eff136ffcfd6d1d1283b971bcf2d94b749",
+      "localHebrewSha256": "b4b8288395bad59ae3e8c968084cc3667fb89bfb98d5fa1e0f643cec156edc79",
+      "sourceHebrewSha256": "94891eb2fd9db4e8b75557823edefb0c6913544e62a5bb80e53ea762a44502c1"
+    },
+    {
+      "sourceCoordinate": [
+        257,
+        5
+      ],
+      "localCoordinate": [
+        257,
+        5
+      ],
+      "englishSha256": "f49ea788069002ad027f8d336eb5be321b79c253287345d3f7941fb952313002",
+      "localHebrewSha256": "eadc3387caa2c7e59553337ac3be3836661eedd6194481cdacb64c984ff3ef39",
+      "sourceHebrewSha256": "d0a5ea164d9df5c27419c2eb29d9f40ef9e88f884cce93e222f5e3e3217bb933"
+    },
+    {
+      "sourceCoordinate": [
+        257,
+        6
+      ],
+      "localCoordinate": [
+        257,
+        6
+      ],
+      "englishSha256": "d9f15cde18c91728d8f0fbfbabfa0f405518984d4bdcfe7d08cb6f5ac4d4da91",
+      "localHebrewSha256": "da59590ce5d6b8005c9d1e9cba06183b09405bed007b54e10e7f883f0b6129d3",
+      "sourceHebrewSha256": "04b534a5b4c76de30ecba92815d3e542c8bbe87adbe3c5aa7b5a89790364d5e1"
+    },
+    {
+      "sourceCoordinate": [
+        257,
+        7
+      ],
+      "localCoordinate": [
+        257,
+        7
+      ],
+      "englishSha256": "bb3d4f6b6dc5012d8606d16ed58e7f9025328dae510eae67e9d0a628f8361a26",
+      "localHebrewSha256": "55bdd3ec7416bc5574944e4523f9d631c17480f9fb88d5d47dccbf088daa53af",
+      "sourceHebrewSha256": "d1011789b07da6903d259006434ed22c2bfbb1762d97069fb281003e1d88a251"
+    },
+    {
+      "sourceCoordinate": [
+        257,
+        8
+      ],
+      "localCoordinate": [
+        257,
+        8
+      ],
+      "englishSha256": "b4ebaeb57245c183df70233cea4cb1949ec892adfcd8b167bdb93e6fb9e18cd9",
+      "localHebrewSha256": "1fc048f26a83d3fc14588a900e0023ad48e22fc605156d938f13d9898a35dbd5",
+      "sourceHebrewSha256": "f73ced13db1cec80beee23b86e4f13d3902cb5420d8870ac8b3425029b2e9d05"
+    },
+    {
+      "sourceCoordinate": [
+        257,
+        9
+      ],
+      "localCoordinate": [
+        257,
+        9
+      ],
+      "englishSha256": "485fce19518e81288aab367dbfa1fb05aaad2e0a2b1277ed66c4420bb5cb1af2",
+      "localHebrewSha256": "e7b7aa243ec471542025a5e6d1d21543276fed9e5f41478fc8c64a2c6e6ef1c0",
+      "sourceHebrewSha256": "af8126357bb5b0f104129ff8d7c29710bafb95353fc5d6a3f8af1377d2693d07"
+    },
+    {
+      "sourceCoordinate": [
+        257,
+        10
+      ],
+      "localCoordinate": [
+        257,
+        10
+      ],
+      "englishSha256": "0f92be7657a18cb25bd85a9624b3e8bb224dfaa584ddc66ad00b8d14be5bad8b",
+      "localHebrewSha256": "1afac32174b446ec83933461d47ddac5f431a5f824ecaffc7c1eac3ce95db3d1",
+      "sourceHebrewSha256": "9e206458a7627c666216b22bc462224f1f115d528d7a59a610928340dd2bc874"
+    },
+    {
+      "sourceCoordinate": [
+        257,
+        11
+      ],
+      "localCoordinate": [
+        257,
+        11
+      ],
+      "englishSha256": "86f7e213422631ed501d29afbabf08506124498de6449ab8892b1d44cec7fd4c",
+      "localHebrewSha256": "c1ce82c21fef2d40c33f40669ec6ea35c4a13d8e71929b90974e4f804bc044bb",
+      "sourceHebrewSha256": "cd1ffe2e4abdacd3e4af435ce6341d15531685253f0cd60bce4e140749145b6c"
+    },
+    {
+      "sourceCoordinate": [
+        258,
+        2
+      ],
+      "localCoordinate": [
+        258,
+        2
+      ],
+      "englishSha256": "ccb6316d67e43589e1f78d56a2cd74d36b329625d577ef2d47aba5cfce91f43e",
+      "localHebrewSha256": "2422e90006bd434d544d750c8fda0a13ee550530d0a1663a58ed143c757e81ca",
+      "sourceHebrewSha256": "e0cacd3728345e541b6ba05347de8dadff921f562d26c8bb5ba5ae59103a85b1"
+    },
+    {
+      "sourceCoordinate": [
+        258,
+        3
+      ],
+      "localCoordinate": [
+        258,
+        3
+      ],
+      "englishSha256": "cf3e721c9303cad0d7973791387ad12eb4e00fc8228eec8a965f39d19e76995f",
+      "localHebrewSha256": "e31aff89bab78124c1dc356b20345a814194a61d55808fcc6a87bda619c4ba3b",
+      "sourceHebrewSha256": "1563b627cc13449c401872a6d744d22ecf086249c360587a22a1c8e65691e0bf"
+    },
+    {
+      "sourceCoordinate": [
+        258,
+        4
+      ],
+      "localCoordinate": [
+        258,
+        4
+      ],
+      "englishSha256": "08e3dae5430da7bcd3b48a4c3fb321e1be6b1b2a456d0f88314e162e446d474d",
+      "localHebrewSha256": "e9c3bbb342fb7b3c89d6af60abd3872e61c8cba505ce916265241b01587ff8ee",
+      "sourceHebrewSha256": "33fc354b490a37a19e2aede9227b9843f060657b65eb746a8763eb377862313a"
+    },
+    {
+      "sourceCoordinate": [
+        258,
+        6
+      ],
+      "localCoordinate": [
+        258,
+        6
+      ],
+      "englishSha256": "0b8e375c596431f756b4b983c28cf83ef5cdaa9049063e2daf8330e9ed6dbfc4",
+      "localHebrewSha256": "e3ad9d15c9f3bb22eb26a311dc991f24ba9c9c58687aef66d7ec4be46346e49b",
+      "sourceHebrewSha256": "7ddae36652a7eee6bf28208a0c89ad80f55a1d7b031c8635f381b53147104c5c"
+    },
+    {
+      "sourceCoordinate": [
+        258,
+        9
+      ],
+      "localCoordinate": [
+        258,
+        9
+      ],
+      "englishSha256": "8cc022c76e9ff05c1cf87e5a68e3e58f7fe8a62e4341e8c82a6a91bb49a55792",
+      "localHebrewSha256": "2a339799fd248ca9422dbcec37573798c188e28e36476df8d2797a9d43848861",
+      "sourceHebrewSha256": "6967648655716fadf3bf91fc48f6615ec7729387ca82fb0bcc7e2de9238cd185"
+    },
+    {
+      "sourceCoordinate": [
+        258,
+        10
+      ],
+      "localCoordinate": [
+        258,
+        10
+      ],
+      "englishSha256": "02a9273df00da22da29e65c275f210b48d63cfb9a0bbeed688f2e2d78eb391bc",
+      "localHebrewSha256": "6b6f0c0e968db5a265833d2dffe339a5a4cc8e0c17a989c5e59bfcb1a6b2fa3c",
+      "sourceHebrewSha256": "356abacbf65421246cdacd37191dc155fa17bc5bf702c6a4252407f8016c00e7"
+    },
+    {
+      "sourceCoordinate": [
+        258,
+        11
+      ],
+      "localCoordinate": [
+        258,
+        11
+      ],
+      "englishSha256": "beba0f3a90cfa821536a128c2c5555e5cbec37608cb6dec99a87cef16fc6d5d7",
+      "localHebrewSha256": "3f6ec6e8e1b6f1fc523e6468ceba4e8bbadc21a868e3aa64df9b69cd51be535e",
+      "sourceHebrewSha256": "0555e38d435949247072518d837cd47cc470bd2a6cb96f8a442194b3a58094ce"
+    },
+    {
+      "sourceCoordinate": [
+        258,
+        12
+      ],
+      "localCoordinate": [
+        258,
+        12
+      ],
+      "englishSha256": "151c0e6a891673dbdb929a11e817f3678223f533d5750b10f877c10cb5fb8496",
+      "localHebrewSha256": "ffad7a398a300c56a0ca0e86eec8c2fd21662290089edfd9bcc888210e45572c",
+      "sourceHebrewSha256": "64aff97d665a39af3679fbd37f289aba27ba72441acd82fd151cafca17affe1a"
+    },
+    {
+      "sourceCoordinate": [
+        258,
+        13
+      ],
+      "localCoordinate": [
+        258,
+        13
+      ],
+      "englishSha256": "d5e0d939fd7917e8989c78d94d8262802fd1e5f02dbf134370e5a2892ac3fd05",
+      "localHebrewSha256": "e54c20bc6165591044d2e43c47da7b4b015ecf83a1de6685488719557a98f667",
+      "sourceHebrewSha256": "3ad07687f0954857474dc26a73a10c0760a5c10d4b3eec908bf06ba6b920e8bc"
+    },
+    {
+      "sourceCoordinate": [
+        259,
+        4
+      ],
+      "localCoordinate": [
+        259,
+        4
+      ],
+      "englishSha256": "07d21cfea1909f868545dfab77348ca985abb855222d42a193ce5ab166c2436a",
+      "localHebrewSha256": "f84b4f31bd642052df9ce99d434dce07d97bd618724163e6dea2f0ab383d0e1f",
+      "sourceHebrewSha256": "62a1c9358496cc42ebc82298563b7f8176aae124bc4fddbfd8fcef5463749b21"
+    },
+    {
+      "sourceCoordinate": [
+        259,
+        5
+      ],
+      "localCoordinate": [
+        259,
+        5
+      ],
+      "englishSha256": "7f887148a0e025fbfff37b47bdab02085686a680bfe9f7751010e295c0bb99fa",
+      "localHebrewSha256": "ac623253db394fc8d126b604811d8e85fad4c3bfab9152ae73dfb4e57588cc4f",
+      "sourceHebrewSha256": "c1217bc4a2b4eb049a9829ed5e5380601dfe909b6c9d5889e19ff3d42fda9342"
+    },
+    {
+      "sourceCoordinate": [
+        248,
+        1
+      ],
+      "localCoordinate": [
+        248,
+        1
+      ],
+      "englishSha256": "6fb4bb9ecceebdcf08f01a2980822b45aa086728d3ce35e405a88199069d10b1",
+      "localHebrewSha256": "5f968688f00205c99bcb9329dbac4da80aef94437a61233c623b0bc05d83db77",
+      "sourceHebrewSha256": "148e6b4b86b7a7e99273c6d4a9d7ae3d252e5f076688737e6df65d42ceb19a49",
+      "match": "exact normalized Hebrew after removing the leading Lemberg section heading"
+    },
+    {
+      "sourceCoordinate": [
+        250,
+        1
+      ],
+      "localCoordinate": [
+        250,
+        1
+      ],
+      "englishSha256": "bd676d3e345ca2c1267cc96651c68f8942d091d51c7a43b01d12bdbc7a601e56",
+      "localHebrewSha256": "cfb925ebbdad9b698d244f685a5ac9552c57241695a89005539cf3c33f7623bb",
+      "sourceHebrewSha256": "0227619cf527708c86258d5ad9fbe629a0a0d68b8ed116433ab356be74413656",
+      "match": "exact normalized Hebrew after removing the leading Lemberg section heading"
+    },
+    {
+      "sourceCoordinate": [
+        251,
+        1
+      ],
+      "localCoordinate": [
+        251,
+        1
+      ],
+      "englishSha256": "ecbf6c2b5e3d867fd7221065b601628576bbfcec52e38da4ecda10305029a153",
+      "localHebrewSha256": "c063d79b750eab5418647b3d33ab5e44bd812ac8a755488a483edbcdd385bd24",
+      "sourceHebrewSha256": "45d61244f2801958470ba96e46e914c54096a062ff67f51573f894fd1a11373d",
+      "match": "exact normalized Hebrew after removing the leading Lemberg section heading"
+    },
+    {
+      "sourceCoordinate": [
+        252,
+        1
+      ],
+      "localCoordinate": [
+        252,
+        1
+      ],
+      "englishSha256": "e5eb38a382461700c15377b2e7bef76e15e8523ba2fda329da3af71e135e8132",
+      "localHebrewSha256": "757edbc28751e11a5316f4a7de7a6d67798eb85bead65e441d584611b77deb6c",
+      "sourceHebrewSha256": "d5ec48121310dfa500991994c0ea43d9ae62a9758f14ce359baf1e26301d065f",
+      "match": "exact normalized Hebrew after removing the leading Lemberg section heading"
+    },
+    {
+      "sourceCoordinate": [
+        253,
+        1
+      ],
+      "localCoordinate": [
+        253,
+        1
+      ],
+      "englishSha256": "2beec471d03dc01ae29323781736235eb07b956960e63f8dff0d92ed854d9d79",
+      "localHebrewSha256": "b9fa42c3904e2693f99baeb6e6dfc2c38feddd8f6f54b50927a978b74b9a9825",
+      "sourceHebrewSha256": "1ce1bcf0b0113c5566ee5381a36548375d2cd96de5b98d3e33b3710b90d1b04c",
+      "match": "exact normalized Hebrew after removing the leading Lemberg section heading"
+    },
+    {
+      "sourceCoordinate": [
+        254,
+        1
+      ],
+      "localCoordinate": [
+        254,
+        1
+      ],
+      "englishSha256": "d386f40bcc41af0e79c2a21c2e0a31b52f82f395e4f81471259e23e3c3a165b3",
+      "localHebrewSha256": "5ec5a1dbf020841df6fcceb2d31e34ff7fd2828315d51612d373969dda3845bf",
+      "sourceHebrewSha256": "2c67656693c8d8d20787cdc6fad5999a9e7c19343b73770e65b2a601efddd0de",
+      "match": "exact normalized Hebrew after removing the leading Lemberg section heading"
+    },
+    {
+      "sourceCoordinate": [
+        255,
+        1
+      ],
+      "localCoordinate": [
+        255,
+        1
+      ],
+      "englishSha256": "1dee4e43db52f12e71a3cc409c52d76bc1635cd0a1e2ba1ea80c75473dacf4a3",
+      "localHebrewSha256": "059a3e2993538993f0563922565e08d5f8ccc0629fd5e4a9902391056b898a2a",
+      "sourceHebrewSha256": "0d48a9309229cebc849424cdee9a8116f3a6f07e85e692ab64cd1d603a5e7e37",
+      "match": "exact normalized Hebrew after removing the leading Lemberg section heading"
+    },
+    {
+      "sourceCoordinate": [
+        256,
+        1
+      ],
+      "localCoordinate": [
+        256,
+        1
+      ],
+      "englishSha256": "23cba1c23a101c84f7fb3cd5a87df6727d5ad9ad26beec21eab6cf01d93749a8",
+      "localHebrewSha256": "3fc5e37214926e6e334e151eb74e1ef60837a420263aedc9c80c9646c223a24b",
+      "sourceHebrewSha256": "b6e933fff2a6a4c9296130016575505146ff80fe062bbd664d4112d8cb5eaebe",
+      "match": "exact normalized Hebrew after removing the leading Lemberg section heading"
+    },
+    {
+      "sourceCoordinate": [
+        257,
+        1
+      ],
+      "localCoordinate": [
+        257,
+        1
+      ],
+      "englishSha256": "bd8dec4098acb531273bc3d5252bdfbb3512f2b6c8fa647daaaa7bfbc7ca4b93",
+      "localHebrewSha256": "528a52def77bbf1763f054f22a0faeb569355300a33536663c10ae93c6b4ab0a",
+      "sourceHebrewSha256": "4ac9f67afaf848518bbecd19707eac837ad01800d7f49e194267dbe104aa9bfe",
+      "match": "exact normalized Hebrew after removing the leading Lemberg section heading"
+    },
+    {
+      "sourceCoordinate": [
+        258,
+        1
+      ],
+      "localCoordinate": [
+        258,
+        1
+      ],
+      "englishSha256": "c3e8fe5b48bc671f729547082c830707b0a640fc9b1e9dfea8a580b56c6e6568",
+      "localHebrewSha256": "8176658aa4887cf72c14328419a237f8608ce80622441954d2efea46f3097ab5",
+      "sourceHebrewSha256": "5716f85a0b962a1750ff7340cc4b6989b74e4f100149ce6b98bdac92b18387cf",
+      "match": "exact normalized Hebrew after removing the leading Lemberg section heading"
+    },
+    {
+      "sourceCoordinate": [
+        259,
+        1
+      ],
+      "localCoordinate": [
+        259,
+        1
+      ],
+      "englishSha256": "9f9905bdb0b4b18e3d93dff06ffdc63bba4368e0e082f7e16951a67b84f3f424",
+      "localHebrewSha256": "f290cd32e1dd14ef7de85395e9a1207607ba32bf7e7f7e1ea93e7f987809b02e",
+      "sourceHebrewSha256": "bfc7a61902a2a293024555439fa79fb0b8724b2b4b5cee2fa67eea8b89964140",
+      "match": "exact normalized Hebrew after removing the leading Lemberg section heading"
+    },
+    {
+      "sourceCoordinate": [
+        247,
+        1
+      ],
+      "localCoordinate": [
+        247,
+        1
+      ],
+      "englishSha256": "be7c145f403ab141c31511490bb7b48a0732409722fa01d31a66cfd833760f93",
+      "localHebrewSha256": "11d9eb888689838306c111101378ceae2ddb05861bf7a0bfb2f7bd5c78ced283",
+      "sourceHebrewSha256": "faf590dd43e263c47f1a65dc36dff766f0fc455bcd4d87a199471c22ee46f611",
+      "match": "same siman and seif, reviewed variant; translation follows source edition",
+      "variantNote": "Heading and ממנו/ממנה variant."
+    },
+    {
+      "sourceCoordinate": [
+        247,
+        3
+      ],
+      "localCoordinate": [
+        247,
+        3
+      ],
+      "englishSha256": "cb0375791f1d2c63fd5f0c51cd651e85ee41b1e0641593fc39589a0464da2c8b",
+      "localHebrewSha256": "aadded458bf913ef42443fb3dd264068e1bf819cce0488f0368326b4e98b65cc",
+      "sourceHebrewSha256": "bbb6ef3daeaf3b00aae67e785db6197ff6d09c66ac5634da45d092d2c3e52159",
+      "match": "same siman and seif, reviewed variant; translation follows source edition",
+      "variantNote": "על לבו / אל לבו wording variant."
+    },
+    {
+      "sourceCoordinate": [
+        249,
+        1
+      ],
+      "localCoordinate": [
+        249,
+        1
+      ],
+      "englishSha256": "00d28e992e329cefc1b8720c07def5ae0d4747263d78fa5178de8dd5036df0c8",
+      "localHebrewSha256": "df1f144998eaea9e472ccf00d90f796866ef04c85a77defea7ef1066950a2ce1",
+      "sourceHebrewSha256": "8fd6472b145b53f0520b1f7f544af3b59ed7da544494b2bfba67a259425834ae",
+      "match": "same siman and seif, reviewed variant; translation follows source edition",
+      "variantNote": "Heading and ואלך/ואילך spelling variant."
+    },
+    {
+      "sourceCoordinate": [
+        251,
+        2
+      ],
+      "localCoordinate": [
+        251,
+        2
+      ],
+      "englishSha256": "fbaad3ccabb4a154a059f0d1c33f8422588e7b154d4dc1a2e9d91aa02f2cf3d6",
+      "localHebrewSha256": "9640a4a3356a56714d41c0e8e4aa0b5e22b295d25d68ad1dfee203efd1a04ef0",
+      "sourceHebrewSha256": "459771d0c69513c8c2542a2c8c6312b2beb65b39ccfc77b0e6fdad30376800d1",
+      "match": "same siman and seif, reviewed variant; translation follows source edition",
+      "variantNote": "Citation abbreviation differs: ב״מ / כ״מ."
+    },
+    {
+      "sourceCoordinate": [
+        251,
+        3
+      ],
+      "localCoordinate": [
+        251,
+        3
+      ],
+      "englishSha256": "076c65c3c394914b69d3942afbacd1f117df024149a6f2b7fedcedddb397c730",
+      "localHebrewSha256": "9b5d30dc516541419f25faae439945f924cecb8443a7354c37aa94727c1e1223",
+      "sourceHebrewSha256": "2aad2493b04fd49fa4091844a7ca050be1008d1f3f1d52b759013aa26eddbb58",
+      "match": "same siman and seif, reviewed variant; translation follows source edition",
+      "variantNote": "Minor preposition and spelling variants."
+    },
+    {
+      "sourceCoordinate": [
+        251,
+        5
+      ],
+      "localCoordinate": [
+        251,
+        5
+      ],
+      "englishSha256": "a5d7a4dad66314e79600c9840da9bcc69a75dd1be3ebfb50ea516bec60ff3192",
+      "localHebrewSha256": "6677f5558ce28d4e1e756241d511a05dd862b8aed341014a3e8a6ffb05944bad",
+      "sourceHebrewSha256": "7798aefdb070e226787eac52665c2002f85d3cad3f720b0c743776f53b743c22",
+      "match": "same siman and seif, reviewed variant; translation follows source edition",
+      "variantNote": "לידי / ליד spelling variant."
+    },
+    {
+      "sourceCoordinate": [
+        253,
+        7
+      ],
+      "localCoordinate": [
+        253,
+        7
+      ],
+      "englishSha256": "8833dc5c76f57b844f402f223a9fe2517e31867d091c0590923920acc42b1e0b",
+      "localHebrewSha256": "89d5738a9bc9c660a8d65a9d537542ad9b6bb871ea72d2da95e84e183e022efe",
+      "sourceHebrewSha256": "65646b546d21ccbe66cb17a1223120571b3d4b1f3da83223e5933a444ed05e02",
+      "match": "same siman and seif, reviewed variant; translation follows source edition",
+      "variantNote": "על / עד wording variant in the gloss."
+    },
+    {
+      "sourceCoordinate": [
+        256,
+        6
+      ],
+      "localCoordinate": [
+        256,
+        6
+      ],
+      "englishSha256": "7499ba6786566c5a08b8e28d19fdeef3a41d2f3700e0201c088290aef5498280",
+      "localHebrewSha256": "142dee52ea5055a82747f8001d0472c40ce3bac2398fe99efec29c4030443d2c",
+      "sourceHebrewSha256": "2b3f365682e2aaf5bc79a17004751ef00e4beaaff147a807560e40b00179631a",
+      "match": "same siman and seif, reviewed variant; translation follows source edition",
+      "variantNote": "Citation abbreviation differs."
+    },
+    {
+      "sourceCoordinate": [
+        258,
+        5
+      ],
+      "localCoordinate": [
+        258,
+        5
+      ],
+      "englishSha256": "ca6de32d6b8768649c14bee8c888d3edddac63bb1012db54bd0a6b13bedf32e5",
+      "localHebrewSha256": "8807bdb3d1926eab10979c6b6cdf105c9e3a10d5cc2fb69679c0f56cc4424fe0",
+      "sourceHebrewSha256": "e7b68c43094b0659e0e9cad6970aec4c17094124d93a112b7b70178e03418275",
+      "match": "same siman and seif, reviewed variant; translation follows source edition",
+      "variantNote": "שיהנם / שיתנם wording variant in the gloss."
+    },
+    {
+      "sourceCoordinate": [
+        258,
+        7
+      ],
+      "localCoordinate": [
+        258,
+        7
+      ],
+      "englishSha256": "83f3d8fbf3fa4397ab2ee087b6c7d518195581ab39ee0b1c5f429b28d68095dd",
+      "localHebrewSha256": "62bb9c4a9530aee64ee4c12a8402d0cb3ca8bcdac6706d68b23e741a8aa309c5",
+      "sourceHebrewSha256": "e4a9e0d7a8e05e12943eb9bbfe33d173fb8748c9a0c42f1c41041ee0383b447e",
+      "match": "same siman and seif, reviewed variant; translation follows source edition",
+      "variantNote": "הדי / הרי spelling variant."
+    },
+    {
+      "sourceCoordinate": [
+        258,
+        8
+      ],
+      "localCoordinate": [
+        258,
+        8
+      ],
+      "englishSha256": "0436a5f36b5a885021514186c65bb90d2ae9f3715148bb805526bbc426b6174e",
+      "localHebrewSha256": "05f59ceba5b77859b8b7d3716a6636e466aedeaacaa2eb6751a0fd764a5707bf",
+      "sourceHebrewSha256": "a8f2af6e1c35c075ae02d8e84c8052a1483bfe15a27de7b2d9a131a3c21fd760",
+      "match": "same siman and seif, reviewed variant; translation follows source edition",
+      "variantNote": "הדי / הרי spelling variant."
+    },
+    {
+      "sourceCoordinate": [
+        259,
+        2
+      ],
+      "localCoordinate": [
+        259,
+        2
+      ],
+      "englishSha256": "c86e94ab444172ed66421b614657283a24c9cfebb74da32618996fc8586e9dbe",
+      "localHebrewSha256": "c16b49a8d2bcda24a0acebc0aabb7cc58d756bf060505c0726d732efaad20e53",
+      "sourceHebrewSha256": "3ee423cb0ee22b84d94b135cd4a5d0415a94812518c11cb06fc7ee6493f94677",
+      "match": "same siman and seif, reviewed variant; translation follows source edition",
+      "variantNote": "בהיחנו / בהיתנו wording variant in the gloss."
+    },
+    {
+      "sourceCoordinate": [
+        259,
+        3
+      ],
+      "localCoordinate": [
+        259,
+        3
+      ],
+      "englishSha256": "3113ff9a7aca5377a643aab6e3c771a648ed5dda33f19772349f9a1a7254e1cf",
+      "localHebrewSha256": "957b4336a512ee80d66ef4e89c6ac389cefbe385a1e848968405fca976e1ffeb",
+      "sourceHebrewSha256": "622614ae69416acf145d71a15d2e3aecce9604cf88d2b886cbb43bc6763fdc07",
+      "match": "same siman and seif, reviewed variant; translation follows source edition",
+      "variantNote": "Source differs in the phrase about the donor’s name."
+    },
+    {
+      "sourceCoordinate": [
+        259,
+        6
+      ],
+      "localCoordinate": [
+        259,
+        6
+      ],
+      "englishSha256": "7a23c8d6dfbcaffd0b8f3b605a2ce03b6b216961946364077369c506c70c2535",
+      "localHebrewSha256": "a8672b77ef47714ce0214c580365892f708b074f40c27f74abd52c957386382c",
+      "sourceHebrewSha256": "730e20b2c675004d5bb10bc313eff17d5aa04ebd3d044c52c5f6dbe26ccf2251",
+      "match": "same siman and seif, reviewed variant; translation follows source edition",
+      "variantNote": "Lemberg adds שם in two places in the gloss."
+    },
+    {
+      "sourceCoordinate": [
+        250,
+        4
+      ],
+      "localCoordinate": [
+        250,
+        4
+      ],
+      "englishSha256": "805049fbe4277aa1ec99c1c546d795c9de482a1b4627ff3f845685061ba7432b",
+      "displaySha256": "18f4f1c748b56735c0f09dac59de61f0bb864495f874d9db581155f12b98503a",
+      "localHebrewSha256": "4ac8c62c502560c35d18c3548e8f7e45f424425cea24c76b10bac18265ba21a5",
+      "sourceHebrewSha256": "b01688139da0e2a1e256fefa0983ca603e37f91b87acffbb81a6ef456c01d812",
+      "match": "same siman and seif; partial English, source edition variants disclosed in the reader",
+      "variantNote": "Partial translation: the Hebrew parenthetical about the weight of a dupondium is not translated; the source and Lemberg editions give different weights."
+    },
+    {
+      "sourceCoordinate": [
+        254,
+        2
+      ],
+      "localCoordinate": [
+        254,
+        2
+      ],
+      "englishSha256": "de8fe401cd65b10234bc38efa09db5e342eb1408d2c3bee20dc679f391a77e42",
+      "displaySha256": "ad6317d905dba2140eba7cfe9e5c20dadd7235cab907ed8c6c75e02d03277179",
+      "localHebrewSha256": "2d54af43551cd1365c85b675c81a7d45a81b55c5dac36b9991a3ddac5cd1c096",
+      "sourceHebrewSha256": "78f3b57f3261efb7f692ef9bdc3910afd3b0909800870626b0e69cb3bb8eb4a3",
+      "match": "same siman and seif; partial English, source edition variants disclosed in the reader",
+      "variantNote": "Partial translation: the source English does not translate the entire concluding gloss."
+    }
+  ],
+  "skipped": [],
+  "scope": "111 of 111 English source passages located at corresponding siman and seif; two are explicitly marked partial. Source version is incomplete for the whole work."
+}

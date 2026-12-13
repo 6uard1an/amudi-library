@@ -1,0 +1,80 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על גיטין א",
+   "revisionId": 1428450,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428450",
+   "textSha256": "ab3b6425b9d31a5fcd75172a86ac56839da0ca7a2f17e4f50a2e490af16beae6"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על גיטין ב",
+   "revisionId": 1428455,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428455",
+   "textSha256": "2c54a0f1a7dab2c5587dcb23886bdcd2700fbd1551f760e6960f45e91eb9d7b2"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על גיטין ג",
+   "revisionId": 1428460,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428460",
+   "textSha256": "a97601b4ffa1010c49208ee416a13233dbe0a336a7e61e0e5454db904217384b"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על גיטין ד",
+   "revisionId": 1428465,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428465",
+   "textSha256": "3e7eaac14329d1e125da02e1898cce3df8790ec99a161b89399816bd2f43c15f"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על גיטין ה",
+   "revisionId": 2737400,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2737400",
+   "textSha256": "6375664f2c35abcef3543d7db9259b139e6c47ffbbeaf600d8acf419795e31aa"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על גיטין ו",
+   "revisionId": 2737615,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2737615",
+   "textSha256": "70ad9ef4ce968783257bbd52d4c49b7f9165dba42012ac524c307bb8382de368"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על גיטין ז",
+   "revisionId": 1428480,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428480",
+   "textSha256": "8af87a303301c1979a71c35e1587a8362d6697043a255c7d3a407181fc217376"
+  },
+  {
+   "chapter": 8,
+   "title": "ברטנורא על גיטין ח",
+   "revisionId": 1428485,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428485",
+   "textSha256": "7ba7aa80edc8d4853be511719c760e16b467cb49f50046fc38efcae81f40d9b8"
+  },
+  {
+   "chapter": 9,
+   "title": "ברטנורא על גיטין ט",
+   "revisionId": 1428490,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428490",
+   "textSha256": "1ebc6066cc305adb4f8ac632f67aece8813488ab86851fe388d85a1a5e992632"
+  }
+ ],
+ "passages": 339,
+ "filledFromWikisource": 338,
+ "emptyPassages": 1,
+ "builtAt": "2026-11-27"
+}

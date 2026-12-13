@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "work": "Shulchan Arukh, Yoreh De'ah",
+  "edition": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+  "parentPath": "Rabbinic/Shulchan Arukh, Yoreh De'ah",
+  "sourceVersionsApi": "https://www.sefaria.org/api/texts/versions/Shulchan%20Arukh%2C%20Yoreh%20De%27ah",
+  "sourceVersionsSha256": "c1ec007fce5a11dbcfb38de05747e319492e6ffa1f207171d0af325dfeb0384a",
+  "sourceVersionsSnapshot": "Amudi/data/rights/shulchan-arukh-lemberg-source-evidence-20261030/7000b547fb7e9a0d-versions.json",
+  "sources": [
+    {
+      "language": "Hebrew",
+      "sourceUrl": "https://storage.googleapis.com/sefaria-export/json/Halakhah/Shulchan%20Arukh/Shulchan%20Arukh%2C%20Yoreh%20De%27ah/Hebrew/Ashlei%20Ravrevei%20Shulchan%20Aruch%20Yoreh%20Deah%2C%20Lemberg%2C%201888.json",
+      "sourceSnapshot": "Amudi/data/rights/shulchan-arukh-lemberg-source-evidence-20261030/853500e5a7f18ad7.json",
+      "sourceRawSha256": "9f6462d1385b933fbbd139fe196790f2fdd134cd827e9d1aa414b7d518d9a8f7",
+      "versionTitle": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002097765",
+      "providerLicense": "Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceSlots": 403,
+      "nonemptySimanim": 402,
+      "nonemptySegments": 3701
+    },
+    {
+      "language": "English",
+      "sourceUrl": "https://storage.googleapis.com/sefaria-export/json/Halakhah/Shulchan%20Arukh/Shulchan%20Arukh%2C%20Yoreh%20De%27ah/English/Sefaria%20Community%20Translation.json",
+      "sourceSnapshot": "Amudi/data/rights/shulchan-arukh-lemberg-source-evidence-20261030/c5365d5e20bbb4f2.json",
+      "sourceRawSha256": "55a7081ff397cd0234c94dc44dd0e4df132d0e5ee1710f544f81491efe45757c",
+      "versionTitle": "Sefaria Community Translation",
+      "versionSource": "https://www.sefaria.org",
+      "providerLicense": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSlots": 402,
+      "nonemptySimanim": 141,
+      "nonemptySegments": 892
+    }
+  ],
+  "englishPositionsWithoutHebrew": [
+    {
+      "siman": 185,
+      "seif": 5,
+      "reason": "English source position has no nonempty Hebrew in selected edition; preserved in English-only reading"
+    }
+  ],
+  "coverage": "Complete source array positions are preserved, including empty positions; this is not independent historical collation or proof of every possible edition variant. English coverage is partial.",
+  "changes": "Source strings retained exactly and split into numbered local siman files; English blank final slots added where source has no chapter. English seif positions lacking Hebrew remain available in English-only reading.",
+  "digitizationMethod": "The source exports do not identify their original digitization method. No OCR or new translation was performed by this import.",
+  "checkedAt": "2026-10-30"
+}

@@ -1,0 +1,165 @@
+{
+  "path": "Rabbinic/Esther Rabbah",
+  "work": "Esther Rabbah",
+  "checkedAt": "2026-10-30T04:24:29.329Z",
+  "sourceTitle": "Esther Rabbah",
+  "sourceVersion": "The Sefaria Midrash Rabbah, 2022",
+  "sourceUrl": "https://storage.googleapis.com/sefaria-export/json/Midrash/Aggadah/Midrash Rabbah/Esther Rabbah/English/The Sefaria Midrash Rabbah, 2022.json",
+  "sourceSnapshotPath": "Amudi/data/rights/original-source-completeness-cache-20261030/26dc55219d5f2277fd1d.json",
+  "sourceRawSha256": "307fbdd4dc76d4c0580b4adddaef7424a1c3bef0b4ee7855163f74fda5375256",
+  "currentVersionEvidence": {
+    "url": "https://www.sefaria.org/api/texts/versions/Esther%20Rabbah",
+    "rawSha256": "f46adaea81c99455ee9220816bc162957bb0b6f5de5e348a04f50f221e09381e",
+    "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+    "license": "CC-BY"
+  },
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "providerLicenseVersionEvidence": [],
+  "attribution": "Esther Rabbah · The Sefaria Midrash Rabbah, 2022 · http://sefaria.org · [<b>Managing Editor:</b> Jason Rappoport<br><b>Translator:</b> Joshua Schreier<br><b>Editor:</b> Michael Siev<br><b>Editor:</b> Yaacov Francus<br><b>Copy-editor:</b> Deborah Meghnagi Bailey<br><b>Copy-editor:</b> Ilana Sobel]",
+  "changes": "Restore omitted exact typed selected-source paragraphs. Preserve every existing chapter file and ID. Named appended chapters and chapterOrder preserve source order except explicitly documented in-chapter source additions. Other translation slots are empty unless a separately verified translation exists. No OCR or new translation.",
+  "oldChapterCount": 10,
+  "newChapterCount": 11,
+  "chapterOrder": [
+    11,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "chapterLabels": {
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "4": "4",
+    "5": "5",
+    "6": "6",
+    "7": "7",
+    "8": "8",
+    "9": "9",
+    "10": "10",
+    "11": "Petichta"
+  },
+  "existingChapterHashes": [
+    {
+      "file": "Original/1.json",
+      "sha256": "278927740f605c60606589cbfbe026aa111f5994e697b0f55a892af8103a9521"
+    },
+    {
+      "file": "Original/2.json",
+      "sha256": "e8bd89a96bdb41316735fe90b664151a1e3d2c0e24b50f26b1fa7db097fbc8f2"
+    },
+    {
+      "file": "Original/3.json",
+      "sha256": "f5418e8c4e3fd2181a9b897dd1b56575f0990169356af5d5f717ab1966d34880"
+    },
+    {
+      "file": "Original/4.json",
+      "sha256": "93ad4fe3d8213cb16ec4da9e9797a6a9c1267b271466222e824648579a6609e4"
+    },
+    {
+      "file": "Original/5.json",
+      "sha256": "55b685eee1dc2aa072d332e1b6d4ccc1468f73a40d1a71b444e3908165334ee6"
+    },
+    {
+      "file": "Original/6.json",
+      "sha256": "b2723f3b599b0ae357640d8a9d7694bf6c4b600fd96f7a5183cebbd14b16c54b"
+    },
+    {
+      "file": "Original/7.json",
+      "sha256": "be113892eef36198d5a363bd155a2e72fa340654d419fc727d04cf672c03c397"
+    },
+    {
+      "file": "Original/8.json",
+      "sha256": "8b464c5567e0699b4652a5b66348c7028d8d3123ea49bf26c6f1a05588f25ee0"
+    },
+    {
+      "file": "Original/9.json",
+      "sha256": "883a7ba15edbd9af936723a9f757f3db7f9dc8e140d0f24c1fabc2185e81dbd6"
+    },
+    {
+      "file": "Original/10.json",
+      "sha256": "07df6887283abff4221c0ee6ed39533683c822cad603345844a4fb1e9e6e41c8"
+    }
+  ],
+  "additions": [
+    {
+      "chapter": 11,
+      "label": "Petichta",
+      "start": 0,
+      "end": 12,
+      "sourcePositions": [
+        [
+          "Petichta",
+          1
+        ],
+        [
+          "Petichta",
+          2
+        ],
+        [
+          "Petichta",
+          3
+        ],
+        [
+          "Petichta",
+          4
+        ],
+        [
+          "Petichta",
+          5
+        ],
+        [
+          "Petichta",
+          6
+        ],
+        [
+          "Petichta",
+          7
+        ],
+        [
+          "Petichta",
+          8
+        ],
+        [
+          "Petichta",
+          9
+        ],
+        [
+          "Petichta",
+          10
+        ],
+        [
+          "Petichta",
+          11
+        ],
+        [
+          "Petichta",
+          12
+        ]
+      ],
+      "paragraphs": 12,
+      "inChapterSupplementTo": null,
+      "outputs": [
+        {
+          "file": "Original/11.json",
+          "sha256": "4fec272729993ef9bd0bb1ebf414b734cabe56f2f1d3e205973bff93fbf5964b",
+          "nonempty": true
+        },
+        {
+          "file": "Sefaria Community Translation (source mapped)/11.json",
+          "sha256": "eec2302460540858a8c3fd1ca9c47fc78d3f57ed97fc1785492026af5713f233",
+          "nonempty": false
+        }
+      ]
+    }
+  ],
+  "restoredParagraphs": 12,
+  "limitations": "Conservation of the selected edition, which can itself be incomplete or in English. Existing historical source wording remains. An in-chapter supplement, if any, is labeled separately to preserve historic citations. This is not whole-work critical-edition completeness."
+}

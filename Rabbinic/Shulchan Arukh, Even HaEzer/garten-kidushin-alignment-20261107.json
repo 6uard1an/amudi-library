@@ -1,0 +1,989 @@
+{
+  "englishSource": "https://storage.googleapis.com/sefaria-export/json/Halakhah/Shulchan%20Arukh/Shulchan%20Arukh%2C%20Even%20HaEzer/English/Hilchot%20Kidushin%2C%20trans.%20by%20Steven%20H.%20Garten.%20HUC%2C%201975.json",
+  "englishSourceSha256": "699ab5114d925727bb6ee93e2ca0120114bf4ae781e0a98bf5efcce57192c830",
+  "hebrewSource": "https://storage.googleapis.com/sefaria-export/json/Halakhah/Shulchan%20Arukh/Shulchan%20Arukh%2C%20Even%20HaEzer/Hebrew/Torat%20Emet%20357.json",
+  "hebrewSourceSha256": "41cd54c0219ba5425800066669229fefd6968fd3ba47bf38f0fc40a5845d1a17",
+  "versionsApi": "https://www.sefaria.org/api/texts/versions/Shulchan%20Arukh%2C%20Even%20HaEzer",
+  "versionsSha256": "15891bf8913036705c0c7d79585dd01077b412c4ed532094bcce1e4b9964f741",
+  "providerLicense": "CC-BY",
+  "publicationEvidence": "http://library.huc.edu/pdf/theses/Garten%20Steven%20Howard-CN-Rab-1975%20rdf.pdf",
+  "attribution": "Shulchan Arukh, Even HaEzer, Hilchot Kidushin, translated by Steven H. Garten; Hebrew Union College, 1975; digitized by Sefaria.",
+  "changes": "Existing source text converted to Amudi JSON and placed at corresponding source sections after verifying every affected Hebrew chapter against the local edition. No OCR or new translation.",
+  "scope": "97 passages in sections 34–38 only; not a complete translation.",
+  "mappings": [
+    {
+      "sourceCoordinate": [
+        34,
+        1
+      ],
+      "localChapter": 34,
+      "localPosition": 1,
+      "sourceHebrewSha256": "07913f98300962b4a0ad1e74736e818d895b7fb81a690ee9d04dd4d4a055cb9f",
+      "englishSha256": "58ba7284c5b1fa45aa99b4ad08e1603d308011f680f9dd2c63aad60649d654b5"
+    },
+    {
+      "sourceCoordinate": [
+        34,
+        2
+      ],
+      "localChapter": 34,
+      "localPosition": 2,
+      "sourceHebrewSha256": "67650cc6ae18194ea1ec51dd66c7a07b1ebdc9555f2e79878ac32da0e779cc1e",
+      "englishSha256": "e810a3b493701a247af89d7b3df7e3131930be116b05d2e7e89b115c25a26a4a"
+    },
+    {
+      "sourceCoordinate": [
+        34,
+        3
+      ],
+      "localChapter": 34,
+      "localPosition": 3,
+      "sourceHebrewSha256": "c5b5677a65bf1d2d6fbee752d9062910531fe57de0bc75456e3921b0835d49bf",
+      "englishSha256": "effbe8bdeaa22c81d332820f03e7a169cbab3a964eb41ca5bb3dc89934e8c939"
+    },
+    {
+      "sourceCoordinate": [
+        34,
+        4
+      ],
+      "localChapter": 34,
+      "localPosition": 4,
+      "sourceHebrewSha256": "317dc544ddf8cfa3a738dce57cb8597f9f1e0163c27c2fdddded968441738302",
+      "englishSha256": "fa8f60828177f421b7693492c6b3f990bdf0b7df6dfd095015378824aeba1ab0"
+    },
+    {
+      "sourceCoordinate": [
+        35,
+        1
+      ],
+      "localChapter": 35,
+      "localPosition": 1,
+      "sourceHebrewSha256": "1594a6101dbc3a977f10c4d321ad7681dfec84fd25860149a075cc7ba01f0e3e",
+      "englishSha256": "d44c029fbd9dec57005a972b7860100ac3420ed7a631e3fe086e5eb6d1f862f3"
+    },
+    {
+      "sourceCoordinate": [
+        35,
+        2
+      ],
+      "localChapter": 35,
+      "localPosition": 2,
+      "sourceHebrewSha256": "20f970390df16a54b3e17e7240f147453e7a1065d616972a5ce6b6e4d2f4cfec",
+      "englishSha256": "86ca621f244e4a79d12593f36d3ef8440a448fe6ef2b64eac7033a60c06b201e"
+    },
+    {
+      "sourceCoordinate": [
+        35,
+        3
+      ],
+      "localChapter": 35,
+      "localPosition": 3,
+      "sourceHebrewSha256": "1d5c2af3e26c8bfd0a73ebe99fdcebaf4e8e375f9245f029d2792a24d4453a38",
+      "englishSha256": "ef558ad8efecc283d5a086a80a897f9a399996e063c2e0b57a895fa7e2841629"
+    },
+    {
+      "sourceCoordinate": [
+        35,
+        4
+      ],
+      "localChapter": 35,
+      "localPosition": 4,
+      "sourceHebrewSha256": "3a4a9a89ba248c2b69144cf6106741bae2f2c630557daf11165ff6d6e9360006",
+      "englishSha256": "bb4cbb6175c8dba936bd7603cc438e10a07f613ef631e902e279837c76f9d97b"
+    },
+    {
+      "sourceCoordinate": [
+        35,
+        5
+      ],
+      "localChapter": 35,
+      "localPosition": 5,
+      "sourceHebrewSha256": "c737325bea372de1e2b9a5b8742309100c728e3548fc0fcff67d4858e643ec12",
+      "englishSha256": "b4940fbe193f0984e6d82d25f41c020d96201bb95090e814899e9f3d2f3e66a0"
+    },
+    {
+      "sourceCoordinate": [
+        35,
+        6
+      ],
+      "localChapter": 35,
+      "localPosition": 6,
+      "sourceHebrewSha256": "090c4949caaf0f0350cbfbb8cf6e14169aa49eaf7aa0cca9654904ac73c2f8c3",
+      "englishSha256": "9fd1ada7671ed99743bd5b14cc418b06004584216e185f258c2c6e8d636cceb0"
+    },
+    {
+      "sourceCoordinate": [
+        35,
+        7
+      ],
+      "localChapter": 35,
+      "localPosition": 7,
+      "sourceHebrewSha256": "0eadc22c55739d3b937281c68f973b12a86e4d705fdb1d728f906f4b425aa042",
+      "englishSha256": "c1733153ef869133dfcc0afb561cdbbf8b83c0057d2792517e594827878a457c"
+    },
+    {
+      "sourceCoordinate": [
+        35,
+        8
+      ],
+      "localChapter": 35,
+      "localPosition": 8,
+      "sourceHebrewSha256": "e2222ffddf954ae68d6ef37e7b1bc77b1fdf0ce319ce7d2b02c0545b69d6c1b9",
+      "englishSha256": "ab2d6e3a7b8fd52c9348d318879a935f37876219b4bb0d98006fa6b5266e50d5"
+    },
+    {
+      "sourceCoordinate": [
+        35,
+        9
+      ],
+      "localChapter": 35,
+      "localPosition": 9,
+      "sourceHebrewSha256": "c8aa29690160c239bca051d1c28975161f5b26fa55feb97b8a7ed918552f055d",
+      "englishSha256": "5a2f32d26e25642d4eef0e8676308275dfe99f3695fc3f334f06be358461e338"
+    },
+    {
+      "sourceCoordinate": [
+        35,
+        10
+      ],
+      "localChapter": 35,
+      "localPosition": 10,
+      "sourceHebrewSha256": "dc9865f42099f5d6099fbdb265fd7a27ca08113b216fd48a5b7fc5cbf2735e45",
+      "englishSha256": "f0684755b39744b20d7974f775dd661e06d5e2c0263706c843172185205964bd"
+    },
+    {
+      "sourceCoordinate": [
+        35,
+        11
+      ],
+      "localChapter": 35,
+      "localPosition": 11,
+      "sourceHebrewSha256": "6f7ab1d546703582f8c553a87f5493eff0897283ffa65acfd536bad26c2d7798",
+      "englishSha256": "a2b39738fcaa26ac8434cb0e17fb24898554ddd197c0e5c2a20cd89f29aa44fe"
+    },
+    {
+      "sourceCoordinate": [
+        35,
+        12
+      ],
+      "localChapter": 35,
+      "localPosition": 12,
+      "sourceHebrewSha256": "d8bbb3981dc8285c72f0d9801c90b37fc8c17690d0b42093411f8645e80b06a8",
+      "englishSha256": "60118e3305a7ca0adb89f90a799df8940faa9e1701d050a38e304a859941e0b9"
+    },
+    {
+      "sourceCoordinate": [
+        35,
+        13
+      ],
+      "localChapter": 35,
+      "localPosition": 13,
+      "sourceHebrewSha256": "d3325fa3847d500e34f5ad453b63122d4cabbb4af97451bcc1f1b895b1096360",
+      "englishSha256": "04211d61efe108c8c6077ee6e9488ba07d2735794e588cf38c05af223ecdff71"
+    },
+    {
+      "sourceCoordinate": [
+        35,
+        14
+      ],
+      "localChapter": 35,
+      "localPosition": 14,
+      "sourceHebrewSha256": "4b9b9850ac37ab9ebdee7ee41d46ac1f271075893e1eecef6a565ea6ff5f2e08",
+      "englishSha256": "64518e771608bf742814ff16107e5a9bf878ef6cfbf03e739ba5f6f7f4001233"
+    },
+    {
+      "sourceCoordinate": [
+        35,
+        15
+      ],
+      "localChapter": 35,
+      "localPosition": 15,
+      "sourceHebrewSha256": "5d9666ed5f4e9ac72aba7742ff56858a8165dc08abe5252c1b9c4d6479490752",
+      "englishSha256": "c6f6205fb073453edcd68b93341dc8bdc6a5dd42cebd8638e3efc75bc7a83a1d"
+    },
+    {
+      "sourceCoordinate": [
+        36,
+        1
+      ],
+      "localChapter": 36,
+      "localPosition": 1,
+      "sourceHebrewSha256": "3003ed37912b11d4fe3c50fa7dd5ae860d8fbd7b7ec8e5566c53d6ac5a073f86",
+      "englishSha256": "d3444f34424982bfbc7d4ae021c78cdb47fd76c8815a61f97415cf3e5757e8a2"
+    },
+    {
+      "sourceCoordinate": [
+        36,
+        2
+      ],
+      "localChapter": 36,
+      "localPosition": 2,
+      "sourceHebrewSha256": "fae982aa9c30b9a7aa9eb0f04a9f6db3009d370b1667ace505ef5d35b2fa4ab2",
+      "englishSha256": "f334c8d8b9101f2c9a837b6cde254d2b35aaa5d8e051ab8b092ae0d50880ee40"
+    },
+    {
+      "sourceCoordinate": [
+        36,
+        3
+      ],
+      "localChapter": 36,
+      "localPosition": 3,
+      "sourceHebrewSha256": "2da1e7f8b7b9741fa6f7682783f036b1d4eef4955bd2eedf7ef97cff96b47419",
+      "englishSha256": "5c787b0b916d68d434b23685acc4877338b4f72d266e0ce8860918a5ab7e24f5"
+    },
+    {
+      "sourceCoordinate": [
+        36,
+        4
+      ],
+      "localChapter": 36,
+      "localPosition": 4,
+      "sourceHebrewSha256": "228972ed40cc44460343f2244e5d2c082e7c1593bb044500ee2aef07bc1d55c2",
+      "englishSha256": "9288f6549b5e4df9bb81b22f4f3670bc689a78814a94005e4ef1bd77ef6bc080"
+    },
+    {
+      "sourceCoordinate": [
+        36,
+        5
+      ],
+      "localChapter": 36,
+      "localPosition": 5,
+      "sourceHebrewSha256": "76087126e787b1d1e9d1e4895022110cbea08ad1dcafd5c45acd5c457bf3dea3",
+      "englishSha256": "39c30e693759dd6a6e88ea00b5cee6e5497b99d0520bc45a0e53a8f04fe38235"
+    },
+    {
+      "sourceCoordinate": [
+        36,
+        6
+      ],
+      "localChapter": 36,
+      "localPosition": 6,
+      "sourceHebrewSha256": "b0a72a1ac686de8bd5d77c5d592153797aa2552ff8f213cdec3b20f66ad48bb0",
+      "englishSha256": "4e7df23c72024d60d9c703d566751dcb3d393adf5690094339f816f58f370f86"
+    },
+    {
+      "sourceCoordinate": [
+        36,
+        7
+      ],
+      "localChapter": 36,
+      "localPosition": 7,
+      "sourceHebrewSha256": "491888a574da2306b0d07af7562215f6d6db4c6a7e2f1f231abda2250c383eed",
+      "englishSha256": "2ed055ed64cc8761579728d6730b1c79a87a039f5f09d6cd94a6d69b54c6372c"
+    },
+    {
+      "sourceCoordinate": [
+        36,
+        8
+      ],
+      "localChapter": 36,
+      "localPosition": 8,
+      "sourceHebrewSha256": "53f84b2614ab17787abf7fd4ef1ef1951f44ce55dd9618c37da31be736370b77",
+      "englishSha256": "5a12b40869104bc318f2ff5e0f52d48861fc92d57001121e85528bf78c5aec5f"
+    },
+    {
+      "sourceCoordinate": [
+        36,
+        9
+      ],
+      "localChapter": 36,
+      "localPosition": 9,
+      "sourceHebrewSha256": "be3657ad2ba7ad94ca9f10b267fb2e67204a7d9d45dbc9e790bd4183f9a47a8d",
+      "englishSha256": "90fe38e02270d21687698239cbca657aeba8bb5c622b3152ac9ce722f10f4fe2"
+    },
+    {
+      "sourceCoordinate": [
+        36,
+        10
+      ],
+      "localChapter": 36,
+      "localPosition": 10,
+      "sourceHebrewSha256": "5439b08c9216063bca008fe1a4a34496e89dba1c0c4e21c1edd6a69cdeeff8da",
+      "englishSha256": "f551b906135b7b3f703a2710b5cb0904c5765e3f0c7c59256b2a040649e2e4da"
+    },
+    {
+      "sourceCoordinate": [
+        36,
+        11
+      ],
+      "localChapter": 36,
+      "localPosition": 11,
+      "sourceHebrewSha256": "6ef87dfd32a33386e5e4c277fb15a18833d0f4d3854b53295d54b94e784e53d5",
+      "englishSha256": "1bfed3f3239b7e2fe9e21894805ff9400761bbee6115865ca48b1ac0f61502c6"
+    },
+    {
+      "sourceCoordinate": [
+        36,
+        12
+      ],
+      "localChapter": 36,
+      "localPosition": 12,
+      "sourceHebrewSha256": "718a14994868e4889e178eebe63366f689c1bfc4e38cb4abd49b55add0470698",
+      "englishSha256": "471a9b8cee304aff899bfc6dc3e543ddb2d6703d4a2f2b738006d9640e0e40b2"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        1
+      ],
+      "localChapter": 37,
+      "localPosition": 1,
+      "sourceHebrewSha256": "11616954b76c94ddfdda39d48c7c5763cfe98ff60744d272f91e6c10af0c6295",
+      "englishSha256": "b66a77931d1d8c54db26712ca331cfe9968e207f273e0f020801cb75f7d2fa85"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        2
+      ],
+      "localChapter": 37,
+      "localPosition": 2,
+      "sourceHebrewSha256": "83506e8d85269897840e3075b5dd10434b9f0d41e382247bb1e2683ba0c4d954",
+      "englishSha256": "e6df747fd4effa9d8e4d741a9ef463797bb390b00570df4d411247f7cccd85cf"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        3
+      ],
+      "localChapter": 37,
+      "localPosition": 3,
+      "sourceHebrewSha256": "720ed86c8bf278ae1bcfaf134d05a89d98c657e57289d055913962d9473a55e7",
+      "englishSha256": "4d2af7c597ca43615c3462ef35314df0110a63627e8e9399b02e4d5032e4370b"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        4
+      ],
+      "localChapter": 37,
+      "localPosition": 4,
+      "sourceHebrewSha256": "d5a9bc5a03d0106aefb8088348adfbbe80b04294bd4315e02c758d91326b604c",
+      "englishSha256": "320895f2cd445688e4f9e7f398a264d8efc7b5a65ddfee87c9e237815aa89bcc"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        5
+      ],
+      "localChapter": 37,
+      "localPosition": 5,
+      "sourceHebrewSha256": "c76f4ec2c752049a108cc3a7f0a2e19a39842b072d8e68d19a5f00a70f254df6",
+      "englishSha256": "87c397847658e2923f7623c9c38783d1d344717a1500cc692ac6c6803a8ea67f"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        6
+      ],
+      "localChapter": 37,
+      "localPosition": 6,
+      "sourceHebrewSha256": "f885267c7e2b633fdbc8f66d8a8ee684a54309e71d5c561379415ec8c28dad42",
+      "englishSha256": "f12cbc9e8baa8970bc7cbef5e4e3d63891bd9c902d77f4839c6d7b766bae4304"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        7
+      ],
+      "localChapter": 37,
+      "localPosition": 7,
+      "sourceHebrewSha256": "c75605da28865303e46487a977c7ac050bd458c0c0e669b18abcbdd0ee16e107",
+      "englishSha256": "cdf23959a7faa21d19b0fce641dedd9bdbe5458c861b09f348131e9a51a2c227"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        8
+      ],
+      "localChapter": 37,
+      "localPosition": 8,
+      "sourceHebrewSha256": "88a5fae21cb6e9717032ff354823c7a1118382bc0a4934954a61257075261a2e",
+      "englishSha256": "b7c55829c2d636f94311d1a6e6dd25b21064725855ad64732e742b9ca79424c8"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        9
+      ],
+      "localChapter": 37,
+      "localPosition": 9,
+      "sourceHebrewSha256": "25dfec733d8838fa13afe39692d3aeaa90af1dbf4574e6a67baee3d7b6f121b3",
+      "englishSha256": "c618c085cadc268db0d625620c24f46850a55f78c091f401797691e19ac4c482"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        10
+      ],
+      "localChapter": 37,
+      "localPosition": 10,
+      "sourceHebrewSha256": "63a0abaee10ca6834de80713bcdffb976e32d3c6c96aa39ec37e7b51735bfb18",
+      "englishSha256": "1e53d4bcfde5c30193ed0b966354b83edcfeff47a528a69464e7a7f9020d38b4"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        11
+      ],
+      "localChapter": 37,
+      "localPosition": 11,
+      "sourceHebrewSha256": "48b7914ac5cdf893c37685b3789650036d68c4f5d77d42dc1ad85b40d49b9856",
+      "englishSha256": "ffd31fb2970dee3c106351b14367c8bf7c140a75e87a02a999d0fb9087796593"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        12
+      ],
+      "localChapter": 37,
+      "localPosition": 12,
+      "sourceHebrewSha256": "4b3a10295b94a42f41be4cb31e1961430fbc696f06c8d6a48118aa0496177d37",
+      "englishSha256": "9bb73414e6b34a8b92f1ff39ee00aed329d2da85856c8701fa36f876cc5ea7ca"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        13
+      ],
+      "localChapter": 37,
+      "localPosition": 13,
+      "sourceHebrewSha256": "6ad58b46e8a46256096bf3e21d8b2e349bc4787e9095ae662b7adbf9d1e7e3bc",
+      "englishSha256": "2709d7efd7d78a4838ac85ad54c3eb7ff5e091a2ca6dd171cec1f5ced0a742c9"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        14
+      ],
+      "localChapter": 37,
+      "localPosition": 14,
+      "sourceHebrewSha256": "10e8c81eedbcea5867503c3cae32571d1271c32090d7f2cf12aebd2c648c4f64",
+      "englishSha256": "d0c4f90d7de23433b5c16e52b10a983cc330bf2f328683cc3b8223e5194eacd2"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        15
+      ],
+      "localChapter": 37,
+      "localPosition": 15,
+      "sourceHebrewSha256": "63f3d326935a7b64f8b43ea4adb38bb63a28d53cd553978b77bff0af89223d55",
+      "englishSha256": "3a37371ba4aa67f123afabe9ea47cdd80d706dfec3d2690d87804314ffd67d2c"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        16
+      ],
+      "localChapter": 37,
+      "localPosition": 16,
+      "sourceHebrewSha256": "0486c276b3ae23fcaec10dce720adc0365c100c74fda2d44a76fab21d0780671",
+      "englishSha256": "ec8e744d15ac7018467684cba780cb55f00160e2ec2a944711a1cad0e6821b94"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        17
+      ],
+      "localChapter": 37,
+      "localPosition": 17,
+      "sourceHebrewSha256": "1c1b7df4fcd704d625e011660f5c8c987bb4553176987a8a1026e0e1336f5906",
+      "englishSha256": "adffe5da8785e5d916e5ffd01884a8d106517801839ca024419eab0601708e01"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        18
+      ],
+      "localChapter": 37,
+      "localPosition": 18,
+      "sourceHebrewSha256": "caaf47cb70b3919aa7a6b59d47465dadf0767fc0bcc2f4b50fa0488d813026dc",
+      "englishSha256": "2bdcfc507afa4a315d5bdba3f42aaa0b3748ef5500b934f2cecb6a201431bea3"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        19
+      ],
+      "localChapter": 37,
+      "localPosition": 19,
+      "sourceHebrewSha256": "599ed8ad952d865523773ca0e010bb84f8a8bc94d082bd41cbbd493c5f7a3aa6",
+      "englishSha256": "8abcd8d7bdc237e7234976a5b9f5f45200fa6e6dc16af1384ff975fe75f6fa29"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        20
+      ],
+      "localChapter": 37,
+      "localPosition": 20,
+      "sourceHebrewSha256": "a080fdd4a161ce3789be51d8b4fa1669e517ba95f765fd10d139085812797c3b",
+      "englishSha256": "5029f133b637e892e14c1ed77b6fbb17d9bff77e59034a2bb7441c369b953402"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        21
+      ],
+      "localChapter": 37,
+      "localPosition": 21,
+      "sourceHebrewSha256": "c1d8d323996326f5b46fa83f0fc224cbec9c64492a19356ce82076768bb2f536",
+      "englishSha256": "83664d74615b22ef71b2927de81f45a989953e6e7f5753655a11cf2adf803b7e"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        22
+      ],
+      "localChapter": 37,
+      "localPosition": 22,
+      "sourceHebrewSha256": "acbee23bc210fa2741b91e9081d77796bc4d025c0a2d42f0b1ea5701ba34d492",
+      "englishSha256": "e581af8798ae43562ebd117b874b679fdc0d7499b569632c1d4f4936014b7656"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        23
+      ],
+      "localChapter": 37,
+      "localPosition": 23,
+      "sourceHebrewSha256": "3011ac3e046b588abb76c5d9e4345dc8a84961fa82a317e41ede65d1415facb4",
+      "englishSha256": "1e8e71ffa552abbe16dd507883367970372d99800eb58a8405f6be82c643085d"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        24
+      ],
+      "localChapter": 37,
+      "localPosition": 24,
+      "sourceHebrewSha256": "5af704db604c935cd627d188f42c431d31544be8ecc2d5eb9ee59bf5f23d948b",
+      "englishSha256": "f0d749ccf9c8b4abd8768c5bab73f7bf5b65ae906cd7b54c090c566290b3c57f"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        25
+      ],
+      "localChapter": 37,
+      "localPosition": 25,
+      "sourceHebrewSha256": "cfe24fb6d9874c2893d7c4f00b06f674091d2c9ba9bf86e4666dc22e58bcd76a",
+      "englishSha256": "bac21dc8272f35e328c8cdadbbfb350997c8969f4d7015421faff2d89cf42804"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        26
+      ],
+      "localChapter": 37,
+      "localPosition": 26,
+      "sourceHebrewSha256": "41178fe741c07395ea287d78dbd9ed95f1749b4fbc4d3f4e9892e553298e04f8",
+      "englishSha256": "8648cabdd57767d67128d0b00d6cc4e01ef8a6d9d73d05d0f4a4dc4696ceceb4"
+    },
+    {
+      "sourceCoordinate": [
+        37,
+        27
+      ],
+      "localChapter": 37,
+      "localPosition": 27,
+      "sourceHebrewSha256": "998f1713ea484f4264c2e1c727b51686b64467d2035f94a957c7e46ad7e6ca86",
+      "englishSha256": "9f1dbc7274cd0f796fd2648b9973f7dcecce6bc9199fdabf912987309ab81216"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        1
+      ],
+      "localChapter": 38,
+      "localPosition": 1,
+      "sourceHebrewSha256": "739686fc27fdd61e28c7721df7e5c9f075b52a416ddb2239ca28ac506599bf27",
+      "englishSha256": "181c5115ad7e41a052ca1dab24ac3650034a91228f1e585a7cbf9ee5b3fb3bbc"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        2
+      ],
+      "localChapter": 38,
+      "localPosition": 2,
+      "sourceHebrewSha256": "831966087cec2832f60badc460d762e8e2d93923f5cccb43d02d6e8edc802632",
+      "englishSha256": "199bbb28e88b16510b09a13a2c426837a90d1c9ca05fe304ec3fe6ae6fd8dd62"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        3
+      ],
+      "localChapter": 38,
+      "localPosition": 3,
+      "sourceHebrewSha256": "4445a70265aea21416fbe41c3fced4d2bce9037ade49d3a5b3b407c5cf7f73fe",
+      "englishSha256": "65b63a357ff065c49f146c412266362e4ab9aec88db9d13de2725773fb7b0442"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        4
+      ],
+      "localChapter": 38,
+      "localPosition": 4,
+      "sourceHebrewSha256": "a543c7de5d8085e83b1998f22f50b4beabad692ba38937fc7a40ccba9dc10173",
+      "englishSha256": "f7b0de4d51bef1c64bc2a4024c2f913e193d715d3ac7376f8a4962e8422bebf5"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        5
+      ],
+      "localChapter": 38,
+      "localPosition": 5,
+      "sourceHebrewSha256": "2c160a072e29e0cb851e78e8b5bcf94be7c4a244d69fcab56ddc09dc78c16af2",
+      "englishSha256": "99f2eaad5a018924494f73d85831a5e4922b958290739d972e42a7bdf41a5342"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        6
+      ],
+      "localChapter": 38,
+      "localPosition": 6,
+      "sourceHebrewSha256": "ecc689d840d3ec55d3375d6e7da77b5082ccc789360d502c74bee872d93dabbd",
+      "englishSha256": "76d761578a16dc7fa2b642df4fbecaa0b21f8189132eec7930de742155914071"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        7
+      ],
+      "localChapter": 38,
+      "localPosition": 7,
+      "sourceHebrewSha256": "2dcce56ae7963a8ca9413ace5d26da14433d18f057f0035f4dd44fe993c1ea4c",
+      "englishSha256": "b097a050141279dba4f21dc6893c38ecac3c509dbf72344082b856a61e5bd22f"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        8
+      ],
+      "localChapter": 38,
+      "localPosition": 8,
+      "sourceHebrewSha256": "52cf132cf0fdb2e031f21e5d83c29ff85d905b66b3e481e7f00c4e4bead5f934",
+      "englishSha256": "9ab3f7041275ba734cb166859af063196a23de07be14432bdf1c3925d5b994b1"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        9
+      ],
+      "localChapter": 38,
+      "localPosition": 9,
+      "sourceHebrewSha256": "1b617899304c9423c7b9db6445287094435cf71df71c6791b67efebe9c9eb2df",
+      "englishSha256": "0021748981189482121715e6376fa50c430fc136ed9b071be2625b19f1b09b7a"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        10
+      ],
+      "localChapter": 38,
+      "localPosition": 10,
+      "sourceHebrewSha256": "7b82f682dfe40b149eed9283679756f31e5c2292c17d245de3b415b3d88df369",
+      "englishSha256": "aba95b3fbf74b12c3585e7633f2bd99b7b4d8f28884151c6ca145cfd0d4d0254"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        11
+      ],
+      "localChapter": 38,
+      "localPosition": 11,
+      "sourceHebrewSha256": "9df5a3d6d644e566f28a58f8dfe05029037444e83f31434e0de31d65d35611ad",
+      "englishSha256": "ee08bf9ae390750764263bd1e1e6f48631bd51fecf40a3aabd096397cae520e9"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        12
+      ],
+      "localChapter": 38,
+      "localPosition": 12,
+      "sourceHebrewSha256": "76e362aaea11b513ba3b4987cea4ccb87e598f50f3a78c25586ed7da1a9fd4a3",
+      "englishSha256": "79f899ff19a495413864455dc89c9cb5c434e407bf493d8718ac19c88212251f"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        13
+      ],
+      "localChapter": 38,
+      "localPosition": 13,
+      "sourceHebrewSha256": "14b6e5c0fe21280f935a9542ebe603f325c6f59cc19b8c3794372f35d1c47e1d",
+      "englishSha256": "103a1e5abe451622ef0d09a70815bbfa74a3f7fc802b23b29926cd398a1690a3"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        14
+      ],
+      "localChapter": 38,
+      "localPosition": 14,
+      "sourceHebrewSha256": "a0a5afeaaa844e15ff277b8394100c086f8d292a5317453b4ce62a1a1d2912ae",
+      "englishSha256": "917f6c7af55424cec7bccccd00f7fc544bf014cceab3c55c45d09a8aa12f95f3"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        15
+      ],
+      "localChapter": 38,
+      "localPosition": 15,
+      "sourceHebrewSha256": "ab692cf75a28a31c8d061c797cfdd3ba450324e206d01b96357783a6d6cb8ec9",
+      "englishSha256": "e00d3870f3615a21d8b563d7d1de07ecac174a5271b14265612864d527e2cdc3"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        16
+      ],
+      "localChapter": 38,
+      "localPosition": 16,
+      "sourceHebrewSha256": "f379f443a0d31b3ece5ccf369c152f86edcc9008805050b56a6b8083247625a5",
+      "englishSha256": "310eaa99bf182422928b3c48705883f35c891d1b755d536bfe3d3f86f24e1724"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        17
+      ],
+      "localChapter": 38,
+      "localPosition": 17,
+      "sourceHebrewSha256": "10df6e52fc74d4c504b6e8d90498f95bb9d3946caa525efc8e8e67592029181e",
+      "englishSha256": "db15b3b12ab2a67803ec8764b8c7397c3b3319d7214af6333d42399b23e9597f"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        18
+      ],
+      "localChapter": 38,
+      "localPosition": 18,
+      "sourceHebrewSha256": "3f51f220421ae2512c9aa54ebd65bfa49fcffda116adc10052f14e033a754a43",
+      "englishSha256": "459d6268580a61877e8369894113ff1055fa2202a15a98310bf42cb622370fb4"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        19
+      ],
+      "localChapter": 38,
+      "localPosition": 19,
+      "sourceHebrewSha256": "0fa27f90db7e76d84e8aab288250d3782ab5ca2b9dab4bcea49aa6ad4cec6102",
+      "englishSha256": "e2775dab0456139b8b12e712bf0af714df82fbecf47f389a3103a324240f61d8"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        20
+      ],
+      "localChapter": 38,
+      "localPosition": 20,
+      "sourceHebrewSha256": "f705d7ce93980ebded21501671ea72887260a7f0b0c6989f2e0d826007a87d97",
+      "englishSha256": "5ffaaedcbd42cca29556e0fb942525c36cce87dda65975c52ab23bc596d275dc"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        21
+      ],
+      "localChapter": 38,
+      "localPosition": 21,
+      "sourceHebrewSha256": "1fb58a6159676d9afe24c7c0bbfd9f9aeb7c1e1c03d4c7d95986ce3eff505c37",
+      "englishSha256": "4038a89a86fcef320473ca35d709ed81e9152289d4f90a0d230d59c828b47b99"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        22
+      ],
+      "localChapter": 38,
+      "localPosition": 22,
+      "sourceHebrewSha256": "acccf0d9ba771b431c5d333393bf5f708a7547d7d2352d97662664a601886f69",
+      "englishSha256": "90cfbb68312b3a6147355ce5e647dd30663bc5a238789ad283e3faa96bff2527"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        23
+      ],
+      "localChapter": 38,
+      "localPosition": 23,
+      "sourceHebrewSha256": "1470f3db6ab8394532adb98b1a929476f8ba038a537f3d730937f3cad0adb317",
+      "englishSha256": "ccfdad905056ed6da221886956d833e89786d6b39bcc3396e31306f3ade8e064"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        24
+      ],
+      "localChapter": 38,
+      "localPosition": 24,
+      "sourceHebrewSha256": "5798b21c395e790907081d31ccd9f0c9efeb22f41bcc03f23b5ccbc5f0e49a8e",
+      "englishSha256": "6072705cb4b0517b2df4348c7b9e4a756e3e2260e00a8da96f43eb89f9a6e6eb"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        25
+      ],
+      "localChapter": 38,
+      "localPosition": 25,
+      "sourceHebrewSha256": "40f70958a147146cb295d14d381d3170a942528fb5a011574d949bbd123de0f7",
+      "englishSha256": "09f9e21ca6298f0a7f716b742533bc3c7be1632043ce8a7ca7a1f8e8c2459e47"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        26
+      ],
+      "localChapter": 38,
+      "localPosition": 26,
+      "sourceHebrewSha256": "c039646aef4a0ccabf7b195ae5e07991e30f0e54c826ca35c4159ffe1c4d5e19",
+      "englishSha256": "d974bee945de47c35751421380c053e350630f0284152ac018623ab98fade098"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        27
+      ],
+      "localChapter": 38,
+      "localPosition": 27,
+      "sourceHebrewSha256": "7e80f6fb79cd5b43c2efc9548f4ab4701633e7753356e10e3d0c15dafff8f1c3",
+      "englishSha256": "0ded9adf3f44282f6eda27997f28e04a925f78733d4af9946fd734b6007a6f4b"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        28
+      ],
+      "localChapter": 38,
+      "localPosition": 28,
+      "sourceHebrewSha256": "2f45fda7180804adb9c6e3ee3d70367ce9579b6f918b998d673dcdcbdd626762",
+      "englishSha256": "1c5adfa0b167eae5a9d83e844f6c5483940dd9fce0a2be304ef95111f3d675c0"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        29
+      ],
+      "localChapter": 38,
+      "localPosition": 29,
+      "sourceHebrewSha256": "3c9ee0c0816b2b96f32652c1f1f6802b95fe9f6e354126d7e6d896b3deddb01c",
+      "englishSha256": "bfa853fce4bc307cf4fce5e11e2d2751c6d1a1d22b9b1119e34964e02d039ced"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        30
+      ],
+      "localChapter": 38,
+      "localPosition": 30,
+      "sourceHebrewSha256": "4f38372909b0d65dbb95c8e233f206a06b47a8fd8c4389d70065549a5e266fee",
+      "englishSha256": "ada0ab16321a6a68c7ed2b9183f7b5600d529af52b97b32b6cc5321fe8acdf57"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        31
+      ],
+      "localChapter": 38,
+      "localPosition": 31,
+      "sourceHebrewSha256": "103a5376671a35d5171b750afa59530ef2651f3f4ac958d1d7d041b9177861a6",
+      "englishSha256": "29a9b786787becb1d17d4224eb3af114ead62e770bee56ef0ddd2f0ac11412ce"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        32
+      ],
+      "localChapter": 38,
+      "localPosition": 32,
+      "sourceHebrewSha256": "f342bdf8dd88c6176311025788a82f68d72f5452b3c0185bb36f51069c5ac2f7",
+      "englishSha256": "45efbe58d29155091a9259bc218cfd65c13ce61f5b23a65855a33dd797a90cb3"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        33
+      ],
+      "localChapter": 38,
+      "localPosition": 33,
+      "sourceHebrewSha256": "5a57e7da1029b4f97af2f56605ee161f4aae98a096e18748c78d85816a124b0a",
+      "englishSha256": "7e8264a4effb2792f96d5e988df0b01dd7f81605c305359ee9100854b83ed1fa"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        34
+      ],
+      "localChapter": 38,
+      "localPosition": 34,
+      "sourceHebrewSha256": "8a48f62c4fcc6cdd8803087e38603a2630483d8164ad245c9a36419abd704232",
+      "englishSha256": "dc76ce2464c9fdd23ff4b4f62e445e25c26e55a8c836393e4c4d5c0a04dbaa45"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        35
+      ],
+      "localChapter": 38,
+      "localPosition": 35,
+      "sourceHebrewSha256": "7c4a6ddfa6d4837855042a160b4632cb8fe49e5cadade56a184717276ec77a96",
+      "englishSha256": "fe83ce22b79ab6440b646859dd873141c85b7b57fe74b4da61ebb2473a932bb1"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        36
+      ],
+      "localChapter": 38,
+      "localPosition": 36,
+      "sourceHebrewSha256": "c721ecae7fbb1dd3898bce759821939a22e16bcc2e6bc21a23bd00217d4f89e4",
+      "englishSha256": "43d4a0d1735989bc664832acd7242d15b2f624c96bd6dfd4a8616ec577b36fe5"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        37
+      ],
+      "localChapter": 38,
+      "localPosition": 37,
+      "sourceHebrewSha256": "14be87b188a044c19d562903b14ea67e5f96ad1195eea45840f0ef79fba12b4a",
+      "englishSha256": "a4acb16b2d54ccee4b90587e5cc89dbc8df26eee43bdb9fcce8961ef35a27f99"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        38
+      ],
+      "localChapter": 38,
+      "localPosition": 38,
+      "sourceHebrewSha256": "7b28ff50dccc902387bdbef2e03c9986480e6fba52d438e92e7022652f390cf5",
+      "englishSha256": "2f5a5b9b65fd0276b0d4c19360e1bbece9615c9e7ba40b7d80277f184c7b7f4a"
+    },
+    {
+      "sourceCoordinate": [
+        38,
+        39
+      ],
+      "localChapter": 38,
+      "localPosition": 39,
+      "sourceHebrewSha256": "d7dddf8fb4d9a9a02f52f9104ab6225a022b5208a3fb6723c755cccb0e8a0e44",
+      "englishSha256": "21588ae7653b6e2bffbcd48d569c6dc70840703b353be4655edbe73d27a2a52d"
+    }
+  ],
+  "notes": "Source-position alignment; each affected local Hebrew chapter is identical to the provider Hebrew chapter. Provider license label is mapped to CC BY 3.0 by Sefaria; actual release obligations must be satisfied.",
+  "providerLicenseEvidenceUrl": "https://www.sefaria.org/Shulchan_Arukh%2C_Even_HaEzer?tab=versions",
+  "licenseMappingEvidenceUrl": "https://raw.githubusercontent.com/Sefaria/Sefaria-Project/master/static/js/sefaria/sefaria.js",
+  "releaseLimitation": "Provider license claim and source-position alignment documented; actual distribution and attribution obligations remain to be verified in the final release."
+}

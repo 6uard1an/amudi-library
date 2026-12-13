@@ -1,0 +1,38 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על ערלה א",
+   "revisionId": 1427699,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427699",
+   "textSha256": "c9c7a08ef585c51cd627c191c5e73fb65a9cf385693297e5bdd11e30420f5eac"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על ערלה ב",
+   "revisionId": 1427704,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427704",
+   "textSha256": "41c24bceb4c8f548174b0369f3056a8c3adfc6732c04238b1977cacd498def05"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על ערלה ג",
+   "revisionId": 1427709,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427709",
+   "textSha256": "60aad4a434c95977c480621271d81e4c757964dc3304e4f52990379eaa543002"
+  }
+ ],
+ "passages": 124,
+ "filledFromWikisource": 123,
+ "emptyPassages": 1,
+ "builtAt": "2026-11-27"
+}

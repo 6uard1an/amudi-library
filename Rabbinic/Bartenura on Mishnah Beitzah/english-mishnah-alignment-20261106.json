@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "parentPath": "Rabbinic/Bartenura on Mishnah Beitzah",
+  "translationPath": "Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020",
+  "source": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim on Mishnah/Bartenura/Seder Moed/Bartenura on Mishnah Beitzah/English/Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020.json",
+  "license": "CC-BY",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "attribution": "Bartenura on Mishnah Beitzah; Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; supplied by Sefaria Export under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).",
+  "changes": "Existing English passages were repositioned to matching source Hebrew coordinates; untranslated slots remain blank.",
+  "chapterFingerprints": {
+    "1": {
+      "original": "2bfa87da13e9af0d685d42600429a0bd288848356ca578ef90a98a2a83dd70ea",
+      "translation": "b301887d0e0d882f035d6258ccb9f12f140b21555f6bd4328a383badb9ba7ad8"
+    },
+    "2": {
+      "original": "d5f0d66641e353d66c61c0a51df5cd89e35c684dc5a7df107e97d04d8c9f211c",
+      "translation": "e82abf958a57dec39011480fc753ad237c03ec66a60c72fde546b84ece2a3140"
+    },
+    "3": {
+      "original": "621d369d7cc23bc7ad21b66baf84181eebdac9da770aa12aec80906328f80651",
+      "translation": "7af9a81042567e8a93d33d7c3259bcf33709a9d00a413d424214da188484a393"
+    },
+    "4": {
+      "original": "ef59f9571f5caeb4492c43f22f1663c4fa1c0fcdba0b3592c363b830fc41d26b",
+      "translation": "d51496b415e08f48f49ea3bf6afb330a6c307602cda1d474537885de9d0c6456"
+    },
+    "5": {
+      "original": "2b6b38523029c08a40516448a237487571b0cf670493ccb27d0a7d29c8967b77",
+      "translation": "79223ae4171906b7f314fabc37f6d00ef98dd54b01d08ceb452914e8a2787c57"
+    }
+  },
+  "evidence": "Amudi/data/rights/remaining-linked-english-coordinate-repairs-20261106.json",
+  "sourceSnapshot": "Amudi/data/rights/linked-english-coordinate-source-snapshots-20261106/ce6260992f57cf8f"
+}

@@ -1,0 +1,35 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Tosefta Maasrot",
+  "versionSource": "http://www.mechon-mamre.org/b/f/f17.htm",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "תוספתא/מעשרות/א",
+   "revisionId": 579475,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=579475",
+   "textSha256": "9547f365f87c3aef17ea1cdc9e3ecd8b0bd0935bd25ca3973fd5b9d81854194d"
+  },
+  {
+   "title": "תוספתא/מעשרות/ב",
+   "revisionId": 579476,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=579476",
+   "textSha256": "3a6d984e27d300d2937741878656353cf1283993909219683ff1e997c9a283c2"
+  },
+  {
+   "title": "תוספתא/מעשרות/ג",
+   "revisionId": 579481,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=579481",
+   "textSha256": "19b0815302f941c91074280a37fe47aee60f922ae15c43a562a857a30f4fc803"
+  }
+ ],
+ "passages": 54,
+ "filledFromWikisource": 54,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

@@ -1,0 +1,52 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על ביצה א",
+   "revisionId": 1444182,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1444182",
+   "textSha256": "f0b4f6ecc63690c259186fdf72e0eda2ba0efe8591f9a9a678e2b1570c2e5cf7"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על ביצה ב",
+   "revisionId": 1428050,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428050",
+   "textSha256": "74ef14c59fb770155cc647d37f28021988b1f4d1a9914674fec6818d83342cd9"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על ביצה ג",
+   "revisionId": 1428055,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428055",
+   "textSha256": "495f972307c9b30d1bfed91470a952a677e418a306461b4212fd172be1bc0aac"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על ביצה ד",
+   "revisionId": 2867154,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2867154",
+   "textSha256": "621b0b402aa3fa7b20b4b2f52d2d702693bfec671034d03a90c1b6defb61e607"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על ביצה ה",
+   "revisionId": 1428065,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428065",
+   "textSha256": "76c7d09712222f20780568998c4cd9a5c7163a3ad8faf5402582f983d6f64517"
+  }
+ ],
+ "passages": 215,
+ "filledFromWikisource": 207,
+ "emptyPassages": 8,
+ "builtAt": "2026-11-27"
+}

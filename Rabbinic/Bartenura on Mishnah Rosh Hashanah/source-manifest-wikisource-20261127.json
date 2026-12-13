@@ -1,0 +1,45 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על ראש השנה א",
+   "revisionId": 1428070,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428070",
+   "textSha256": "d9bc476115f046b6f0deda21a88bd7a3a4569eceefd7c91249e8a0c41759814c"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על ראש השנה ב",
+   "revisionId": 1428075,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428075",
+   "textSha256": "3f4df57e6c8c50808977469421a64370db659be6e15135059cbdc8d45040edf2"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על ראש השנה ג",
+   "revisionId": 1428080,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428080",
+   "textSha256": "e36306e763effc15773388be27ca8e0754675ab6a456254c71d9d683a54029fd"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על ראש השנה ד",
+   "revisionId": 2803214,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2803214",
+   "textSha256": "32bb70722f3470c51f86a67a8d125d1af83eace423670e5a6acb54f336078654"
+  }
+ ],
+ "passages": 142,
+ "filledFromWikisource": 142,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

@@ -1,0 +1,52 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על מידות א",
+   "revisionId": 2874677,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2874677",
+   "textSha256": "99c5f868f79ba49022c36231bfd5e7e5a4a8a68eb087f3ad48eff37b62c923af"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על מידות ב",
+   "revisionId": 2874694,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2874694",
+   "textSha256": "007e866b14a10bd081d3e9ccd60e838208992d3f1a98b507482c453c5248e60b"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על מידות ג",
+   "revisionId": 2874708,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2874708",
+   "textSha256": "f6d2db59feb5a01ede88261d9cfa4e721793679c17af8961cf2ceabb4017a7cd"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על מידות ד",
+   "revisionId": 2874724,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2874724",
+   "textSha256": "c97ff55de510688c276f475e102a661fba774a795fd6733be1c0aea194f84638"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על מידות ה",
+   "revisionId": 2874739,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2874739",
+   "textSha256": "ddcc0e7b55e42b0470322dc82facfd4d69fcc56f5711d0eedb1ea64cf8b468ad"
+  }
+ ],
+ "passages": 185,
+ "filledFromWikisource": 185,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

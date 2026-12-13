@@ -1,0 +1,23 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Tosefta Sukkah",
+  "versionSource": "http://www.mechon-mamre.org/b/f/f26.htm",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "תוספתא/סוכה",
+   "revisionId": 2878347,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2878347",
+   "textSha256": "d72c8de9c28d52afab6d44a759d7f23c26e00d9c702fe1531f419ac8875ba8c7"
+  }
+ ],
+ "passages": 42,
+ "filledFromWikisource": 42,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

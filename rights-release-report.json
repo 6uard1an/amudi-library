@@ -1,1 +1,26 @@
-{"generatedAt":"2026-11-23T19:58:18.669478Z","sourceEntries":5945,"retainedEntries":5885,"excludedEntries":60,"excludedWholeBookHolds":59,"excludedHeldEditionPackages":1,"excludedReasons":"Unresolved rights HOLDs in the current registry and source catalog; HOLD is not a finding of infringement. The old Mishnah Peah package includes a held English edition and is removed in full until repackaged.","registrySha256":"019374c1c146afb25d2dce2cf69476807473c9c65d20c44717bd9041bbd15e02","sourceCatalogSha256":"9445b40eb94452324591c5bde5c07f32691f09a3fa42f1df1da0d3e350195223","catalogOnlyHotfix":true,"hostedAssetsRetired":true,"warning":"The 60 exact v19 assets were retired after digest-verified local backup. Older installed app catalogs may still list these books, but their packages can no longer be downloaded. This is a rights HOLD exclusion, not an infringement finding or complete rights clearance of the remaining catalog.","retiredAssetCount":60}
+{
+  "schemaVersion": 2,
+  "generatedAtUtc": "2026-12-13T10:23:01Z",
+  "release": {
+    "packageVersion": 31,
+    "keyVersion": 12,
+    "keyScope": "per-book-v1",
+    "rightsHoldFilterVersion": 22,
+    "rightsHoldRegistrySha256": "7e2aa729256053bc98e296cba9381bbf8f446afc39bdbbd104fc33eb67c744c3"
+  },
+  "inventory": {
+    "appCatalogBooks": 3335,
+    "openTextBooks": 663,
+    "openTextFiles": 73913,
+    "openTextBytes": 1108005662,
+    "encryptedPerBookPackages": 2672,
+    "sharedSupportPackages": 1,
+    "localUnplannedPackagesExcluded": 14
+  },
+  "integrity": {
+    "openCandidateValidationPassed": true,
+    "openCandidateCatalogSha256": "efe7981349965af7b69da49da3bb87fab97a40b78ad150cab21e6cdb10a829f1",
+    "appCatalogSha256": "418f127d5b6483a6a552f737cc76f14e60e024cd9e7e0106736540abe320c322"
+  },
+  "scope": "Inventory and build-integrity evidence only. This report is not a legal opinion or blanket clearance; each edition's notices and delivery mode remain in its book metadata."
+}

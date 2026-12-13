@@ -1,0 +1,38 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על מועד קטן א",
+   "revisionId": 1428130,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428130",
+   "textSha256": "7f59af325a352e521247ffcad49527d9ce297be3955ef090ccdc0ffde401d25e"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על מועד קטן ב",
+   "revisionId": 1428135,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428135",
+   "textSha256": "4cbe905abebd91d536e8a981fa73ce1eebe9709665a1af6c75ae03c86e3ce0cc"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על מועד קטן ג",
+   "revisionId": 1428140,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428140",
+   "textSha256": "2eef977f5d95c76e7100f41965df23da906200ff8c8bd8f00c3c575e3721927c"
+  }
+ ],
+ "passages": 131,
+ "filledFromWikisource": 131,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

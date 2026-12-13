@@ -1,0 +1,38 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על הוריות א",
+   "revisionId": 1428871,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428871",
+   "textSha256": "c9005e8637d7ef9649d97269d4719c2d2c863b573cc9ab8ba8763732c99de172"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על הוריות ב",
+   "revisionId": 2972186,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2972186",
+   "textSha256": "dee18e10c4373dafce119abd12e95398fcfef2c47e8a16f9a8a9d0bbb144e108"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על הוריות ג",
+   "revisionId": 1428881,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428881",
+   "textSha256": "40de8a4652031303fddee7d3cd90a680c8524dc6fe10f28fb1a33b17e189c0aa"
+  }
+ ],
+ "passages": 88,
+ "filledFromWikisource": 88,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

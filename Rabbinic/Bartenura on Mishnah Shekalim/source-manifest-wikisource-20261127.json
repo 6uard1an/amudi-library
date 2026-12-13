@@ -1,0 +1,73 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על שקלים א",
+   "revisionId": 1427940,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427940",
+   "textSha256": "8634f12e8f85c0c783d95b4940ea1c7de229f5b2aa1cafd524607be221429170"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על שקלים ב",
+   "revisionId": 1427945,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427945",
+   "textSha256": "7b786d39a8976dc1ebb3feb1315244b4ee49b0fef5ac73a8bd3367e0018c8d19"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על שקלים ג",
+   "revisionId": 1427950,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427950",
+   "textSha256": "c46377f484d32b91bd3a7f5d5471a26c5cecf77c57e0ad0134f433d980246829"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על שקלים ד",
+   "revisionId": 1427955,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427955",
+   "textSha256": "0a8434c3044b2b12444686095bc05f8c277f9bfa4ce6e7e4c7a961f2ed742680"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על שקלים ה",
+   "revisionId": 1427960,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427960",
+   "textSha256": "614de924a0f23caa9248ed16417f06ce1c2a804631e7cfd4802e7fa9caa0f651"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על שקלים ו",
+   "revisionId": 1427965,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427965",
+   "textSha256": "1997f8d0dad70173dd7ae94f42ee4891e428c0ec44076b3813a895e7cefb792b"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על שקלים ז",
+   "revisionId": 1427970,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427970",
+   "textSha256": "4e5faf9025fa6af4dd793f096d91bbb3f0fdc46a9fd28f818d15b72eaad4a736"
+  },
+  {
+   "chapter": 8,
+   "title": "ברטנורא על שקלים ח",
+   "revisionId": 1427975,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427975",
+   "textSha256": "df9abb0063e11b8a2c9b6f401031dbd30d02dc4c4b72ed614f6252fe4d8446a8"
+  }
+ ],
+ "passages": 274,
+ "filledFromWikisource": 273,
+ "emptyPassages": 1,
+ "builtAt": "2026-11-27"
+}

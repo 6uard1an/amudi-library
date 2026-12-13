@@ -1,0 +1,82 @@
+{
+  "baseBookPath": "Rabbinic/Esther Rabbah (Hebrew Wikisource)",
+  "baseChapter": 9,
+  "translationBookPath": "Rabbinic/Esther Rabbah",
+  "source": "https://storage.googleapis.com/sefaria-export/json/Midrash/Aggadah/Midrash%20Rabbah/Esther%20Rabbah/English/The%20Sefaria%20Midrash%20Rabbah%2C%202022.json",
+  "license": "CC BY 3.0 (provider license mapped in existing edition review)",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "attribution": "Esther Rabbah, The Sefaria Midrash Rabbah (2022), translator Joshua Schreier, managing editor Jason Rappoport, editors Michael Siev and Yaacov Francus, copy-editors Deborah Meghnagi Bailey and Ilana Sobel; Sefaria, https://www.sefaria.org.",
+  "method": "Manually matched section headings, named speakers and opening subject; avoided Hebrew passages split over multiple blocks. Exact local versions checked against preserved Sefaria source snapshot; unpaired positions remain blank.",
+  "pairs": [
+    {
+      "basePosition": 5,
+      "baseTextSha256": "1db9ba07eed2a951fb28a86a256e2ae2396751a6630208f3d3d78057b5a74649",
+      "translationChapter": 7,
+      "translationPosition": 1,
+      "translationTextSha256": "dd03bf0c29df7e9801016aee40950cdb2b0ba097bebfd26efed173ccf187aff3"
+    },
+    {
+      "basePosition": 6,
+      "baseTextSha256": "40b865e6f0ea061cb62180184c99b823fe283b4586aa7a84e31a9373707ca8dc",
+      "translationChapter": 7,
+      "translationPosition": 2,
+      "translationTextSha256": "367f1045ea4b57163591431ffaf4421f05ea14f2ff833c4e1b58939be48e3bd7"
+    },
+    {
+      "basePosition": 7,
+      "baseTextSha256": "05bbe312075c95ed86fefd147b3667b2b441cd431de7631655902189a1378091",
+      "translationChapter": 7,
+      "translationPosition": 3,
+      "translationTextSha256": "1eeb09124b123fdba42ec9a13ea256f8f79771d7ee2ea105075ebc2f468dc62e"
+    },
+    {
+      "basePosition": 8,
+      "baseTextSha256": "c68b406d415e594a670972bbe4d9737a2a353866da4c33d3f3b0aeabe4642752",
+      "translationChapter": 7,
+      "translationPosition": 4,
+      "translationTextSha256": "dc32f89363dddb6ab66ddf7e5d288e71d4db1ca1133038c8375401f4180f7e5e"
+    },
+    {
+      "basePosition": 9,
+      "baseTextSha256": "4a02347418d5796c000393bc730aae2603e451b76b6865d52755a7afc2f5126a",
+      "translationChapter": 7,
+      "translationPosition": 5,
+      "translationTextSha256": "cec7c0eca9bc758f64b9571c71892bb8dd8ec1f343eaaa4d1e90ed5dd7e594d4"
+    },
+    {
+      "basePosition": 10,
+      "baseTextSha256": "ba46009a35143324d663454ac6553a9f007bb41238c3e271e3191d3f2bc2d0d6",
+      "translationChapter": 7,
+      "translationPosition": 6,
+      "translationTextSha256": "4fb63806651855d612b2607e5b9d05ab961a8f31a47f53c52182db3a2f693532"
+    },
+    {
+      "basePosition": 11,
+      "baseTextSha256": "8cc9fa25c9cd4596db794404dbb57cb13585cdbaad0f698d86a94ecbac662cd6",
+      "translationChapter": 7,
+      "translationPosition": 7,
+      "translationTextSha256": "2ed354b5b7d55c92652e22eba940a8780b1391487cff927cab405c3f08d21305"
+    },
+    {
+      "basePosition": 13,
+      "baseTextSha256": "0cc99ff554cdf93b410115ef67936da3852d79ac61ce31074cca6d8fc798ec52",
+      "translationChapter": 7,
+      "translationPosition": 10,
+      "translationTextSha256": "a58911ae46acce554dcad8a7ca3f63154210105f4e372fae6a8664eec77da4fc"
+    },
+    {
+      "basePosition": 15,
+      "baseTextSha256": "7b2cfe7bb3e7f33ca119fae70aff145c11b2099b625afc1f4b89d6716ec5d61e",
+      "translationChapter": 7,
+      "translationPosition": 11,
+      "translationTextSha256": "3a762cba2573670b07f90e69deee05373c89d74c9b3ed5f1a0302d492b04c04e"
+    },
+    {
+      "basePosition": 16,
+      "baseTextSha256": "7bf2359d971b2d143dfa76bdc2f09e4af75266b1f8ca5e85141c92754a0e7705",
+      "translationChapter": 7,
+      "translationPosition": 12,
+      "translationTextSha256": "a172b3094790449e0c7c43813be391fdcba980c7d2137928c684aff237eff3f1"
+    }
+  ]
+}

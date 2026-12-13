@@ -1,0 +1,23 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Torat Emet 363",
+  "versionSource": "http://www.toratemetfreeware.com/index.html?downloads",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "כסף משנה/הלכות רוצח ושמירת נפש",
+   "revisionId": 2766921,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2766921",
+   "textSha256": "d46f41e905a64f224e2e7208cac9863497dfcc94a4c233434393536afe0736e6"
+  }
+ ],
+ "passages": 272,
+ "filledFromWikisource": 269,
+ "emptyPassages": 3,
+ "builtAt": "2026-11-27"
+}

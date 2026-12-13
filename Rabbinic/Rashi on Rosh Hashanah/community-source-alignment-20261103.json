@@ -1,0 +1,60 @@
+{
+  "parentPath": "Rabbinic/Rashi on Rosh Hashanah",
+  "translationPath": "Sefaria Community Translation (source-aligned)",
+  "chapterFingerprints": {
+    "1": {
+      "original": "5ed0e1d3e27b02d6bb0c3b6ed06213aa43430b7c00d8c654279432637ec23c70",
+      "translation": "f5730fcb6a939a13fd6246228408579aa1f595bf0f68f7776deadb10988dc3d3"
+    },
+    "2": {
+      "original": "6a3a9d142755b351a790c82376ea05b9bd8a91c0139d95006a7ab98a38b6d6c0",
+      "translation": "03e4983706477552834c439e3975cab213132faabdd28949111d5fb86527b2f2"
+    },
+    "19": {
+      "original": "45f5b380bdca9f325c8d2f1cbb7106c2ec5015a419283da07066e1195577acde",
+      "translation": "89ecd2dca66adfd9c9af73074bf52adeb003dbbd3e2c4589ab92be04d6db539a"
+    },
+    "25": {
+      "original": "66fc9b0a120ee6dd0683d62a4b7d0acb3255a5108939579909c1fbcb7da6c5a0",
+      "translation": "66a090a9cded2bf1ffb9f270a851bb09f0c5ddde2fe4c5157ff53d30cc2f7089"
+    },
+    "29": {
+      "original": "7259afb343a64651e46adb580a3a0b25178a01fd48ec9c7f8ee640a4990913e7",
+      "translation": "28bbdcf11166901d283a50ec392af7095dcb3ea9e563fe21d7111a4768ef2b0d"
+    },
+    "34": {
+      "original": "24b10787b6ae8a6bdf10c6cc3d7bcbc13cf61c8e4837d4e5c4fdd8f3f63f14ca",
+      "translation": "f4390ad49e0c2d749f14a96d69fb73ce9af1bb01f3e56cb86b52beff2efd2388"
+    },
+    "53": {
+      "original": "696eb0e450fd85c5328270e377a0e187076f001cd7b6dd0bda4ab6305e1caa01",
+      "translation": "6d5a2244dfa52722dc423d0009ec0eead204fff9ee332745cfaca5f3614558a8"
+    },
+    "54": {
+      "original": "b2e8e15ad65ab70f02c2aec59c5bb04dbf615b227197008270b2bd564392b631",
+      "translation": "084441e996ac0ef93f5ecdd58dc5468a0b2bcdc4861b39f662c5ea733ecf9073"
+    },
+    "55": {
+      "original": "9961cbe062995cc0bb3b09833fec4811493ac76b0f3aec0dd2051fce3169745a",
+      "translation": "2abed71ec3e6d3a4d8b7b0140c67bc0175f901a6303ef52596bd9377f3cf73b7"
+    },
+    "60": {
+      "original": "12d0b939cb9560cea26626bb22e7ee93fd27ffee7d50e592d591c5feefd05bd1",
+      "translation": "23bb2c0bed51fd75656947f33f56a426adf2abecd81851f8149d21828e05183f"
+    },
+    "63": {
+      "original": "e2e1ab910f015a21615f60b4c4ea46c7e879dc55180885488d13d0843d236222",
+      "translation": "1df17015c83ede756770bfb39fcc65c8c4a6ccd9a5e1a65a7b10d721ae2a051e"
+    },
+    "67": {
+      "original": "d52aa1cd8c0b2f00e7986e703dccfbc9a7f49b5378c0b804ba974e111faf54e6",
+      "translation": "fecf28ac1afedac469578174c518af185b958dab548b9f0bed72c2dd53c2c818"
+    }
+  },
+  "sourceEnglish": "https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim on Talmud/Rashi/Seder Moed/Rashi on Rosh Hashanah/English/Sefaria Community Translation.json",
+  "sourceHebrew": "https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim on Talmud/Rashi/Seder Moed/Rashi on Rosh Hashanah/Hebrew/WikiSource Rashi.json",
+  "license": "CC0 1.0",
+  "matchingMethod": "Provider nested coordinates matched to a unique local Hebrew passage after HTML, entity and whitespace normalization; two leading empty provider daf slots precede local chapter 1.",
+  "changes": "Aligned 56 CC0 source passages by nested source coordinates; added 1 newly matched passages, moved 0 misplaced passages, and withheld 0 without a unique Hebrew match. No OCR or translation performed.",
+  "limitations": "The alignment checks source text identity, not English translation quality, independent license authority or final release compliance."
+}

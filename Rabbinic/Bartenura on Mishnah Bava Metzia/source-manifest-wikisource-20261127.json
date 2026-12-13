@@ -1,0 +1,87 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על בבא מציעא א",
+   "revisionId": 2707526,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2707526",
+   "textSha256": "2220dcdf6d6f5056cef793b0297d4712fe836f17e7e3ed8a9dd8d1a59139ce58"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על בבא מציעא ב",
+   "revisionId": 1428570,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428570",
+   "textSha256": "9bb5852fece4ffe25b3a22346281197bf2655624996db70580c894bf044c4d93"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על בבא מציעא ג",
+   "revisionId": 1428575,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428575",
+   "textSha256": "77d67ba22972126d19e78c5f32aa7afa0f1766bfe64915b37e7f5d96da52473f"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על בבא מציעא ד",
+   "revisionId": 2948047,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2948047",
+   "textSha256": "bdf089a5440dbb121cda57db641514339193f2eddb5a758cb6b03b9e42ea5dd6"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על בבא מציעא ה",
+   "revisionId": 1428585,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428585",
+   "textSha256": "a0c74daa14ba5f23352bdbfbf9e0c80855d958e1a4d557a90fc71a56e069dafb"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על בבא מציעא ו",
+   "revisionId": 1428590,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428590",
+   "textSha256": "d1dd243f89a4e9974bb95eae445f64354c07cb482b13a6ccb0ba96bf8e17e5aa"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על בבא מציעא ז",
+   "revisionId": 1428595,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428595",
+   "textSha256": "95e2ee20847d6f36e693254a76b514a9620be412a6a0858d3a5eebdbf4b09750"
+  },
+  {
+   "chapter": 8,
+   "title": "ברטנורא על בבא מציעא ח",
+   "revisionId": 1428600,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428600",
+   "textSha256": "f3f4a583ed32cab150d14804ed1156fbe8d1c0a0b468914c128c7edbed7a3b80"
+  },
+  {
+   "chapter": 9,
+   "title": "ברטנורא על בבא מציעא ט",
+   "revisionId": 1428605,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428605",
+   "textSha256": "68310943f4305dd455a87d7d2ee103ec416fef360238834698efbd2701d7bdec"
+  },
+  {
+   "chapter": 10,
+   "title": "ברטנורא על בבא מציעא י",
+   "revisionId": 1428610,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428610",
+   "textSha256": "568160c4c6c81e5f17db4384c6c7513a10ee74fd414c10e0e33cc8cdedf6aca6"
+  }
+ ],
+ "passages": 469,
+ "filledFromWikisource": 465,
+ "emptyPassages": 4,
+ "builtAt": "2026-11-27"
+}

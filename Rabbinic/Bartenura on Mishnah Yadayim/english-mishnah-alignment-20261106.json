@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "parentPath": "Rabbinic/Bartenura on Mishnah Yadayim",
+  "translationPath": "Sefaria Community Translation",
+  "source": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim on Mishnah/Bartenura/Seder Tahorot/Bartenura on Mishnah Yadayim/English/Sefaria Community Translation.json",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution": "Rabbinic/Bartenura on Mishnah Yadayim, Sefaria Community Translation, supplied by Sefaria Export.",
+  "changes": "Existing English passages were repositioned to matching source Hebrew coordinates; untranslated slots remain blank.",
+  "chapterFingerprints": {
+    "1": {
+      "original": "c477f47b1f3ff197d78d5c8508f228d3a76816fb9c719d8974845a192d371c87",
+      "translation": "b084c92d470c43a9fd22cf05bee02160b09773fa2dc704e24d2076f6d1931843"
+    },
+    "2": {
+      "original": "d6f3159f5f1aca6f4c9eeb09c1575cc8ef620547930994141b86c96bc26d2047",
+      "translation": "ab91946fee192f5de66d941111e6430c9a043c24ff6d4eaea77618ef59ee1150"
+    },
+    "3": {
+      "original": "44c1936f14e3972a2e2709205fc09d93d982ffa88db8a7ccedcfedbaa7073ef8",
+      "translation": "7b48b675ff0b282c64e67505a10cb7e2054fa0dea4ff6eb463fd84928e057b16"
+    },
+    "4": {
+      "original": "1c9b1d11d49ed51bb85080afa48f45c83cb3b04a60091858357aabc66895e50d",
+      "translation": "1fd8626ef680d88cc521c46830fe83c6a75202624fc700d26df9b7db57d3627c"
+    }
+  },
+  "evidence": "Amudi/data/rights/remaining-linked-english-coordinate-repairs-20261106.json",
+  "sourceSnapshot": "Amudi/data/rights/linked-english-coordinate-source-snapshots-20261106/cd79aeb5fead7e06"
+}

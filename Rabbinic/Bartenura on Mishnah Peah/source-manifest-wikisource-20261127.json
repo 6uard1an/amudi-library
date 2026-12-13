@@ -1,0 +1,73 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על פאה א",
+   "revisionId": 1427399,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427399",
+   "textSha256": "7fec55fd5ba4c481a39358adfb8f8010d70049e12b04ba7cbe58c357be3105a4"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על פאה ב",
+   "revisionId": 2957832,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2957832",
+   "textSha256": "975cba29e351b94fb3bde4e27e9d59f05be60927128cfbaef24ba88ff31bd87d"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על פאה ג",
+   "revisionId": 1427411,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427411",
+   "textSha256": "d8e956171bb77c2fb727bbd589b258c90ba436f65628cc8eca8818c60c69776b"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על פאה ד",
+   "revisionId": 2957999,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2957999",
+   "textSha256": "f280c4d9d503286b4676a891168ad78fa75629d108ebe59cdb766d6576284140"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על פאה ה",
+   "revisionId": 1427421,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427421",
+   "textSha256": "bfda30f007d3358df97762301ef7f6cf5fdf42348cd2bfc451ac68ff0a04828c"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על פאה ו",
+   "revisionId": 1427426,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427426",
+   "textSha256": "05713638d4b0a5e138eafa83dbc9f9a3ff819302771153303482adb3a53f8974"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על פאה ז",
+   "revisionId": 2779610,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2779610",
+   "textSha256": "116aad69127d5d883af1276a22e22e934835193d7e6e6a1450bb19a93eda02d0"
+  },
+  {
+   "chapter": 8,
+   "title": "ברטנורא על פאה ח",
+   "revisionId": 1427436,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427436",
+   "textSha256": "239cd05a06d84aa60f4a415cf204133af57784afc6663f00eeff5ee7674462e2"
+  }
+ ],
+ "passages": 279,
+ "filledFromWikisource": 276,
+ "emptyPassages": 3,
+ "builtAt": "2026-11-27"
+}

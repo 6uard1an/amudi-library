@@ -1,8 +1,12 @@
 exclude:
   - "Rabbinic"
   - "Reference"
+  - "Shas"
   - "Tanakh"
+  - "Torah"
   - "catalog.json"
+  - "catalog-lite.json"
+  - "catalog-details"
   - "release-plan.json"
   - "TEXT_SOURCES.md"
   - "THIRD_PARTY_NOTICES.md"

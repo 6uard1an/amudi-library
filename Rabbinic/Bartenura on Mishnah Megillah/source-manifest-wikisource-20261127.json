@@ -1,0 +1,45 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על מגילה א",
+   "revisionId": 1428110,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428110",
+   "textSha256": "74d25c43fb9c656035d6fb19243f3b9d8e2fb95107b1b56e416b53a58f233c85"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על מגילה ב",
+   "revisionId": 1428115,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428115",
+   "textSha256": "0e443ee787938ef0b882824c9441a3aa2c7355df5fd3980f757fde0386c90304"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על מגילה ג",
+   "revisionId": 1428120,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428120",
+   "textSha256": "8344c60903e0a60795e15f230a6886d66a7c77d6d09ad58f5c673ecb37189de8"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על מגילה ד",
+   "revisionId": 1428125,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428125",
+   "textSha256": "a0399840b013b68e372334a66b6879ca7c30d865256bbccf001ccfb1c0ea37f4"
+  }
+ ],
+ "passages": 162,
+ "filledFromWikisource": 159,
+ "emptyPassages": 3,
+ "builtAt": "2026-11-27"
+}

@@ -1,0 +1,87 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על עירובין א",
+   "revisionId": 1427848,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427848",
+   "textSha256": "f58915469f563ecf88faa79c8d0f68c64c2330bf4535762cd8f2b5af206f8f03"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על עירובין ב",
+   "revisionId": 1427852,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427852",
+   "textSha256": "c7ebb98665567287f666129de84589f59ed167d8c61d204cfe79efc175c9dc68"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על עירובין ג",
+   "revisionId": 1427856,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427856",
+   "textSha256": "248afb288daf9d39abad3504baeb5b458006fc893e37d8ff080160d6b47982a3"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על עירובין ד",
+   "revisionId": 1427861,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427861",
+   "textSha256": "7392cad5dc43956c780f38ea94e4839205a037844601888effd10a930414c7c9"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על עירובין ה",
+   "revisionId": 1794545,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1794545",
+   "textSha256": "798ba92b23e31961f95d98a4a6e9362e12284211e1608d0d9f747e9ad7cb2276"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על עירובין ו",
+   "revisionId": 1427869,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427869",
+   "textSha256": "c64c8fcec3b044dfe273777788ffb7f77fc0c726bc02de23b19f4046507aae38"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על עירובין ז",
+   "revisionId": 1427873,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427873",
+   "textSha256": "63bcc4657679c7d4932ef2dd2b049606ce716a9c3ef679b6206ba5b92585678e"
+  },
+  {
+   "chapter": 8,
+   "title": "ברטנורא על עירובין ח",
+   "revisionId": 2706194,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2706194",
+   "textSha256": "08b8d058a46c53eb385ef0fc6e6d991ba623bce5c8176582a9401b96237e4d5f"
+  },
+  {
+   "chapter": 9,
+   "title": "ברטנורא על עירובין ט",
+   "revisionId": 1427881,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427881",
+   "textSha256": "7c8f352ad115a33f47b88cad952817c14f987765bf473a0a5f31b712b01039b0"
+  },
+  {
+   "chapter": 10,
+   "title": "ברטנורא על עירובין י",
+   "revisionId": 1427885,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427885",
+   "textSha256": "34f0ee4fa241c14c7b612655df28d1df9135e2106379505e478fbae2c8fdd7fb"
+  }
+ ],
+ "passages": 454,
+ "filledFromWikisource": 453,
+ "emptyPassages": 1,
+ "builtAt": "2026-11-27"
+}

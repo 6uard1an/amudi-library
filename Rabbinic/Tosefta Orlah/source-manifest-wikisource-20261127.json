@@ -1,0 +1,23 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Tosefta Orlah",
+  "versionSource": "http://www.mechon-mamre.org/b/f/f1a.htm",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "תוספתא/ערלה/א",
+   "revisionId": 739629,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=739629",
+   "textSha256": "b3e1e483426fcf1e8443c68a686a8f7717f1015a58951311a526005715c4309c"
+  }
+ ],
+ "passages": 8,
+ "filledFromWikisource": 8,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

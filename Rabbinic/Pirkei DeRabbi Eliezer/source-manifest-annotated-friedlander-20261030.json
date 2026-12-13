@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-10-30T03:15:38.495Z",
+  "name": "Pirkei DeRabbi Eliezer",
+  "sourceLines": [
+    2178
+  ],
+  "catalogPath": "Rabbinic/Pirkei DeRabbi Eliezer",
+  "sourceUrl": "https://storage.googleapis.com/sefaria-export/json/Midrash/Aggadah/Pirkei%20DeRabbi%20Eliezer/English/Pirke%20de%20Rabbi%20Eliezer%2C%20trans.%20and%20annotated%20by%20Rabbi%20Gerald%20Friedlander%2C%20London%2C%201916.json",
+  "versionTitle": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916",
+  "language": "English",
+  "actualLanguage": "en",
+  "license": "Public Domain",
+  "licenseEvidenceUrl": "https://www.sefaria.org/api/texts/versions/Pirkei%20DeRabbi%20Eliezer",
+  "sourceApiLicense": "Public Domain",
+  "sourceVersionSource": "https://www.nli.org.il/he/books/NNL_ALEPH001020236",
+  "sourceRawSha256": "1cec6400269476cb2d211c7e13e68556ae84d7aa4e7a4597acbad7f7772c191f",
+  "sourceTextSha256": "18b399f08ef52cd65560e2252c28131ba829833da0af81b392a6304141bb223e",
+  "sourceApiSha256": "14c1affee8c86221ddbcf7e9cfb3fad7d46e0aebff2bfb3bd4a9c46a7865ff49",
+  "attribution": "Gerald Friedlander, translator and annotator, Pirke de Rabbi Eliezer, London, 1916; digitized edition supplied by Sefaria Export; original source edition identified by the National Library of Israel.",
+  "changes": "Converted the exact 54 source chapter arrays to Amudi per-chapter JSON. Source wording and inline footnote markup are retained. No OCR or new translation was performed by Amudi.",
+  "chapters": [
+    {
+      "chapter": 1,
+      "sourceSegmentSlots": 3,
+      "nonemptySegments": 3,
+      "footnoteMarkupOccurrences": 66,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/1.json",
+      "outputSha256": "79401dff9f761696bcf0e4b5cac1b1f503d9a4f3aa6568da03ad52c80c17356d"
+    },
+    {
+      "chapter": 2,
+      "sourceSegmentSlots": 5,
+      "nonemptySegments": 5,
+      "footnoteMarkupOccurrences": 52,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/2.json",
+      "outputSha256": "34f7799e5aa787242fa3873be4f843dd48ead3d6d6fe3f4ff6dfe5accecef679"
+    },
+    {
+      "chapter": 3,
+      "sourceSegmentSlots": 13,
+      "nonemptySegments": 13,
+      "footnoteMarkupOccurrences": 137,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/3.json",
+      "outputSha256": "d371ba1cf851832d1b11d77513a6d793a1fae05163b063f09e9261d1125c62de"
+    },
+    {
+      "chapter": 4,
+      "sourceSegmentSlots": 7,
+      "nonemptySegments": 7,
+      "footnoteMarkupOccurrences": 130,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/4.json",
+      "outputSha256": "2c0aff80979a8128bc993f163d68eb528e0dac8a2396b0200936a2c8f9cb1887"
+    },
+    {
+      "chapter": 5,
+      "sourceSegmentSlots": 5,
+      "nonemptySegments": 5,
+      "footnoteMarkupOccurrences": 62,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/5.json",
+      "outputSha256": "ee2d3988bbab3bcd71f68af5bd65b3c4706b83b118f15b76f72bf74f3bf21033"
+    },
+    {
+      "chapter": 6,
+      "sourceSegmentSlots": 12,
+      "nonemptySegments": 12,
+      "footnoteMarkupOccurrences": 176,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/6.json",
+      "outputSha256": "8c2412750bf280c68b10daa9f0435c3660cf361046ac0a705f29d88ee6c57107"
+    },
+    {
+      "chapter": 7,
+      "sourceSegmentSlots": 13,
+      "nonemptySegments": 13,
+      "footnoteMarkupOccurrences": 196,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/7.json",
+      "outputSha256": "d096c95f73abb0ffba7f2f826be0a21cfe52ed64c8d90dc12c32c9acc5dac0ac"
+    },
+    {
+      "chapter": 8,
+      "sourceSegmentSlots": 10,
+      "nonemptySegments": 10,
+      "footnoteMarkupOccurrences": 134,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/8.json",
+      "outputSha256": "ab8b347d06e6fe3dc88f9a89dfb816c7310e8392bfc1720f5729c6bf816f9e4e"
+    },
+    {
+      "chapter": 9,
+      "sourceSegmentSlots": 8,
+      "nonemptySegments": 8,
+      "footnoteMarkupOccurrences": 76,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/9.json",
+      "outputSha256": "bccb270dd433d5a205fe2850caa327ae2713c9340b1b3796eebb7b871aa373ba"
+    },
+    {
+      "chapter": 10,
+      "sourceSegmentSlots": 10,
+      "nonemptySegments": 10,
+      "footnoteMarkupOccurrences": 151,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/10.json",
+      "outputSha256": "dbebc8cc46111b16858809866d6766a12f85373ec0102a1eb3543b667dd92651"
+    },
+    {
+      "chapter": 11,
+      "sourceSegmentSlots": 20,
+      "nonemptySegments": 20,
+      "footnoteMarkupOccurrences": 189,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/11.json",
+      "outputSha256": "5c5ab32902808a44329c5beb70a73588d98f62d28d299f4f19923a23e8201781"
+    },
+    {
+      "chapter": 12,
+      "sourceSegmentSlots": 12,
+      "nonemptySegments": 12,
+      "footnoteMarkupOccurrences": 116,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/12.json",
+      "outputSha256": "ae6adf2d0b5cbf2ba674f2f0dab545ed0e1aa8e2dfda5e162c0a38550e1d9dfd"
+    },
+    {
+      "chapter": 13,
+      "sourceSegmentSlots": 7,
+      "nonemptySegments": 7,
+      "footnoteMarkupOccurrences": 106,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/13.json",
+      "outputSha256": "c83e5c64db5a9db565f5691c1fe2393ee86ce84a92375f1f8b17ceb26be200b7"
+    },
+    {
+      "chapter": 14,
+      "sourceSegmentSlots": 7,
+      "nonemptySegments": 7,
+      "footnoteMarkupOccurrences": 90,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/14.json",
+      "outputSha256": "8236c687ee900bc3f4c0102c83399500ffdcafa1b0965dfc9963ec62c1821cde"
+    },
+    {
+      "chapter": 15,
+      "sourceSegmentSlots": 5,
+      "nonemptySegments": 5,
+      "footnoteMarkupOccurrences": 66,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/15.json",
+      "outputSha256": "585364e17a80f74826fa4a0fad21c80fb75e17c2bd6fcd6855947547271c0b63"
+    },
+    {
+      "chapter": 16,
+      "sourceSegmentSlots": 16,
+      "nonemptySegments": 16,
+      "footnoteMarkupOccurrences": 131,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/16.json",
+      "outputSha256": "5c6ee1491cec05f14bd2a18eb756a536cd4c419b3b2c851b36c3aefdb9176235"
+    },
+    {
+      "chapter": 17,
+      "sourceSegmentSlots": 16,
+      "nonemptySegments": 16,
+      "footnoteMarkupOccurrences": 172,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/17.json",
+      "outputSha256": "0c9b19e88b5778971d3d9821c987080ac44826bcaabdf988c293dc3bb86e5660"
+    },
+    {
+      "chapter": 18,
+      "sourceSegmentSlots": 13,
+      "nonemptySegments": 13,
+      "footnoteMarkupOccurrences": 156,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/18.json",
+      "outputSha256": "023a7aeda2a5eade9552e1b2bdbe8446cee7b421aa3ef62a2d39554385545a21"
+    },
+    {
+      "chapter": 19,
+      "sourceSegmentSlots": 15,
+      "nonemptySegments": 15,
+      "footnoteMarkupOccurrences": 232,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/19.json",
+      "outputSha256": "150dd60bab02b4df397643b454a7c20073e6cb176d0b5212db6caf2cc0cb80b7"
+    },
+    {
+      "chapter": 20,
+      "sourceSegmentSlots": 9,
+      "nonemptySegments": 9,
+      "footnoteMarkupOccurrences": 126,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/20.json",
+      "outputSha256": "1520a7f1da09dd14d49431591e9a4091af4949a605e3029bcf4b9d7f2c80d34b"
+    },
+    {
+      "chapter": 21,
+      "sourceSegmentSlots": 10,
+      "nonemptySegments": 10,
+      "footnoteMarkupOccurrences": 110,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/21.json",
+      "outputSha256": "9b6563f7f578146dbb8697bff65691f4126a89488ace9cf72f0306aede33c517"
+    },
+    {
+      "chapter": 22,
+      "sourceSegmentSlots": 9,
+      "nonemptySegments": 9,
+      "footnoteMarkupOccurrences": 88,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/22.json",
+      "outputSha256": "d7313b6d2d61a87487981417361d8b33c3baa1ecd3bb1b575764e33b9e611db6"
+    },
+    {
+      "chapter": 23,
+      "sourceSegmentSlots": 14,
+      "nonemptySegments": 14,
+      "footnoteMarkupOccurrences": 180,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/23.json",
+      "outputSha256": "594730197bc2a57edf8423c076685603271e77eb21dff4f814bfcc3125ee3db2"
+    },
+    {
+      "chapter": 24,
+      "sourceSegmentSlots": 12,
+      "nonemptySegments": 12,
+      "footnoteMarkupOccurrences": 118,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/24.json",
+      "outputSha256": "b16523d6069d801af1c0218d01bec90f59ee6be0c9794e96933e590b9554a368"
+    },
+    {
+      "chapter": 25,
+      "sourceSegmentSlots": 11,
+      "nonemptySegments": 11,
+      "footnoteMarkupOccurrences": 152,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/25.json",
+      "outputSha256": "d406d32015852b8fd5c89dbfc0a1a154c72510e9519f5a68e920b0ca6649ab02"
+    },
+    {
+      "chapter": 26,
+      "sourceSegmentSlots": 9,
+      "nonemptySegments": 9,
+      "footnoteMarkupOccurrences": 116,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/26.json",
+      "outputSha256": "0edbe42c98958733e1680586729b79f47fd0ae076453bfa346c31dbb1325debb"
+    },
+    {
+      "chapter": 27,
+      "sourceSegmentSlots": 7,
+      "nonemptySegments": 7,
+      "footnoteMarkupOccurrences": 74,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/27.json",
+      "outputSha256": "312161357bcefbaccbb0759ce222d7fc0cb72e93fbe69cf5aba4b27e4df75595"
+    },
+    {
+      "chapter": 28,
+      "sourceSegmentSlots": 10,
+      "nonemptySegments": 10,
+      "footnoteMarkupOccurrences": 78,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/28.json",
+      "outputSha256": "e62dd1ba07c0c1808d735c4891de5c6458f214926456f4f392922300f8fcf56c"
+    },
+    {
+      "chapter": 29,
+      "sourceSegmentSlots": 18,
+      "nonemptySegments": 18,
+      "footnoteMarkupOccurrences": 183,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/29.json",
+      "outputSha256": "804e8c77e83de6724db84856d3f2a8c74e099860a048661832732dde1c0d16bd"
+    },
+    {
+      "chapter": 30,
+      "sourceSegmentSlots": 13,
+      "nonemptySegments": 13,
+      "footnoteMarkupOccurrences": 136,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/30.json",
+      "outputSha256": "0523d3e6a1c1308e6f4cb479e07a858a6d93d0adb1e7d0bc9a20e436e7483233"
+    },
+    {
+      "chapter": 31,
+      "sourceSegmentSlots": 14,
+      "nonemptySegments": 14,
+      "footnoteMarkupOccurrences": 142,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/31.json",
+      "outputSha256": "d3a9a835dbb9a259e8b76fe46c16532babcb561676b078fb6a175eba79d6a11c"
+    },
+    {
+      "chapter": 32,
+      "sourceSegmentSlots": 16,
+      "nonemptySegments": 16,
+      "footnoteMarkupOccurrences": 133,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/32.json",
+      "outputSha256": "8a8ca5ef476c6c190ab7fcec8da47173d1821afff0d66edb7ed6cedb1de153ed"
+    },
+    {
+      "chapter": 33,
+      "sourceSegmentSlots": 17,
+      "nonemptySegments": 17,
+      "footnoteMarkupOccurrences": 228,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/33.json",
+      "outputSha256": "e58b3daa7d378367ef77f3657b3967e01e7f6fa8c3b423a6103f1758e3a47bbb"
+    },
+    {
+      "chapter": 34,
+      "sourceSegmentSlots": 15,
+      "nonemptySegments": 15,
+      "footnoteMarkupOccurrences": 206,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/34.json",
+      "outputSha256": "bd886277d222eeb41cf919132737453abffe9c385165f1fc02c0b570a597e7e9"
+    },
+    {
+      "chapter": 35,
+      "sourceSegmentSlots": 9,
+      "nonemptySegments": 9,
+      "footnoteMarkupOccurrences": 130,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/35.json",
+      "outputSha256": "da4dbf5be51b4a1c16301e282b50c896a8a611ef9ed4ceb050ab8c4b5ee928a9"
+    },
+    {
+      "chapter": 36,
+      "sourceSegmentSlots": 24,
+      "nonemptySegments": 24,
+      "footnoteMarkupOccurrences": 244,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/36.json",
+      "outputSha256": "fba05477d988900087a53c6cc161828ddff4336240de87f692c0005b1bad7601"
+    },
+    {
+      "chapter": 37,
+      "sourceSegmentSlots": 9,
+      "nonemptySegments": 9,
+      "footnoteMarkupOccurrences": 84,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/37.json",
+      "outputSha256": "b8d15524d97c0398c5cf1c821ea2606fa3543439f78f0929ece411dda608996c"
+    },
+    {
+      "chapter": 38,
+      "sourceSegmentSlots": 26,
+      "nonemptySegments": 26,
+      "footnoteMarkupOccurrences": 330,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/38.json",
+      "outputSha256": "60e914bce8d4e3ca4ee9033768b391df51d58922e78d03d3c36faa41c84b4a8f"
+    },
+    {
+      "chapter": 39,
+      "sourceSegmentSlots": 16,
+      "nonemptySegments": 16,
+      "footnoteMarkupOccurrences": 146,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/39.json",
+      "outputSha256": "2357542fdd161e9ef0fa3df8de83d20e41fc7bc683b5c03957c35adbe98061ef"
+    },
+    {
+      "chapter": 40,
+      "sourceSegmentSlots": 11,
+      "nonemptySegments": 11,
+      "footnoteMarkupOccurrences": 100,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/40.json",
+      "outputSha256": "b60e82c23883cf4007629aaec1efd891fbfd07d8eaf28fcf60a06421f7df194a"
+    },
+    {
+      "chapter": 41,
+      "sourceSegmentSlots": 17,
+      "nonemptySegments": 17,
+      "footnoteMarkupOccurrences": 200,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/41.json",
+      "outputSha256": "41df501189e967fad222b7abc1041dd20e8f16826ec50bb71b7ad572a15fee9d"
+    },
+    {
+      "chapter": 42,
+      "sourceSegmentSlots": 16,
+      "nonemptySegments": 16,
+      "footnoteMarkupOccurrences": 173,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/42.json",
+      "outputSha256": "4c19a8edfaba6f2ae1d118feb09c4d51a5494a1919ccf25d2769f7649955e8b5"
+    },
+    {
+      "chapter": 43,
+      "sourceSegmentSlots": 12,
+      "nonemptySegments": 12,
+      "footnoteMarkupOccurrences": 154,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/43.json",
+      "outputSha256": "512aad933482124845a10b186567d7a644affb394361cf7e52e138fa7b64f102"
+    },
+    {
+      "chapter": 44,
+      "sourceSegmentSlots": 12,
+      "nonemptySegments": 12,
+      "footnoteMarkupOccurrences": 155,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/44.json",
+      "outputSha256": "1e22343cd92826841a7e65c5061121b80cb397a3df28107e5d1cfdfb14a5cbf6"
+    },
+    {
+      "chapter": 45,
+      "sourceSegmentSlots": 13,
+      "nonemptySegments": 13,
+      "footnoteMarkupOccurrences": 143,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/45.json",
+      "outputSha256": "476e37429b2a8b00fe2334069c3e7dda6c21144128be7776c71ba049499e73bd"
+    },
+    {
+      "chapter": 46,
+      "sourceSegmentSlots": 13,
+      "nonemptySegments": 13,
+      "footnoteMarkupOccurrences": 174,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/46.json",
+      "outputSha256": "a7575c3dd56b1e6872d2325c3344a455fa5f1dc457d6fc93a89f9876b41e9b82"
+    },
+    {
+      "chapter": 47,
+      "sourceSegmentSlots": 11,
+      "nonemptySegments": 11,
+      "footnoteMarkupOccurrences": 160,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/47.json",
+      "outputSha256": "0748536c5036cad377eabec1ebb4139eac9f4c2f7dec98839ae980e315048020"
+    },
+    {
+      "chapter": 48,
+      "sourceSegmentSlots": 21,
+      "nonemptySegments": 21,
+      "footnoteMarkupOccurrences": 300,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/48.json",
+      "outputSha256": "02732610044da2b17c00fa00ec45c63357a576ed9f2b5cb22dddfae7d8057e7a"
+    },
+    {
+      "chapter": 49,
+      "sourceSegmentSlots": 13,
+      "nonemptySegments": 13,
+      "footnoteMarkupOccurrences": 165,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/49.json",
+      "outputSha256": "27da23d1574f2d9a46a22b92dc5f6e5926e94ff960cc8795180dea25e04b7ed0"
+    },
+    {
+      "chapter": 50,
+      "sourceSegmentSlots": 12,
+      "nonemptySegments": 12,
+      "footnoteMarkupOccurrences": 281,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/50.json",
+      "outputSha256": "0798dbd618a129578ed3ea1812ed57e71cd920b4416b4d5db65697dd9953d968"
+    },
+    {
+      "chapter": 51,
+      "sourceSegmentSlots": 13,
+      "nonemptySegments": 13,
+      "footnoteMarkupOccurrences": 162,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/51.json",
+      "outputSha256": "255877eb4d8c505e35100dccc39a4fae17a41cee57bfd4ca02649cebb4d4d32b"
+    },
+    {
+      "chapter": 52,
+      "sourceSegmentSlots": 10,
+      "nonemptySegments": 10,
+      "footnoteMarkupOccurrences": 158,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/52.json",
+      "outputSha256": "cfe5fc3be8b84e1b4bf102bf68253fdef97a1fcbc4936b62a5ead4d28a69f4ce"
+    },
+    {
+      "chapter": 53,
+      "sourceSegmentSlots": 10,
+      "nonemptySegments": 10,
+      "footnoteMarkupOccurrences": 126,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/53.json",
+      "outputSha256": "8ff118e54fe4cb11b849d94dd11257c060dd6f4566dcf9a37c6f4b9c8a929f41"
+    },
+    {
+      "chapter": 54,
+      "sourceSegmentSlots": 6,
+      "nonemptySegments": 6,
+      "footnoteMarkupOccurrences": 102,
+      "outputFile": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916/54.json",
+      "outputSha256": "d96cdc322abf667371c94cfdd9d4d0c5d2ff237437387a5b799c21f4aaef23b2"
+    }
+  ],
+  "summary": {
+    "chapterCount": 54,
+    "nonemptySegments": 655,
+    "sourceSegmentSlots": 655,
+    "serializedSourceTextCharacters": 1453226,
+    "footnoteMarkupOccurrences": 7995,
+    "previousEditionFilesPreserved": 108
+  },
+  "verification": {
+    "sourceVersionAndLicenseAgreeWithCurrentApi": true,
+    "all54SourceChapterArraysExactlyPreserved": true,
+    "previousEditionFileHashesUnchanged": true
+  },
+  "scope": "Adds one distinct annotated English source edition, preserving the existing Hebrew and unannotated English editions. No claim of complete coverage of every work in the attachment."
+}

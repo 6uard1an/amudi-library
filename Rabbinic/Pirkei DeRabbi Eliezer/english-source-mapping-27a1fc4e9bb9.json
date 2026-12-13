@@ -1,0 +1,644 @@
+{
+  "schemaVersion": 1,
+  "work": "Pirkei DeRabbi Eliezer",
+  "path": "Rabbinic/Pirkei DeRabbi Eliezer",
+  "sourceUrl": "https://storage.googleapis.com/sefaria-export/json/Midrash/Aggadah/Pirkei%20DeRabbi%20Eliezer/English/Sefaria%20Community%20Translation.json",
+  "versionTitle": "Sefaria Community Translation",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution": "Pirkei DeRabbi Eliezer, original work; Sefaria Community Translation; Sefaria Export contributors/translator as named by the source edition.",
+  "changeNotice": "Added existing English at exact provider source-coordinate matches to independently matched Original-source paragraphs. Current numeric chapter IDs, Original text and older English editions preserved. The selected Original can itself be English or Judeo-Arabic; its language is recorded here. No OCR or new translation performed.",
+  "sourceFile": "Amudi/data/rights/english-candidate-review-20261030/27a1fc4e9bb92d55a95e.json",
+  "sourceRawSha256": "aa44aec143803946bec1580447c2a3846686b9e587c41480258326102331e604",
+  "apiEvidence": {
+    "url": "https://www.sefaria.org/api/texts/versions/Pirkei%20DeRabbi%20Eliezer",
+    "rawSha256": "14c1affee8c86221ddbcf7e9cfb3fad7d46e0aebff2bfb3bd4a9c46a7865ff49",
+    "sourceFile": "C:/Users/meirt/OneDrive/Documents/Torahtranslation/Amudi/data/rights/generic-english-mapping-cache-20261030/versions-b03a2fb81bafe447c67d.json",
+    "versionTitle": "Sefaria Community Translation",
+    "language": "en",
+    "actualLanguage": "en",
+    "license": "CC0"
+  },
+  "mappingAudit": "Amudi/data/rights/beit-midrash-generic-english-mapping-audit-20261030.json",
+  "oldIdsAndEditionsPreserved": true,
+  "entries": [
+    {
+      "localChapter": 2,
+      "localParagraph": 1,
+      "sourcePosition": [
+        2,
+        1
+      ],
+      "sourceTextSha256": "ee8ab5f98986d33b6171ef8f684c0181e62dc3231a10ea4d54b00f378ad67fc1",
+      "retainedTextSha256": "ee8ab5f98986d33b6171ef8f684c0181e62dc3231a10ea4d54b00f378ad67fc1",
+      "originalAnchorSha256": "6d1859b5dd813bcca6092c24349174631d55d29ee80ee730309d63c686293abd",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 3,
+      "localParagraph": 1,
+      "sourcePosition": [
+        3,
+        1
+      ],
+      "sourceTextSha256": "9cc1e15a06c02e984ecd50c59352d2f7788c414878e762515b6cc0774d379b65",
+      "retainedTextSha256": "9cc1e15a06c02e984ecd50c59352d2f7788c414878e762515b6cc0774d379b65",
+      "originalAnchorSha256": "ff48a18a57992d22bd65ea29fdac55649c433f8ce74113659e4b7d72748cba6b",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 3,
+      "localParagraph": 2,
+      "sourcePosition": [
+        3,
+        2
+      ],
+      "sourceTextSha256": "ad0a84c0d97c0c1f08e40884a255e6f06808daec0cc9f84f8912f83cb4ac4a23",
+      "retainedTextSha256": "ad0a84c0d97c0c1f08e40884a255e6f06808daec0cc9f84f8912f83cb4ac4a23",
+      "originalAnchorSha256": "3ce339d9a416d30b241a1105e1885aeff8962229dae5bc4f9052c0b923529599",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 4,
+      "localParagraph": 1,
+      "sourcePosition": [
+        4,
+        1
+      ],
+      "sourceTextSha256": "394a32e8e0a6de6eced7f79590d4b9f1560bf5c23e0d6106f5d183bffc0fc3fc",
+      "retainedTextSha256": "394a32e8e0a6de6eced7f79590d4b9f1560bf5c23e0d6106f5d183bffc0fc3fc",
+      "originalAnchorSha256": "a6a063cd135c5ec9227a67f4c98a9731f9c59048ccb2f0f41b84ad7be9fdbb3a",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 4,
+      "localParagraph": 2,
+      "sourcePosition": [
+        4,
+        2
+      ],
+      "sourceTextSha256": "10173fea2eee6253581c109a6dc610f5781142bd6010d8beb52326b824568694",
+      "retainedTextSha256": "10173fea2eee6253581c109a6dc610f5781142bd6010d8beb52326b824568694",
+      "originalAnchorSha256": "8783bcf51bf3f5d930584ad897b03751700e9bce737151144a7d919db8fa8409",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 4,
+      "localParagraph": 3,
+      "sourcePosition": [
+        4,
+        3
+      ],
+      "sourceTextSha256": "8c43eb9f4ed58c42202d03b5c382dedac778219b9dd865e62a351348449365f2",
+      "retainedTextSha256": "8c43eb9f4ed58c42202d03b5c382dedac778219b9dd865e62a351348449365f2",
+      "originalAnchorSha256": "565c3bf6b977b36bba599bda75a07403d8ab1d2d0cbbb54b3994cdb66cb22481",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 4,
+      "localParagraph": 4,
+      "sourcePosition": [
+        4,
+        4
+      ],
+      "sourceTextSha256": "d6bb1308bc373bbf6466848f2ef314407933c09ccb46c3420a3901955fd372d8",
+      "retainedTextSha256": "d6bb1308bc373bbf6466848f2ef314407933c09ccb46c3420a3901955fd372d8",
+      "originalAnchorSha256": "ff47ce468e53c77dc3bc925f422ceec55b7b3a718ecda78a5688c8e92b7f9d71",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 4,
+      "localParagraph": 5,
+      "sourcePosition": [
+        4,
+        5
+      ],
+      "sourceTextSha256": "dcaec140f21db4f0d4c5c8e1711bb237a5ba74b31e8cc9a177d34039b84ef18b",
+      "retainedTextSha256": "dcaec140f21db4f0d4c5c8e1711bb237a5ba74b31e8cc9a177d34039b84ef18b",
+      "originalAnchorSha256": "4e0b0fb0f2459e59a06afc6f7bd9e3ea1428c755c7d4f078e1196e1404d96e2f",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 4,
+      "localParagraph": 6,
+      "sourcePosition": [
+        4,
+        6
+      ],
+      "sourceTextSha256": "0cbf39e9751cfc237118ca2d20158af7d202e08ff561eff9136ec8caa50ed71e",
+      "retainedTextSha256": "0cbf39e9751cfc237118ca2d20158af7d202e08ff561eff9136ec8caa50ed71e",
+      "originalAnchorSha256": "6c6250fb627e11a5af19d86084b422f910ae3c75b2b2f41f49d03ac485150b96",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 4,
+      "localParagraph": 7,
+      "sourcePosition": [
+        4,
+        7
+      ],
+      "sourceTextSha256": "ee0cb7a74783e1b47f320c89513ea0096e49cec1db2a1e007a7bbb91e3d02c23",
+      "retainedTextSha256": "ee0cb7a74783e1b47f320c89513ea0096e49cec1db2a1e007a7bbb91e3d02c23",
+      "originalAnchorSha256": "023186dd61c27e9566a02dee8c5e4e3cec87c60cb57c5d62d1a9db883fc62a47",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 5,
+      "localParagraph": 1,
+      "sourcePosition": [
+        5,
+        1
+      ],
+      "sourceTextSha256": "abd389d677a250109de9419a4feb4811cbb89da568d79e3fc85972cb6ccc51ad",
+      "retainedTextSha256": "abd389d677a250109de9419a4feb4811cbb89da568d79e3fc85972cb6ccc51ad",
+      "originalAnchorSha256": "f36850e05031042b492d6154526cee031dbc390970a05da1a52ff58bc106f65b",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 17,
+      "localParagraph": 1,
+      "sourcePosition": [
+        17,
+        1
+      ],
+      "sourceTextSha256": "c4a4b04b37e3235c3029ecb3f1ae527681657a14b81b501e42490dbc004e0ee5",
+      "retainedTextSha256": "c4a4b04b37e3235c3029ecb3f1ae527681657a14b81b501e42490dbc004e0ee5",
+      "originalAnchorSha256": "1b5893b04c7f555d731972dd47bb5e18240cbfb5c82d4f51c568c800c792d0c2",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 46,
+      "localParagraph": 1,
+      "sourcePosition": [
+        46,
+        1
+      ],
+      "sourceTextSha256": "b82e47704f1f9d06b0fe79f9d58f2082f01075251d1d68f5c72f82c1858ead01",
+      "retainedTextSha256": "0ad86e66e70abc3cdc186199da0a571052c398e4cdd5f264a785040e04c19351",
+      "originalAnchorSha256": "6c58312ddfd07a8540fa25d8e037b9296e110f09aeec65c24faacf0f25021b70",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 48,
+      "localParagraph": 17,
+      "sourcePosition": [
+        48,
+        17
+      ],
+      "sourceTextSha256": "d46b4c1b6e80ea9268946eea9eaec6f2821bd9408a25b79dbc29f9a37f20a316",
+      "retainedTextSha256": "d46b4c1b6e80ea9268946eea9eaec6f2821bd9408a25b79dbc29f9a37f20a316",
+      "originalAnchorSha256": "8925d34544e7924bfd44f80aba63b7bd2b4d4b2686e692b2224fbe29455b7750",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 49,
+      "localParagraph": 12,
+      "sourcePosition": [
+        49,
+        12
+      ],
+      "sourceTextSha256": "2d876b6fbb12807e3f71b582bf410bb76a7cf0042500cdd18b0112fd642b734e",
+      "retainedTextSha256": "2d876b6fbb12807e3f71b582bf410bb76a7cf0042500cdd18b0112fd642b734e",
+      "originalAnchorSha256": "fb3d98a525d7e67395c1c5173778da8bafaf5f2ec8cbaec819bf88a93f4d1a9a",
+      "originalSourceLanguage": "he"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "sourcePosition": [
+        1
+      ],
+      "payloadSha256": "d9ba19a4bb0f68eb0a0be5218cd73adb5cf72ec0b1e94f7b1b705aa49e1cbe29",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 2,
+      "sourcePosition": [
+        2
+      ],
+      "payloadSha256": "cab3c7753527eee79278b6086dce06814f5bb49dbc93608af570a4e861057025",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 3,
+      "sourcePosition": [
+        3
+      ],
+      "payloadSha256": "6b1dfa27b3ebb7becd723f36c78fb463c31222a1176dda5bab07e87803b12ea9",
+      "mappedEntries": 2
+    },
+    {
+      "chapter": 4,
+      "sourcePosition": [
+        4
+      ],
+      "payloadSha256": "6a2a610c328b2e01ed625b00f368b0883c3305ba0bb8202017da2b3bd7f9077a",
+      "mappedEntries": 7
+    },
+    {
+      "chapter": 5,
+      "sourcePosition": [
+        5
+      ],
+      "payloadSha256": "ac330e68e004ea4263570b9508c797a540fec42cea250c655afe5e9d40255d7c",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 6,
+      "sourcePosition": [
+        6
+      ],
+      "payloadSha256": "ed2abeb5ece8f2b84dc703893914556df4281a61251c72e84dfaf611d2b62a9c",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 7,
+      "sourcePosition": [
+        7
+      ],
+      "payloadSha256": "4685ae1b1959808e472354f165a92271f081f877660dfb8f6fff3f3a6cd8f861",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 8,
+      "sourcePosition": [
+        8
+      ],
+      "payloadSha256": "def27d07cab8d8aaf84e8048dca4bbb8a2f08ddeb2f9e4b679f9e2e62920bc09",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 9,
+      "sourcePosition": [
+        9
+      ],
+      "payloadSha256": "ffd85360763674b71deb1b5fca7f28d8ba8c4b8e04ca16500fe894df77f9ea29",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 10,
+      "sourcePosition": [
+        10
+      ],
+      "payloadSha256": "fcb8aaa6c7265d80b6dadd31d991d68470d1840c1a8225d86193c1723e44beeb",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 11,
+      "sourcePosition": [
+        11
+      ],
+      "payloadSha256": "05ea6121ab115d62b10692d0300c2da4db6d17b259ced8f712a445865a9eb971",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 12,
+      "sourcePosition": [
+        12
+      ],
+      "payloadSha256": "b09c4b96ba2d001ff1ba6e2bd0853ff3d69a1da2ebd90e15fc23c161336b7943",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 13,
+      "sourcePosition": [
+        13
+      ],
+      "payloadSha256": "7b7e1cf22547130a6fba7310653db443358308bc7e2bdeb3435ea70bf668ebf2",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 14,
+      "sourcePosition": [
+        14
+      ],
+      "payloadSha256": "9c64b2fe4563d83777a83c3064f4fbccbc16073360b186e59b883c8b8911b8a0",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 15,
+      "sourcePosition": [
+        15
+      ],
+      "payloadSha256": "9596a34a97e8e31558baf51d81f4c98540ef10458d6b30a182252339377f030e",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 16,
+      "sourcePosition": [
+        16
+      ],
+      "payloadSha256": "7db0861a16c15904b71d93c89e7df681eadfbd1023a0a70cd43f611265b1d52a",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 17,
+      "sourcePosition": [
+        17
+      ],
+      "payloadSha256": "51e92a0314c57e29304975ca90f074f818840f5981674466d508e04ae870dd3f",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 18,
+      "sourcePosition": [
+        18
+      ],
+      "payloadSha256": "a244bec5ea08d2e3f9b381f5f388ec61711cbf4a371b8aafb223f5a5bf08e20b",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 19,
+      "sourcePosition": [
+        19
+      ],
+      "payloadSha256": "38a7542e4d7f5ce52450f86152c01b6f75e236441bc15b9ad0e8422fb89c618d",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 20,
+      "sourcePosition": [
+        20
+      ],
+      "payloadSha256": "1051db468b57d963b504cd65deded177aae174e0818c7d3486966a833d662690",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 21,
+      "sourcePosition": [
+        21
+      ],
+      "payloadSha256": "c652fd31f78e04476611ef9fc5d7578ee4d7f2f662fab7170f603bfb0c0d07b4",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 22,
+      "sourcePosition": [
+        22
+      ],
+      "payloadSha256": "a5d3d308836001a30762022c5db6a767eedfde07858c4e153e7467b87996b013",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 23,
+      "sourcePosition": [
+        23
+      ],
+      "payloadSha256": "e35c8acbec118bda6e559b19c8cf948a57471406e89654d9413a8c32d699f19b",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 24,
+      "sourcePosition": [
+        24
+      ],
+      "payloadSha256": "78ca8557eb7c383475a921d3d308f7430e71c1fb46dedf2c10b34986b491f769",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 25,
+      "sourcePosition": [
+        25
+      ],
+      "payloadSha256": "4ca3f3aa37d5faf6a4a784ef6889c6901767fc24ea50b8d258cf555d9481f920",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 26,
+      "sourcePosition": [
+        26
+      ],
+      "payloadSha256": "d12849b8961be98977a4a0193f4db3afcc4811c904c8e75b3a6a68d4ee6c796f",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 27,
+      "sourcePosition": [
+        27
+      ],
+      "payloadSha256": "12571ea60ca52d3918a721138a09bd294052aa410446b2278bc307038e2e27e7",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 28,
+      "sourcePosition": [
+        28
+      ],
+      "payloadSha256": "7ba46fcfbe89fa97fe8c9e59cc8bf1698a66c3c0530f963c1a331f5a940f52a8",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 29,
+      "sourcePosition": [
+        29
+      ],
+      "payloadSha256": "06692f7644b0f53cd1f63c1d72a16679ddd927cdb9f401f9d806141f5d3061ca",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 30,
+      "sourcePosition": [
+        30
+      ],
+      "payloadSha256": "8bccac08bd66f808736e4e4c04829deb46360b72f73c5e456160aae3f50ecee2",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 31,
+      "sourcePosition": [
+        31
+      ],
+      "payloadSha256": "9b9f0acddb26f419cc0928998e5f1d86f6ccd58a0ec3e8f435c747f4f4926eda",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 32,
+      "sourcePosition": [
+        32
+      ],
+      "payloadSha256": "6d5fa607e129e405f135ee748e4316a33e9afc4208ca7d27c84864712251d35e",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 33,
+      "sourcePosition": [
+        33
+      ],
+      "payloadSha256": "2f24598f6e636af54832fee315ca6a9d3bd8268dba7d418cdb60fd9bbc7709d4",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 34,
+      "sourcePosition": [
+        34
+      ],
+      "payloadSha256": "3bac6885438d12d033a1a1efa383daf50b26e28294b5f6f112fb1ab6647bcf42",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 35,
+      "sourcePosition": [
+        35
+      ],
+      "payloadSha256": "d4b9de02fc3adbb32bf47ac2c9b912f20f15880f5614ff9b636fc7f124666bb8",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 36,
+      "sourcePosition": [
+        36
+      ],
+      "payloadSha256": "d74382b739220e7f9ef74ecf1edcbe58226af9bbf069ea1cfa6229a8a05aa7e7",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 37,
+      "sourcePosition": [
+        37
+      ],
+      "payloadSha256": "17c69aca7bb073f365aba2d2abfaad48957b42a3e625d7f563ce04fdd6b61556",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 38,
+      "sourcePosition": [
+        38
+      ],
+      "payloadSha256": "3d5da31d9261f7773a12a03d18b5f8d6f225680add9391c7f3e79fde383f7422",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 39,
+      "sourcePosition": [
+        39
+      ],
+      "payloadSha256": "ac4d3fcbcc5841b7bf49041775325d07c29b201258f9a68b205415bb210048c3",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 40,
+      "sourcePosition": [
+        40
+      ],
+      "payloadSha256": "03a3028f3f6815b441e77d528ce5928d0f3d02d792c73e4faab05b2f759a0869",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 41,
+      "sourcePosition": [
+        41
+      ],
+      "payloadSha256": "ce51a1e72102dff0a3db289b7e34fd3cdd67f1dfe333831038f531eefd9ac8aa",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 42,
+      "sourcePosition": [
+        42
+      ],
+      "payloadSha256": "6c7bd68c47620601c949c89b3397d5e6fbf1c50f1bc5359acaa28b22e1827e0b",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 43,
+      "sourcePosition": [
+        43
+      ],
+      "payloadSha256": "cd6bcd46da5e28b2a740544ce73f56f619c6976a367094805837f99175165e44",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 44,
+      "sourcePosition": [
+        44
+      ],
+      "payloadSha256": "014a8670d2a60ab4bcb38d5fea85d2a7fea6622f4c60c88eca2304fe27861a9c",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 45,
+      "sourcePosition": [
+        45
+      ],
+      "payloadSha256": "a3fb055e8732ae6221419f8edec2c51fc6bec122ba30c1c6fb358a3c427c3ce5",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 46,
+      "sourcePosition": [
+        46
+      ],
+      "payloadSha256": "b7c282b187834eed3ff5996d3eb3cd0bfdeacf82b6ab0a7adb5caf7e471a14ba",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 47,
+      "sourcePosition": [
+        47
+      ],
+      "payloadSha256": "9ecdf3c486d6ea16dad71743e31e7200207a3350e9c80153f00b07b1b6f6685f",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 48,
+      "sourcePosition": [
+        48
+      ],
+      "payloadSha256": "301e96d2594c3c91b2d6afb65362215ff4c9bc86ae5f932f10c90b4e2a7d204d",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 49,
+      "sourcePosition": [
+        49
+      ],
+      "payloadSha256": "c6e370cfd5d286eb9a8701dda9bd53432f5e48dab7459f1082e2f5d01049ac15",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 50,
+      "sourcePosition": [
+        50
+      ],
+      "payloadSha256": "716eda1969e741598b4613f99d5750fb17ea39f37b02b3e6a557ca55bc463a27",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 51,
+      "sourcePosition": [
+        51
+      ],
+      "payloadSha256": "8c25b3c1df361a40147e72dda171d63742f15fbc77982c083f8779889d5309ef",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 52,
+      "sourcePosition": [
+        52
+      ],
+      "payloadSha256": "807acc917b5dacde2adcbbaabe6f6117f9addeaf8102f0ebbe846ab3739790e9",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 53,
+      "sourcePosition": [
+        53
+      ],
+      "payloadSha256": "228de478dcae6600bd3d358558f6afc4b13a359b67067cbdc29367797e873c51",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 54,
+      "sourcePosition": [
+        54
+      ],
+      "payloadSha256": "9cfc9be16f8a6395ede936217bac20bc7136ba1d2944ee13ae4c530da1af9b73",
+      "mappedEntries": 0
+    }
+  ],
+  "unmappedSourceEntries": [],
+  "originalSource": "https://storage.googleapis.com/sefaria-export/json/Midrash/Aggadah/Pirkei DeRabbi Eliezer/Hebrew/Pirke DeRabbi Eliezer, Sefaria Vocalized Edition.json",
+  "originalSourceRawSha256": "a77ac099fe1c93aaf2919be0823fd76a14423da7d40658e7a34547d77cfc7d2b",
+  "originalSourceLanguage": "he"
+}

@@ -1,0 +1,23 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Torat Emet 363",
+  "versionSource": "http://www.toratemetfreeware.com/index.html?downloads",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "כסף משנה/הלכות תפלה וברכת כהנים",
+   "revisionId": 2766858,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2766858",
+   "textSha256": "bac4bb9fec13d12b2f5e99dd58e5f6ae01465acc6bd04b834f644bbab729f500"
+  }
+ ],
+ "passages": 504,
+ "filledFromWikisource": 500,
+ "emptyPassages": 4,
+ "builtAt": "2026-11-27"
+}

@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "work": "Kohelet Rabbah",
+  "path": "Rabbinic/Kohelet Rabbah",
+  "sourceUrl": "https://storage.googleapis.com/sefaria-export/json/Midrash/Aggadah/Midrash%20Rabbah/Kohelet%20Rabbah/English/Rabbi%20Mike%20Feuer%2C%20Jerusalem%20Anthology.json",
+  "versionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+  "license": "CC-BY",
+  "licenseDisplay": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "attribution": "Kohelet Rabbah; Rabbi Mike Feuer, Jerusalem Anthology; original publisher/source: https://www.sefaria.org; Sefaria Export.",
+  "changeNotice": "Added existing English at exact provider source-coordinate matches to independently matched Original-source paragraphs. Current book numeric chapter IDs, Original text and older English editions are preserved. The selected Original can itself be English or Judeo-Arabic; its language is recorded in the manifest. Blank untranslated slots remain blank; unmatchable source positions are recorded rather than guessed. No OCR or new translation performed.",
+  "sourceFile": "Amudi/data/rights/english-candidate-review-20261030/8bf02fd0ea728ba501b1.json",
+  "sourceRawSha256": "07636fc126127d9fd934cdf9d8347e844f6396224e853d06dd8831a2eb1c1c9d",
+  "apiEvidence": {
+    "url": "https://www.sefaria.org/api/texts/versions/Kohelet%20Rabbah",
+    "rawSha256": "960b1447673700e2b8f3cdb3f0d202a011f2c16eb9740f24a8bfd178b75c67a6",
+    "sourceFile": "C:/Users/meirt/OneDrive/Documents/Torahtranslation/Amudi/data/rights/generic-english-mapping-cache-20261030/versions-d55681d5a27f005879f0.json",
+    "versionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+    "language": "en",
+    "actualLanguage": "en",
+    "license": "CC-BY"
+  },
+  "sourceSpecificLicenseProof": {
+    "workTitle": "Kohelet Rabbah",
+    "versionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+    "scannerVersionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+    "scannerVersionTitleNormalization": null,
+    "paths": [
+      "Rabbinic/Kohelet Rabbah"
+    ],
+    "alreadyRecorded": false,
+    "sourceJsonUrl": "https://storage.googleapis.com/sefaria-export/json/Midrash/Aggadah/Midrash%20Rabbah/Kohelet%20Rabbah/English/Rabbi%20Mike%20Feuer%2C%20Jerusalem%20Anthology.json",
+    "sourceSnapshotPath": "Amudi/data/rights/english-candidate-review-20261030/8bf02fd0ea728ba501b1.json",
+    "sourceRawSha256": "07636fc126127d9fd934cdf9d8347e844f6396224e853d06dd8831a2eb1c1c9d",
+    "sourceTextSha256": "302cc9e716f2256ca560a168c2768b3590dea8f5db66f06149b094bb72ce0216",
+    "sourceLicenseVerbatim": "CC-BY",
+    "versionSource": "https://www.sefaria.org",
+    "sourceVersionNotes": "",
+    "actualLanguage": "en",
+    "sourceNonemptyLeaves": 4,
+    "sourceLicenseUrl": null,
+    "liveVersionsApi": {
+      "requestedUrl": "https://www.sefaria.org/api/texts/versions/Kohelet%20Rabbah",
+      "finalUrl": "https://www.sefaria.org/api/texts/versions/Kohelet%20Rabbah",
+      "status": 200,
+      "ok": true,
+      "checkedAt": "2026-10-30T03:55:52.082Z",
+      "rawSha256": "960b1447673700e2b8f3cdb3f0d202a011f2c16eb9740f24a8bfd178b75c67a6",
+      "snapshotPath": "Amudi/data/rights/sefaria-ccby-license-review-cache-20261030/versions-d55681d5a27f005879f082.txt"
+    },
+    "liveExactVersion": {
+      "status": "locked",
+      "priority": "",
+      "license": "CC-BY",
+      "versionNotes": "",
+      "formatAsPoetry": "",
+      "digitizedBySefaria": "",
+      "method": "",
+      "heversionSource": "",
+      "versionUrl": "",
+      "versionTitleInHebrew": "רבי מייק פוייר, לקט ירושלים",
+      "versionNotesInHebrew": "",
+      "shortVersionTitle": "Rabbi Mike Feuer",
+      "shortVersionTitleInHebrew": "",
+      "extendedNotes": "",
+      "extendedNotesHebrew": "",
+      "purchaseInformationImage": "",
+      "purchaseInformationURL": "",
+      "hasManuallyWrappedRefs": "",
+      "language": "en",
+      "title": "Kohelet Rabbah",
+      "versionSource": "https://www.sefaria.org",
+      "versionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+      "actualLanguage": "en",
+      "languageFamilyName": "english",
+      "isSource": false,
+      "isPrimary": false,
+      "direction": "ltr",
+      "firstSectionRef": "Kohelet Rabbah 1:9"
+    },
+    "exactEditionMetadataMatched": true,
+    "sourceHashAndIdentityMatched": true,
+    "actualEnglish": true,
+    "sourceEditionDeclaresMachineAssistance": false,
+    "resolvedLicense": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "licenseVersionBasis": "Sefaria exact edition CC-BY field + official current About-version UI mapping at immutable repository commit.",
+    "providerGrantEvidence": [],
+    "eligibleForCommercialTypedImport": true,
+    "outcome": "Exact English edition current CC-BY record verified and provider-linked version terms resolved; commercial typed redistribution permitted with the listed conditions. Import scope and app compliance must be retained.",
+    "requiredConditions": [
+      "Credit original translator, work title and supplied publisher/attribution parties; retain copyright/license/disclaimer notices.",
+      "Link the exact applicable CC BY license and the original source/version.",
+      "Disclose Amudi modifications and retain the provider’s existing modification notice.",
+      "Do not impose effective technological measures or additional legal restrictions on recipients’ licensed reuse; provide accessible plaintext reuse/export.",
+      "Do not imply endorsement."
+    ],
+    "sourceAuthorityBasis": "Exact current provider edition rights declaration, interpreted through provider’s actual version-license link mapping; separate publisher permission announcement not independently located for this row.",
+    "finalAppOrReleaseComplianceVerified": false,
+    "holdReasons": []
+  },
+  "licenseProofReport": "Amudi/data/rights/beit-midrash-sefaria-ccby-exact-license-review-20261030.json",
+  "originalSource": "https://storage.googleapis.com/sefaria-export/json/Midrash/Aggadah/Midrash Rabbah/Kohelet Rabbah/Hebrew/Midrash Rabbah -- TE.json",
+  "originalSourceRawSha256": "0f3e83e4eead6ff6b930349d68a48e8c4d47f815174f0dbe387d956f25e57e30",
+  "originalSourceLanguage": "he",
+  "mappingAudit": "Amudi/data/rights/beit-midrash-generic-ccby-english-mapping-audit-20261030.json",
+  "oldIdsAndEditionsPreserved": true,
+  "entries": [
+    {
+      "localChapter": 1,
+      "localParagraph": 28,
+      "sourcePosition": [
+        1,
+        9,
+        1
+      ],
+      "sourceTextSha256": "e46e52ed4e56513bee309d645e9a78870d2f589a640b89bcf20de2f10cf9122b",
+      "retainedTextSha256": "e46e52ed4e56513bee309d645e9a78870d2f589a640b89bcf20de2f10cf9122b",
+      "originalAnchorSha256": "24e52c02ceb1fbae6cd00ab31dcfdbda9dd59b8abaf25c5068d3b0861ce08673",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 3,
+      "localParagraph": 11,
+      "sourcePosition": [
+        3,
+        8,
+        2
+      ],
+      "sourceTextSha256": "1ca32af1afc69f36d4364b565d6ffadb4500b8b31603ad81d01d016d2c106ddc",
+      "retainedTextSha256": "1ca32af1afc69f36d4364b565d6ffadb4500b8b31603ad81d01d016d2c106ddc",
+      "originalAnchorSha256": "7604644a0dc5134800d302239937b8f554a8157ef5cb51b2294b5a40b2261771",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 10,
+      "localParagraph": 10,
+      "sourcePosition": [
+        10,
+        9,
+        1
+      ],
+      "sourceTextSha256": "e2f7c28340e1416f52eb364f802f887a3f607ed6f9b1601b3208bbdde2227320",
+      "retainedTextSha256": "e2f7c28340e1416f52eb364f802f887a3f607ed6f9b1601b3208bbdde2227320",
+      "originalAnchorSha256": "cb6114a051a795fed1be058ba7d1b7bb5db05b9bf809f24e3a563c08936d7c90",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 12,
+      "localParagraph": 7,
+      "sourcePosition": [
+        12,
+        7,
+        1
+      ],
+      "sourceTextSha256": "425df17beacd5c4aea8254dead330363e54a5aac3538dc8b3a039e2e63e03454",
+      "retainedTextSha256": "425df17beacd5c4aea8254dead330363e54a5aac3538dc8b3a039e2e63e03454",
+      "originalAnchorSha256": "d646c032d761ef73ac176a10556ecbbbe70cfaeeba1348b5238703c1b7d20277",
+      "originalSourceLanguage": "he"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "sourcePosition": [
+        1
+      ],
+      "payloadSha256": "2fe7e4b6a4cf34e0443fbee0386b5965496d84a48b2a0629d514512db9eada7c",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 2,
+      "sourcePosition": [
+        2
+      ],
+      "payloadSha256": "e08ffd2f21eda4a69563fc12425fc61df2a05b4df64fe934d249caf96ce35ce5",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 3,
+      "sourcePosition": [
+        3
+      ],
+      "payloadSha256": "966e9d7820fc08b9f5d9c8b99915e69e9d6ed68d3b824d8114a75269cc7e7a15",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 4,
+      "sourcePosition": [
+        4
+      ],
+      "payloadSha256": "8b628e674b3d23a1a0f7f5ecb4773de2f8d8c81f687e7811f7ebf04452d6e911",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 5,
+      "sourcePosition": [
+        5
+      ],
+      "payloadSha256": "87b99d8722ceaa073adaf9aaacefacef68696ccca3066335f5fcf23dffc9245a",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 6,
+      "sourcePosition": [
+        6
+      ],
+      "payloadSha256": "67d95b0a5c6631ea6a0f5177a3efd9d5f029dc120b256eb2a081542d7fa2aa08",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 7,
+      "sourcePosition": [
+        7
+      ],
+      "payloadSha256": "b3ad96ac7fd6e59e64ada7922d939a0a24260473ad97758870397928017bc6cb",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 8,
+      "sourcePosition": [
+        8
+      ],
+      "payloadSha256": "f52562b58100ee2330073a5e6397060ea3997b0619bf95b4ccd4000d477de82a",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 9,
+      "sourcePosition": [
+        9
+      ],
+      "payloadSha256": "d1bd1de6d0aa1ca6fb1cbeaece5df1d3a967f73cbe9023fe0e92cac0c2ae1884",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 10,
+      "sourcePosition": [
+        10
+      ],
+      "payloadSha256": "2f6d0b2dd87433d3a64709ae46bf30efafc196052dc30b03e90d521d6175642d",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 11,
+      "sourcePosition": [
+        11
+      ],
+      "payloadSha256": "805074d09b3b711a3c2079b50268e008773f334c390902d0995ce658c83d8932",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 12,
+      "sourcePosition": [
+        12
+      ],
+      "payloadSha256": "e145c772a95ee733140522e8fe9c5c02c21ccf7d19fa04565661e61ed66259af",
+      "mappedEntries": 1
+    }
+  ],
+  "unmappedSourceEntries": []
+}

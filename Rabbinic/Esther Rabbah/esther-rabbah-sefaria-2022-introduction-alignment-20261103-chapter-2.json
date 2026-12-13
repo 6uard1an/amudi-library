@@ -1,0 +1,45 @@
+{
+  "baseBookPath": "Rabbinic/Esther Rabbah (Hebrew Wikisource)",
+  "baseChapter": 2,
+  "translationBookPath": "Rabbinic/Esther Rabbah",
+  "source": "https://storage.googleapis.com/sefaria-export/json/Midrash/Aggadah/Midrash%20Rabbah/Esther%20Rabbah/English/The%20Sefaria%20Midrash%20Rabbah%2C%202022.json",
+  "license": "CC BY 3.0 (provider license mapped in existing edition review)",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "attribution": "Esther Rabbah, The Sefaria Midrash Rabbah (2022), translator Joshua Schreier, managing editor Jason Rappoport, editors Michael Siev and Yaacov Francus, copy-editors Deborah Meghnagi Bailey and Ilana Sobel; Sefaria, https://www.sefaria.org.",
+  "method": "Matched Petichta opening, speakers and subject; English source fragments cut at manually checked textual or HTML boundaries. Unmatched introductions remain blank.",
+  "pairs": [
+    {
+      "basePosition": 1,
+      "baseTextSha256": "2ebb4fb17d6741092eb2aa509ec145178d05ddda4efbb7f8458a580f59ed87eb",
+      "fragments": [
+        {
+          "translationChapter": 11,
+          "translationPosition": 11,
+          "translationTextSha256": "05e71ac3ec8bae6f72f54c69d99ecc7892f5ea839db71e153738331513b47657",
+          "start": 12636,
+          "end": 13888
+        }
+      ]
+    },
+    {
+      "basePosition": 3,
+      "baseTextSha256": "e9410713b279379384301bb113884884133be4033162824a5985f41a7212f2c7",
+      "fragments": [
+        {
+          "translationChapter": 11,
+          "translationPosition": 11,
+          "translationTextSha256": "05e71ac3ec8bae6f72f54c69d99ecc7892f5ea839db71e153738331513b47657",
+          "start": 13888,
+          "end": 14365
+        }
+      ]
+    },
+    {
+      "basePosition": 6,
+      "baseTextSha256": "d3a2e85f1eb02b63b6dc9798a72e7d67a97585bc947ae8f902eb3d6d654fdd4d",
+      "translationChapter": 11,
+      "translationPosition": 12,
+      "translationTextSha256": "ff81ab168154b58013a779c8731e1ab79e84f8c8defd747d945af6fa42fdcd66"
+    }
+  ]
+}

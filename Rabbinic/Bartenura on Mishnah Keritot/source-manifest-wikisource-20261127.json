@@ -1,0 +1,59 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על כריתות א",
+   "revisionId": 2979382,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2979382",
+   "textSha256": "86276407a2cb867a513e4605545b71701282a44ca362e0899253030c8e79fee5"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על כריתות ב",
+   "revisionId": 1429211,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429211",
+   "textSha256": "d922f35b1395462ac9c670500a7afa7b251d0c817692a6b12dcc263fd2dc66cf"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על כריתות ג",
+   "revisionId": 1429216,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429216",
+   "textSha256": "66e5950d6544b42a7d9567d82776b22f7a9e1ce847e23ebbd5d2e0f2e655910d"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על כריתות ד",
+   "revisionId": 1429221,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429221",
+   "textSha256": "4cb5769e6e2cf6ab8f15116027a4f89f1c95ef0d9f8aea6da17abc290c485af8"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על כריתות ה",
+   "revisionId": 1429226,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429226",
+   "textSha256": "da53097c99a0224d874feee463ab10868c9aad2aec1115426866071e6eecde35"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על כריתות ו",
+   "revisionId": 1429231,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429231",
+   "textSha256": "c3def60c917e2a84d6de3002414f9f879aff385beba5da00ea2e4927f84cea11"
+  }
+ ],
+ "passages": 251,
+ "filledFromWikisource": 251,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

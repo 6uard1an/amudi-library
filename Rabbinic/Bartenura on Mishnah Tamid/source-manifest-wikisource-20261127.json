@@ -1,0 +1,66 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על תמיד א",
+   "revisionId": 1429266,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429266",
+   "textSha256": "3e0364c20f4b99c0b5f9d854a40f6ef869709fdbb2d580f75e367bd0d8ebdf31"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על תמיד ב",
+   "revisionId": 1429271,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429271",
+   "textSha256": "485b14a14263ced0700202fb7609900ce840d3ec13fa4220dc4f08e4466cb83f"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על תמיד ג",
+   "revisionId": 1429276,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429276",
+   "textSha256": "5be43e0b58bbebe093969819a6acbcf430c2bd49d9435d4c281c2962bf5a1ca2"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על תמיד ד",
+   "revisionId": 1429281,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429281",
+   "textSha256": "9739c8bbbdfdf42bb643f7a30d0deb7d8653f567d236c68ba2205870cfa4b7df"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על תמיד ה",
+   "revisionId": 1429286,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429286",
+   "textSha256": "2849d9923966bd9d28d56829b150b2533cdade3751cefffa75514d81c01c3a34"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על תמיד ו",
+   "revisionId": 2981601,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2981601",
+   "textSha256": "4cc6f49b2397f912953ba0dcb5d73ab660d7afe09c8bef798c00103eb52f6dc4"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על תמיד ז",
+   "revisionId": 1452136,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1452136",
+   "textSha256": "678351fd661a62fc426ee5bcd8de80520ac6a8f7865898cb11cdf5c9a0911242"
+  }
+ ],
+ "passages": 210,
+ "filledFromWikisource": 210,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

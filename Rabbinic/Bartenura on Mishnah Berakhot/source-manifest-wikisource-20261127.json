@@ -1,0 +1,80 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על ברכות א",
+   "revisionId": 1427349,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427349",
+   "textSha256": "719aaa480d28c39e9db9e698b2c0846592b086bc604accb0a56e5d5d6164e3c5"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על ברכות ב",
+   "revisionId": 1427359,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427359",
+   "textSha256": "ae3a1b47898306f4690f9a17cf040ec77d1ce3439510fefef28825a27ea45927"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על ברכות ג",
+   "revisionId": 1427364,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427364",
+   "textSha256": "40480616eb00356ed35b2f795ef45d862d58dacedbb5fc81e8ab5c58cf01595b"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על ברכות ד",
+   "revisionId": 1427369,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427369",
+   "textSha256": "1f4a261a3abad1f589c78badd8d3a2864620a35a512429a3e21c7b62b9738c4f"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על ברכות ה",
+   "revisionId": 1427374,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427374",
+   "textSha256": "605db8f9bb46fab3dc509126f736247a326e8b74a4d413304ad8d4461d884979"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על ברכות ו",
+   "revisionId": 2962673,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2962673",
+   "textSha256": "8bc9328622b721c670c167bb737c23ac3e3046caf709e13e2ecc8b1c3b906867"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על ברכות ז",
+   "revisionId": 2809206,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2809206",
+   "textSha256": "85f82b206d9162587e122c2fc53b4beec85ac56925908109dcd7f503815a1051"
+  },
+  {
+   "chapter": 8,
+   "title": "ברטנורא על ברכות ח",
+   "revisionId": 1427389,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427389",
+   "textSha256": "13851e8bb3e309cc017ceaae71a4d60be673cdfac6e226b05c9f45dd4ac1455f"
+  },
+  {
+   "chapter": 9,
+   "title": "ברטנורא על ברכות ט",
+   "revisionId": 2964126,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2964126",
+   "textSha256": "f0de25584cfe19a25f2c9c4301270ed39684e3780efdbcbf93a9a97181b02436"
+  }
+ ],
+ "passages": 223,
+ "filledFromWikisource": 220,
+ "emptyPassages": 3,
+ "builtAt": "2026-11-27"
+}

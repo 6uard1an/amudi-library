@@ -1,0 +1,123 @@
+{
+  "baseBookPath": "Rabbinic/Esther Rabbah (Hebrew Wikisource)",
+  "baseChapter": 7,
+  "translationBookPath": "Rabbinic/Esther Rabbah",
+  "source": "https://storage.googleapis.com/sefaria-export/json/Midrash/Aggadah/Midrash%20Rabbah/Esther%20Rabbah/English/The%20Sefaria%20Midrash%20Rabbah%2C%202022.json",
+  "license": "CC BY 3.0 (provider license mapped in existing edition review)",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "attribution": "Esther Rabbah, The Sefaria Midrash Rabbah (2022), translator Joshua Schreier, managing editor Jason Rappoport, editors Michael Siev and Yaacov Francus, copy-editors Deborah Meghnagi Bailey and Ilana Sobel; Sefaria, https://www.sefaria.org.",
+  "method": "Manually matched section headings, named speakers and opening subject; avoided Hebrew passages split over multiple blocks. Exact local versions checked against preserved Sefaria source snapshot; unpaired positions remain blank.",
+  "pairs": [
+    {
+      "basePosition": 6,
+      "baseTextSha256": "d9680b4a641af08ed4ae6d78136e8634a8875b8d350a6c49d288149b2277a4af",
+      "fragments": [
+        {
+          "translationChapter": 5,
+          "translationPosition": 1,
+          "translationTextSha256": "faf0f031ef30149dbb32bb8e50b2fa77c5761645171519f64c98b9e6be23e494",
+          "start": 0,
+          "end": 963
+        }
+      ]
+    },
+    {
+      "basePosition": 7,
+      "baseTextSha256": "aa48a1b84dffe4adb8aea69f75fcde708dff2d526a38e93f21288e62d3566d0e",
+      "fragments": [
+        {
+          "translationChapter": 5,
+          "translationPosition": 1,
+          "translationTextSha256": "faf0f031ef30149dbb32bb8e50b2fa77c5761645171519f64c98b9e6be23e494",
+          "start": 963,
+          "end": 9812
+        }
+      ]
+    },
+    {
+      "basePosition": 8,
+      "baseTextSha256": "185a983318e11c1857fd1effd6865fbe235c91afc357f6acd283899336b90a35",
+      "translationChapter": 5,
+      "translationPosition": 2,
+      "translationTextSha256": "2290ac6456807d84eebca0cab5f3f152bcfbfc3b869c02b98bfbecec9377da6e"
+    },
+    {
+      "basePosition": 9,
+      "baseTextSha256": "39b39ec08fac758390a5cf97844f85c3f1a82b7e42a5e7ecdbe00bee5889db09",
+      "fragments": [
+        {
+          "translationChapter": 5,
+          "translationPosition": 3,
+          "translationTextSha256": "b34bf3bbf2db5f414d0c37430740356b687158f07da01ae2be0596d943ddf7e7",
+          "start": 0,
+          "end": 2258
+        }
+      ]
+    },
+    {
+      "basePosition": 14,
+      "baseTextSha256": "b6238df2e1ebc89fea62024a98199d75c71e713d37c07a3c6a897ff91d8e89e5",
+      "fragments": [
+        {
+          "translationChapter": 5,
+          "translationPosition": 4,
+          "translationTextSha256": "ba5b92fb7b8776b463859bff49294bc44c68c9fb69bc3abf73b8d8b225fb9af8",
+          "start": 748,
+          "end": 901
+        }
+      ]
+    },
+    {
+      "basePosition": 15,
+      "baseTextSha256": "523a22804393daac0ef946bc1dfdafb1a1e14fe7c0a02ff918156c8d1a4105fd",
+      "fragments": [
+        {
+          "translationChapter": 5,
+          "translationPosition": 4,
+          "translationTextSha256": "ba5b92fb7b8776b463859bff49294bc44c68c9fb69bc3abf73b8d8b225fb9af8",
+          "start": 901,
+          "end": 1183
+        }
+      ]
+    },
+    {
+      "basePosition": 16,
+      "baseTextSha256": "86403c84f473c870cf36e28af0b6e1ad1a554eb6bdd95cc20309ea8872cb523a",
+      "fragments": [
+        {
+          "translationChapter": 5,
+          "translationPosition": 4,
+          "translationTextSha256": "ba5b92fb7b8776b463859bff49294bc44c68c9fb69bc3abf73b8d8b225fb9af8",
+          "start": 1183,
+          "end": 1450
+        }
+      ]
+    },
+    {
+      "basePosition": 17,
+      "baseTextSha256": "2cf65bde6ccef437d81da0d4f60df2fade639a06720c4c0e1270119d257e05e5",
+      "fragments": [
+        {
+          "translationChapter": 5,
+          "translationPosition": 4,
+          "translationTextSha256": "ba5b92fb7b8776b463859bff49294bc44c68c9fb69bc3abf73b8d8b225fb9af8",
+          "start": 1450,
+          "end": 1900
+        }
+      ]
+    },
+    {
+      "basePosition": 18,
+      "baseTextSha256": "7cdfe43d6e038941d1c83672f574cf3ba605cfe0f185aa343c70eb450f7761cc",
+      "fragments": [
+        {
+          "translationChapter": 5,
+          "translationPosition": 4,
+          "translationTextSha256": "ba5b92fb7b8776b463859bff49294bc44c68c9fb69bc3abf73b8d8b225fb9af8",
+          "start": 1900,
+          "end": 2239
+        }
+      ]
+    }
+  ]
+}

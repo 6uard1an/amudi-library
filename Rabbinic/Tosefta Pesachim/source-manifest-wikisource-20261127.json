@@ -1,0 +1,77 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Tosefta Pesachim",
+  "versionSource": "http://www.mechon-mamre.org/b/f/f23.htm",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "תוספתא/פסחים/א",
+   "revisionId": 869814,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=869814",
+   "textSha256": "e0ed00a58ef0aa0524371de599e0011a258b0648e0387a4fc4ece6f13f27b7ce"
+  },
+  {
+   "title": "תוספתא/פסחים/ב",
+   "revisionId": 869815,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=869815",
+   "textSha256": "511d514672b43d80588135534f94be9d39a8ea908eef585dc04b9c965be6d054"
+  },
+  {
+   "title": "תוספתא/פסחים/ג",
+   "revisionId": 869816,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=869816",
+   "textSha256": "925f96f64c8b5e1baa7defe0fa0c28f0ec1babfc2aa38326c4ae3e814dd7e8f7"
+  },
+  {
+   "title": "תוספתא/פסחים/ד",
+   "revisionId": 869817,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=869817",
+   "textSha256": "e599105d5a1f2615531fb96789429fc0473dab0a74f238e0629523cd649428f0"
+  },
+  {
+   "title": "תוספתא/פסחים/ה",
+   "revisionId": 869818,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=869818",
+   "textSha256": "dc8a83a875df8f06084d397f14136dcdaed491edb75d05f35b605ba187955808"
+  },
+  {
+   "title": "תוספתא/פסחים/ו",
+   "revisionId": 869820,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=869820",
+   "textSha256": "40f1a6799755faa6b4377a744eae68386fad4f8e56919eb422afcae8d51b2423"
+  },
+  {
+   "title": "תוספתא/פסחים/ז",
+   "revisionId": 869821,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=869821",
+   "textSha256": "b10f7d8a363ca611df8cc4a5e8d36a186a9f86e1c13d437922aa57dc9fefa624"
+  },
+  {
+   "title": "תוספתא/פסחים/ח",
+   "revisionId": 869822,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=869822",
+   "textSha256": "ec75c3adefabf2e23a75f0d55cad079130b2182deaf107a80436faf33060b2b7"
+  },
+  {
+   "title": "תוספתא/פסחים/ט",
+   "revisionId": 869823,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=869823",
+   "textSha256": "a0338e7696b25067c7cc0c35831d5cbc87d4850ffed49e3534097e7963b9535f"
+  },
+  {
+   "title": "תוספתא/פסחים/י",
+   "revisionId": 869824,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=869824",
+   "textSha256": "fdee4041f55e0b4d76fe8b5aed9b9e03d7259aa66c3238ce894d59421e6b991d"
+  }
+ ],
+ "passages": 110,
+ "filledFromWikisource": 110,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

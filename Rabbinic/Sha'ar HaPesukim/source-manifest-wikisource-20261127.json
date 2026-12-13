@@ -1,0 +1,53 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Shaar HaPesukim",
+  "versionSource": "http://www.hebrew.grimoar.cz/vital/saar_ha-pasukim.htm",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "שער הפסוקים/בראשית",
+   "revisionId": 2822513,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2822513",
+   "textSha256": "651e2b0ddf0de3651fab51ca0f42f2efbc317b4fc9233f755112e723655c6c74"
+  },
+  {
+   "title": "שער הפסוקים/שמות",
+   "revisionId": 2830543,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2830543",
+   "textSha256": "3f75cbb53393a4eae9f35615a76d931601f00a132c5d0116714118cb6add8931"
+  },
+  {
+   "title": "שער הפסוקים/ויקרא - דברים",
+   "revisionId": 2948937,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2948937",
+   "textSha256": "9055a9387eab3050e2f573afb3b3619f396737f5c3ac2c5743c00ea1872be368"
+  },
+  {
+   "title": "שער הפסוקים/חמש מגילות",
+   "revisionId": 488318,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=488318",
+   "textSha256": "0fa0d17e3b2f2639b3437d88e29ab62bbb9447f3009531ea8edb420c55c48649"
+  },
+  {
+   "title": "שער הפסוקים/נביאים",
+   "revisionId": 2846692,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2846692",
+   "textSha256": "78155f6887dd779adfb75834b0fbb71283fe1c56cc837bead67cc839ad569803"
+  },
+  {
+   "title": "שער הפסוקים/יתר כתובים",
+   "revisionId": 2841067,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2841067",
+   "textSha256": "a7d8d09c528b11eed787889e46213ba6cf87c52344de37ed7b8b39cbe8b2c62d"
+  }
+ ],
+ "passages": 2051,
+ "filledFromWikisource": 1879,
+ "emptyPassages": 172,
+ "builtAt": "2026-11-27"
+}

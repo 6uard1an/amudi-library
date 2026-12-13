@@ -1,0 +1,65 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Tosefta Dem'ai",
+  "versionSource": "http://www.mechon-mamre.org/b/f/f13.htm",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "תוספתא/דמאי/א",
+   "revisionId": 739622,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=739622",
+   "textSha256": "c92b85f52c2c67794468ec0bbfbf911cfb8c1cdad42c68b8fb1552b00997037c"
+  },
+  {
+   "title": "תוספתא/דמאי/ב",
+   "revisionId": 739618,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=739618",
+   "textSha256": "781496be4d9175900bd15a1de0d09d9b9d60b89d1d88d7a4a3a415ef830bad13"
+  },
+  {
+   "title": "תוספתא/דמאי/ג",
+   "revisionId": 579279,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=579279",
+   "textSha256": "f0f596793b70cb48145c7258efcaae4ba5631008ff884685e9b2561834afd744"
+  },
+  {
+   "title": "תוספתא/דמאי/ד",
+   "revisionId": 2841063,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2841063",
+   "textSha256": "c20f2b386aeadab08dfde58bf0ea0c17fdd594ef7f0f93b046f0f976472d7172"
+  },
+  {
+   "title": "תוספתא/דמאי/ה",
+   "revisionId": 579281,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=579281",
+   "textSha256": "32b62e69e528f6183e0140773e1fd4cf421d4f5925ba5aea061864df043a0a69"
+  },
+  {
+   "title": "תוספתא/דמאי/ו",
+   "revisionId": 579282,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=579282",
+   "textSha256": "10f40df9354323b0adb5753b549211bde26407c9b4826b59ce884a0841147309"
+  },
+  {
+   "title": "תוספתא/דמאי/ז",
+   "revisionId": 579283,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=579283",
+   "textSha256": "f69fc23cde4b17681c8cbe3a0f62cd0cd8551827d46589188d502d1b4d8525d7"
+  },
+  {
+   "title": "תוספתא/דמאי/ח",
+   "revisionId": 579291,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=579291",
+   "textSha256": "ff9beebe4e13fc6674374606643cad392092b6dce8f4af0362da1905bfbcf888"
+  }
+ ],
+ "passages": 151,
+ "filledFromWikisource": 147,
+ "emptyPassages": 4,
+ "builtAt": "2026-11-27"
+}

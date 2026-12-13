@@ -1,0 +1,52 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על מעשר שני א",
+   "revisionId": 1427654,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427654",
+   "textSha256": "8e8402b67dfeb1d09746943cb296990c1cfe7b016fc61e6f5b6790c8868494cf"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על מעשר שני ב",
+   "revisionId": 1427659,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427659",
+   "textSha256": "9ed110974b0ac2cdf8da54802016789fe5f0e95c26840c7496215b942dd81f3c"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על מעשר שני ג",
+   "revisionId": 1427664,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427664",
+   "textSha256": "ee83c3b482a9a735f7e03ed578a63fa6bf7091b72bc1c9932efc09ff7d8dc3bd"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על מעשר שני ד",
+   "revisionId": 1427669,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427669",
+   "textSha256": "03b1615d24957ece0b5ea673c630b479dee60549ff5177bd03e82e7cef42a13d"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על מעשר שני ה",
+   "revisionId": 1427674,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427674",
+   "textSha256": "95fca75d41a3a847380b76228dd9b3f6e49afe01bfa366868d3bb61f83f0f7d9"
+  }
+ ],
+ "passages": 272,
+ "filledFromWikisource": 272,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

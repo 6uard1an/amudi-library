@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "parentPath": "Rabbinic/Bartenura on Mishnah Meilah",
+  "translationPath": "Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020",
+  "source": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim on Mishnah/Bartenura/Seder Kodashim/Bartenura on Mishnah Meilah/English/Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020.json",
+  "license": "CC-BY",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "attribution": "Bartenura on Mishnah Meilah; Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; supplied by Sefaria Export under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).",
+  "changes": "Existing English passages were repositioned to matching source Hebrew coordinates; untranslated slots remain blank.",
+  "chapterFingerprints": {
+    "1": {
+      "original": "e287c372488f8a8aef6743319c4e22c4c5cdf926d4d514e8678bf0af37d4fddd",
+      "translation": "93a7e859c655e800fb3f0fd510e6143e74450fefd09cc542ea574a937cd02b14"
+    },
+    "2": {
+      "original": "46f1a037990d961b1203eaad9c90ff1ca15a6e17aa720090de402ec6d37fc437",
+      "translation": "b63c698d819e135915c37a7d7792c898bf1871e1de9c6d250fa16fa380dc8fe6"
+    },
+    "3": {
+      "original": "56cc1677b2e0673678b06bb3346757357101bb8246e45837c5bfa6864052e716",
+      "translation": "b02cfbf47b1247f524de55dc39ef28af92f99e3448ad8b685af9b332b7d701d7"
+    },
+    "4": {
+      "original": "ef3d243416b2692359573dcfcb8ea7a7c2516b9d1bef4ca4c1b1b63f5772369d",
+      "translation": "59a5cbc5f3233e9a948c2802799ca6f181848d0be2e2dfa758837c733e1a8964"
+    },
+    "5": {
+      "original": "98881b8ee67faca1e36d4f061672c9a64bb8ba486be54775d7c1dd3dbdf2ab51",
+      "translation": "495bff2c01d120f6fe40033bf207a97f1a467da9cc5346a622bb3dabc664514c"
+    },
+    "6": {
+      "original": "c56c269c6125c2a4809ac3f338e5bed0ce090b1c5c263ae82e5d26f11eb8cd1a",
+      "translation": "9d75cd79a668ef203dc2113431838dc6cb192cf1dd6656f9d654f725132360c7"
+    }
+  },
+  "evidence": "Amudi/data/rights/remaining-linked-english-coordinate-repairs-20261106.json",
+  "sourceSnapshot": "Amudi/data/rights/linked-english-coordinate-source-snapshots-20261106/a129326dc0166b0f"
+}

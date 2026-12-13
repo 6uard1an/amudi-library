@@ -1,0 +1,94 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על נדרים א",
+   "revisionId": 1428305,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428305",
+   "textSha256": "789794469e0996685a937164ed323b1a7264f2833b512bbf9ad8f8b80cef285f"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על נדרים ב",
+   "revisionId": 1428310,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428310",
+   "textSha256": "2f803e83da7c743041dc0541317476e29590c303ee70edb14b81abffcaf0f3a6"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על נדרים ג",
+   "revisionId": 1428315,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428315",
+   "textSha256": "c0d22a5a90b576c3218219c1dbbd9f42b2d1700fd8e25faf44dc6f07151d5d06"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על נדרים ד",
+   "revisionId": 1428320,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428320",
+   "textSha256": "f0ab17ca3d5e1c24d50d00365f3aefd9ac9608e7f0b09dd288c18cfde37ec0ec"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על נדרים ה",
+   "revisionId": 1428325,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428325",
+   "textSha256": "d0ff626af3f94503886721edc8ea93e2199cd702284ef56e1e59a71babf0bc62"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על נדרים ו",
+   "revisionId": 1428330,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428330",
+   "textSha256": "be0428bbbe35d70e7c28ede5f2a7cd7bfb277c26dd57f5ac5d4b9f11d62ffe7c"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על נדרים ז",
+   "revisionId": 1428335,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428335",
+   "textSha256": "639a1b95db8e249e0bc7000949e78fc9156318d2fccb375d9dd0df645dc607bc"
+  },
+  {
+   "chapter": 8,
+   "title": "ברטנורא על נדרים ח",
+   "revisionId": 1428340,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428340",
+   "textSha256": "5f2413c08c3adb2a3060884a4cc5a3901003ef00f27d507c6c2dc79753dac0a9"
+  },
+  {
+   "chapter": 9,
+   "title": "ברטנורא על נדרים ט",
+   "revisionId": 2833229,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2833229",
+   "textSha256": "a944f34a8eb2b80f38cf4c2f773b08ac2bf47f339dfe59f5f005f6e376a07d51"
+  },
+  {
+   "chapter": 10,
+   "title": "ברטנורא על נדרים י",
+   "revisionId": 1428350,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428350",
+   "textSha256": "9be2a1ef2c00ef201d82bb8779f4cbb2b0664321699311ef2687126434fa45ca"
+  },
+  {
+   "chapter": 11,
+   "title": "ברטנורא על נדרים יא",
+   "revisionId": 1428355,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428355",
+   "textSha256": "d51a1b3692dc233def0622bf0566aee8c54755fdcd5b07f5395b99e384177f9a"
+  }
+ ],
+ "passages": 331,
+ "filledFromWikisource": 328,
+ "emptyPassages": 3,
+ "builtAt": "2026-11-27"
+}

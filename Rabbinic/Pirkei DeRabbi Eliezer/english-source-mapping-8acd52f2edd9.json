@@ -1,0 +1,581 @@
+{
+  "schemaVersion": 1,
+  "work": "Pirkei DeRabbi Eliezer",
+  "path": "Rabbinic/Pirkei DeRabbi Eliezer",
+  "sourceUrl": "https://storage.googleapis.com/sefaria-export/json/Midrash/Aggadah/Pirkei%20DeRabbi%20Eliezer/English/Rabbi%20Mike%20Feuer%2C%20Jerusalem%20Anthology.json",
+  "versionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+  "license": "CC-BY",
+  "licenseDisplay": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "attribution": "Pirkei DeRabbi Eliezer; Rabbi Mike Feuer, Jerusalem Anthology; original publisher/source: https://www.sefaria.org; Sefaria Export.",
+  "changeNotice": "Added existing English at exact provider source-coordinate matches to independently matched Original-source paragraphs. Current book numeric chapter IDs, Original text and older English editions are preserved. The selected Original can itself be English or Judeo-Arabic; its language is recorded in the manifest. Blank untranslated slots remain blank; unmatchable source positions are recorded rather than guessed. No OCR or new translation performed.",
+  "sourceFile": "Amudi/data/rights/english-candidate-review-20261030/8acd52f2edd9ccea0018.json",
+  "sourceRawSha256": "94e1cbf4280e8ab63f02dc22dfa30e6d438edc4afe1267e53c227562fb13932e",
+  "apiEvidence": {
+    "url": "https://www.sefaria.org/api/texts/versions/Pirkei%20DeRabbi%20Eliezer",
+    "rawSha256": "14c1affee8c86221ddbcf7e9cfb3fad7d46e0aebff2bfb3bd4a9c46a7865ff49",
+    "sourceFile": "C:/Users/meirt/OneDrive/Documents/Torahtranslation/Amudi/data/rights/generic-english-mapping-cache-20261030/versions-b03a2fb81bafe447c67d.json",
+    "versionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+    "language": "en",
+    "actualLanguage": "en",
+    "license": "CC-BY"
+  },
+  "sourceSpecificLicenseProof": {
+    "workTitle": "Pirkei DeRabbi Eliezer",
+    "versionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+    "scannerVersionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+    "scannerVersionTitleNormalization": null,
+    "paths": [
+      "Rabbinic/Pirkei DeRabbi Eliezer"
+    ],
+    "alreadyRecorded": false,
+    "sourceJsonUrl": "https://storage.googleapis.com/sefaria-export/json/Midrash/Aggadah/Pirkei%20DeRabbi%20Eliezer/English/Rabbi%20Mike%20Feuer%2C%20Jerusalem%20Anthology.json",
+    "sourceSnapshotPath": "Amudi/data/rights/english-candidate-review-20261030/8acd52f2edd9ccea0018.json",
+    "sourceRawSha256": "94e1cbf4280e8ab63f02dc22dfa30e6d438edc4afe1267e53c227562fb13932e",
+    "sourceTextSha256": "6d1d1efc2b75558a3ea1274e3626702dee565087a291554fffe5342163012723",
+    "sourceLicenseVerbatim": "CC-BY",
+    "versionSource": "https://www.sefaria.org",
+    "sourceVersionNotes": "",
+    "actualLanguage": "en",
+    "sourceNonemptyLeaves": 3,
+    "sourceLicenseUrl": null,
+    "liveVersionsApi": {
+      "requestedUrl": "https://www.sefaria.org/api/texts/versions/Pirkei%20DeRabbi%20Eliezer",
+      "finalUrl": "https://www.sefaria.org/api/texts/versions/Pirkei%20DeRabbi%20Eliezer",
+      "status": 200,
+      "ok": true,
+      "checkedAt": "2026-10-30T03:55:58.128Z",
+      "rawSha256": "14c1affee8c86221ddbcf7e9cfb3fad7d46e0aebff2bfb3bd4a9c46a7865ff49",
+      "snapshotPath": "Amudi/data/rights/sefaria-ccby-license-review-cache-20261030/versions-b03a2fb81bafe447c67d4e.txt"
+    },
+    "liveExactVersion": {
+      "status": "locked",
+      "priority": "",
+      "license": "CC-BY",
+      "versionNotes": "",
+      "formatAsPoetry": "",
+      "digitizedBySefaria": "",
+      "method": "",
+      "heversionSource": "",
+      "versionUrl": "",
+      "versionTitleInHebrew": "רבי מייק פוייר, לקט ירושלים",
+      "versionNotesInHebrew": "",
+      "shortVersionTitle": "Rabbi Mike Feuer",
+      "shortVersionTitleInHebrew": "",
+      "extendedNotes": "",
+      "extendedNotesHebrew": "",
+      "purchaseInformationImage": "",
+      "purchaseInformationURL": "",
+      "hasManuallyWrappedRefs": "",
+      "language": "en",
+      "title": "Pirkei DeRabbi Eliezer",
+      "versionSource": "https://www.sefaria.org",
+      "versionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+      "actualLanguage": "en",
+      "languageFamilyName": "english",
+      "isSource": false,
+      "isPrimary": false,
+      "direction": "ltr",
+      "firstSectionRef": "Pirkei DeRabbi Eliezer 10"
+    },
+    "exactEditionMetadataMatched": true,
+    "sourceHashAndIdentityMatched": true,
+    "actualEnglish": true,
+    "sourceEditionDeclaresMachineAssistance": false,
+    "resolvedLicense": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "licenseVersionBasis": "Sefaria exact edition CC-BY field + official current About-version UI mapping at immutable repository commit.",
+    "providerGrantEvidence": [],
+    "eligibleForCommercialTypedImport": true,
+    "outcome": "Exact English edition current CC-BY record verified and provider-linked version terms resolved; commercial typed redistribution permitted with the listed conditions. Import scope and app compliance must be retained.",
+    "requiredConditions": [
+      "Credit original translator, work title and supplied publisher/attribution parties; retain copyright/license/disclaimer notices.",
+      "Link the exact applicable CC BY license and the original source/version.",
+      "Disclose Amudi modifications and retain the provider’s existing modification notice.",
+      "Do not impose effective technological measures or additional legal restrictions on recipients’ licensed reuse; provide accessible plaintext reuse/export.",
+      "Do not imply endorsement."
+    ],
+    "sourceAuthorityBasis": "Exact current provider edition rights declaration, interpreted through provider’s actual version-license link mapping; separate publisher permission announcement not independently located for this row.",
+    "finalAppOrReleaseComplianceVerified": false,
+    "holdReasons": []
+  },
+  "licenseProofReport": "Amudi/data/rights/beit-midrash-sefaria-ccby-exact-license-review-20261030.json",
+  "originalSource": "https://storage.googleapis.com/sefaria-export/json/Midrash/Aggadah/Pirkei DeRabbi Eliezer/Hebrew/Pirke DeRabbi Eliezer, Sefaria Vocalized Edition.json",
+  "originalSourceRawSha256": "a77ac099fe1c93aaf2919be0823fd76a14423da7d40658e7a34547d77cfc7d2b",
+  "originalSourceLanguage": "he",
+  "mappingAudit": "Amudi/data/rights/beit-midrash-generic-ccby-english-mapping-audit-20261030.json",
+  "oldIdsAndEditionsPreserved": true,
+  "entries": [
+    {
+      "localChapter": 10,
+      "localParagraph": 1,
+      "sourcePosition": [
+        10,
+        1
+      ],
+      "sourceTextSha256": "c142cfcb31ad56d4495292bbb2ab7f64bb053c4b77f71fa79caca58afbef3c18",
+      "retainedTextSha256": "c142cfcb31ad56d4495292bbb2ab7f64bb053c4b77f71fa79caca58afbef3c18",
+      "originalAnchorSha256": "890c4aca5e42fbde139c83624676dd8ea1b1a73f1a758b0c9fc9a7f90f68050b",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 32,
+      "localParagraph": 1,
+      "sourcePosition": [
+        32,
+        1
+      ],
+      "sourceTextSha256": "f0e0bd552036e21d8e9666f9eaf215e2e4a1d1f4bb74665d37425aa498a764ab",
+      "retainedTextSha256": "f0e0bd552036e21d8e9666f9eaf215e2e4a1d1f4bb74665d37425aa498a764ab",
+      "originalAnchorSha256": "a5936a477b9bf69054711ce12da5dcfae71c596c15d82b25492ef16fcc908292",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 36,
+      "localParagraph": 1,
+      "sourcePosition": [
+        36,
+        1
+      ],
+      "sourceTextSha256": "51174124ca10c4c425ca4858a4adc7170b4b6a6172e423d28168de3935f28a98",
+      "retainedTextSha256": "51174124ca10c4c425ca4858a4adc7170b4b6a6172e423d28168de3935f28a98",
+      "originalAnchorSha256": "6f17e3887cd68837363e41b4bb4c9cdda6b4295051046d774e1e3c7deb487015",
+      "originalSourceLanguage": "he"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "sourcePosition": [
+        1
+      ],
+      "payloadSha256": "d9ba19a4bb0f68eb0a0be5218cd73adb5cf72ec0b1e94f7b1b705aa49e1cbe29",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 2,
+      "sourcePosition": [
+        2
+      ],
+      "payloadSha256": "dd857e1be1c23e319b3ba46d222bac79bad3dacbf4c8e8c3b9a862900917c0d5",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 3,
+      "sourcePosition": [
+        3
+      ],
+      "payloadSha256": "5b1e66dc4f9b61dba685fc016019b2539c0a844bbea44f7613724f95c8a7dbfe",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 4,
+      "sourcePosition": [
+        4
+      ],
+      "payloadSha256": "dfdaf2730b58a0bef041701c4998791f841ced5008e17cc3f0a2b2a94ad158a0",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 5,
+      "sourcePosition": [
+        5
+      ],
+      "payloadSha256": "d62ca8984c98f5efd7c058a49ab9354aeba855494ffc3ec4e3343ff6fca2f8b4",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 6,
+      "sourcePosition": [
+        6
+      ],
+      "payloadSha256": "ed2abeb5ece8f2b84dc703893914556df4281a61251c72e84dfaf611d2b62a9c",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 7,
+      "sourcePosition": [
+        7
+      ],
+      "payloadSha256": "4685ae1b1959808e472354f165a92271f081f877660dfb8f6fff3f3a6cd8f861",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 8,
+      "sourcePosition": [
+        8
+      ],
+      "payloadSha256": "def27d07cab8d8aaf84e8048dca4bbb8a2f08ddeb2f9e4b679f9e2e62920bc09",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 9,
+      "sourcePosition": [
+        9
+      ],
+      "payloadSha256": "ffd85360763674b71deb1b5fca7f28d8ba8c4b8e04ca16500fe894df77f9ea29",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 10,
+      "sourcePosition": [
+        10
+      ],
+      "payloadSha256": "19d1379722d32651b9012dde9306ccf885840797fa3bd9f3000ca29b71e7cac4",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 11,
+      "sourcePosition": [
+        11
+      ],
+      "payloadSha256": "05ea6121ab115d62b10692d0300c2da4db6d17b259ced8f712a445865a9eb971",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 12,
+      "sourcePosition": [
+        12
+      ],
+      "payloadSha256": "b09c4b96ba2d001ff1ba6e2bd0853ff3d69a1da2ebd90e15fc23c161336b7943",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 13,
+      "sourcePosition": [
+        13
+      ],
+      "payloadSha256": "7b7e1cf22547130a6fba7310653db443358308bc7e2bdeb3435ea70bf668ebf2",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 14,
+      "sourcePosition": [
+        14
+      ],
+      "payloadSha256": "9c64b2fe4563d83777a83c3064f4fbccbc16073360b186e59b883c8b8911b8a0",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 15,
+      "sourcePosition": [
+        15
+      ],
+      "payloadSha256": "9596a34a97e8e31558baf51d81f4c98540ef10458d6b30a182252339377f030e",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 16,
+      "sourcePosition": [
+        16
+      ],
+      "payloadSha256": "7db0861a16c15904b71d93c89e7df681eadfbd1023a0a70cd43f611265b1d52a",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 17,
+      "sourcePosition": [
+        17
+      ],
+      "payloadSha256": "e19b8d2ddf5a7264b4df49f3f967d84eebcf01e2559bdf2b8993cbcdb337888a",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 18,
+      "sourcePosition": [
+        18
+      ],
+      "payloadSha256": "a244bec5ea08d2e3f9b381f5f388ec61711cbf4a371b8aafb223f5a5bf08e20b",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 19,
+      "sourcePosition": [
+        19
+      ],
+      "payloadSha256": "38a7542e4d7f5ce52450f86152c01b6f75e236441bc15b9ad0e8422fb89c618d",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 20,
+      "sourcePosition": [
+        20
+      ],
+      "payloadSha256": "1051db468b57d963b504cd65deded177aae174e0818c7d3486966a833d662690",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 21,
+      "sourcePosition": [
+        21
+      ],
+      "payloadSha256": "c652fd31f78e04476611ef9fc5d7578ee4d7f2f662fab7170f603bfb0c0d07b4",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 22,
+      "sourcePosition": [
+        22
+      ],
+      "payloadSha256": "a5d3d308836001a30762022c5db6a767eedfde07858c4e153e7467b87996b013",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 23,
+      "sourcePosition": [
+        23
+      ],
+      "payloadSha256": "e35c8acbec118bda6e559b19c8cf948a57471406e89654d9413a8c32d699f19b",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 24,
+      "sourcePosition": [
+        24
+      ],
+      "payloadSha256": "78ca8557eb7c383475a921d3d308f7430e71c1fb46dedf2c10b34986b491f769",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 25,
+      "sourcePosition": [
+        25
+      ],
+      "payloadSha256": "4ca3f3aa37d5faf6a4a784ef6889c6901767fc24ea50b8d258cf555d9481f920",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 26,
+      "sourcePosition": [
+        26
+      ],
+      "payloadSha256": "d12849b8961be98977a4a0193f4db3afcc4811c904c8e75b3a6a68d4ee6c796f",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 27,
+      "sourcePosition": [
+        27
+      ],
+      "payloadSha256": "12571ea60ca52d3918a721138a09bd294052aa410446b2278bc307038e2e27e7",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 28,
+      "sourcePosition": [
+        28
+      ],
+      "payloadSha256": "7ba46fcfbe89fa97fe8c9e59cc8bf1698a66c3c0530f963c1a331f5a940f52a8",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 29,
+      "sourcePosition": [
+        29
+      ],
+      "payloadSha256": "06692f7644b0f53cd1f63c1d72a16679ddd927cdb9f401f9d806141f5d3061ca",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 30,
+      "sourcePosition": [
+        30
+      ],
+      "payloadSha256": "8bccac08bd66f808736e4e4c04829deb46360b72f73c5e456160aae3f50ecee2",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 31,
+      "sourcePosition": [
+        31
+      ],
+      "payloadSha256": "9b9f0acddb26f419cc0928998e5f1d86f6ccd58a0ec3e8f435c747f4f4926eda",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 32,
+      "sourcePosition": [
+        32
+      ],
+      "payloadSha256": "c0c2c7dd1050a31d32184500cd8646eb65b163de2edeae110b579d41f04e921a",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 33,
+      "sourcePosition": [
+        33
+      ],
+      "payloadSha256": "2f24598f6e636af54832fee315ca6a9d3bd8268dba7d418cdb60fd9bbc7709d4",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 34,
+      "sourcePosition": [
+        34
+      ],
+      "payloadSha256": "3bac6885438d12d033a1a1efa383daf50b26e28294b5f6f112fb1ab6647bcf42",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 35,
+      "sourcePosition": [
+        35
+      ],
+      "payloadSha256": "d4b9de02fc3adbb32bf47ac2c9b912f20f15880f5614ff9b636fc7f124666bb8",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 36,
+      "sourcePosition": [
+        36
+      ],
+      "payloadSha256": "fab441421711994ffca786aeb2af0f09ec40f35a339af5f8f260fd9fa60ea909",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 37,
+      "sourcePosition": [
+        37
+      ],
+      "payloadSha256": "17c69aca7bb073f365aba2d2abfaad48957b42a3e625d7f563ce04fdd6b61556",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 38,
+      "sourcePosition": [
+        38
+      ],
+      "payloadSha256": "3d5da31d9261f7773a12a03d18b5f8d6f225680add9391c7f3e79fde383f7422",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 39,
+      "sourcePosition": [
+        39
+      ],
+      "payloadSha256": "ac4d3fcbcc5841b7bf49041775325d07c29b201258f9a68b205415bb210048c3",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 40,
+      "sourcePosition": [
+        40
+      ],
+      "payloadSha256": "03a3028f3f6815b441e77d528ce5928d0f3d02d792c73e4faab05b2f759a0869",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 41,
+      "sourcePosition": [
+        41
+      ],
+      "payloadSha256": "ce51a1e72102dff0a3db289b7e34fd3cdd67f1dfe333831038f531eefd9ac8aa",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 42,
+      "sourcePosition": [
+        42
+      ],
+      "payloadSha256": "6c7bd68c47620601c949c89b3397d5e6fbf1c50f1bc5359acaa28b22e1827e0b",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 43,
+      "sourcePosition": [
+        43
+      ],
+      "payloadSha256": "cd6bcd46da5e28b2a740544ce73f56f619c6976a367094805837f99175165e44",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 44,
+      "sourcePosition": [
+        44
+      ],
+      "payloadSha256": "014a8670d2a60ab4bcb38d5fea85d2a7fea6622f4c60c88eca2304fe27861a9c",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 45,
+      "sourcePosition": [
+        45
+      ],
+      "payloadSha256": "a3fb055e8732ae6221419f8edec2c51fc6bec122ba30c1c6fb358a3c427c3ce5",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 46,
+      "sourcePosition": [
+        46
+      ],
+      "payloadSha256": "a652bc411281781017943442be66a5673716be1adc8213febe2882cc0ec1c985",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 47,
+      "sourcePosition": [
+        47
+      ],
+      "payloadSha256": "9ecdf3c486d6ea16dad71743e31e7200207a3350e9c80153f00b07b1b6f6685f",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 48,
+      "sourcePosition": [
+        48
+      ],
+      "payloadSha256": "f0c68bba74965b5089c44d594cbcdf7248f08a1d251de367ce3441e2b31756ef",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 49,
+      "sourcePosition": [
+        49
+      ],
+      "payloadSha256": "80141f819ff45b4d311035dd30a184839cea711ce28eed218a904304bd9a8730",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 50,
+      "sourcePosition": [
+        50
+      ],
+      "payloadSha256": "716eda1969e741598b4613f99d5750fb17ea39f37b02b3e6a557ca55bc463a27",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 51,
+      "sourcePosition": [
+        51
+      ],
+      "payloadSha256": "8c25b3c1df361a40147e72dda171d63742f15fbc77982c083f8779889d5309ef",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 52,
+      "sourcePosition": [
+        52
+      ],
+      "payloadSha256": "807acc917b5dacde2adcbbaabe6f6117f9addeaf8102f0ebbe846ab3739790e9",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 53,
+      "sourcePosition": [
+        53
+      ],
+      "payloadSha256": "228de478dcae6600bd3d358558f6afc4b13a359b67067cbdc29367797e873c51",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 54,
+      "sourcePosition": [
+        54
+      ],
+      "payloadSha256": "9cfc9be16f8a6395ede936217bac20bc7136ba1d2944ee13ae4c530da1af9b73",
+      "mappedEntries": 0
+    }
+  ],
+  "unmappedSourceEntries": []
+}

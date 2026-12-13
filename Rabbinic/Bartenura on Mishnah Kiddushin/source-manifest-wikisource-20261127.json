@@ -1,0 +1,45 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על קידושין א",
+   "revisionId": 2964985,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2964985",
+   "textSha256": "f4c803a26304256a752d660ed2d80a0cc420402a7c44f7a58511846c254c7f2e"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על קידושין ב",
+   "revisionId": 2744667,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2744667",
+   "textSha256": "289c9f14e793f88d36f45117c1a27055fad520e65e43a7feeba6a12c81899ddc"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על קידושין ג",
+   "revisionId": 1428505,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428505",
+   "textSha256": "e6e0d4527b2c4967933a138f8a9c72e4215e0a6ad16f9c60fcc2e079d13e3d14"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על קידושין ד",
+   "revisionId": 2946454,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2946454",
+   "textSha256": "00c267e5c789989152d6c47e9d2dac1259af64d271225df451fb8a81c1f8579e"
+  }
+ ],
+ "passages": 173,
+ "filledFromWikisource": 173,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

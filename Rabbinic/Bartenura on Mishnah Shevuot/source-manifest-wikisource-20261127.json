@@ -1,0 +1,73 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על שבועות א",
+   "revisionId": 1428735,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428735",
+   "textSha256": "a60e5cac7e0aa79520718c2fb39d8671c645027d9fa1d4c47007424252d1cbc9"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על שבועות ב",
+   "revisionId": 1428740,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428740",
+   "textSha256": "804e6a6b8adead339f5522cf714f17514ac5351e2a99a3dabfba683e72ceaa94"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על שבועות ג",
+   "revisionId": 1428745,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428745",
+   "textSha256": "76a89f4db04c7b53f40647cdde9ee7e5c07c5be9c71cfa179f5a514fd6cf5740"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על שבועות ד",
+   "revisionId": 1428750,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428750",
+   "textSha256": "5fecfbbaef58292453935b455364c8b97850e0d6b6bd9bafaef0e0ad550a3ef1"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על שבועות ה",
+   "revisionId": 1428755,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428755",
+   "textSha256": "439156786458839077b9e10e8ca87626b147cd904e28406218f28f00d89e5122"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על שבועות ו",
+   "revisionId": 1428760,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428760",
+   "textSha256": "bb1f14f4e0efdb08951268285972d19085ef91fd097eeea29f185f0ea9625339"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על שבועות ז",
+   "revisionId": 1428765,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428765",
+   "textSha256": "a5eec16ada7ecdd9a3257c5041304e7a9c269c287b7016b1b86b17a2d05ddd22"
+  },
+  {
+   "chapter": 8,
+   "title": "ברטנורא על שבועות ח",
+   "revisionId": 1428774,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428774",
+   "textSha256": "6ac413d970c73822cdf877e22b0f9c5d72bd224b4600b13b8f30d6404e2966e2"
+  }
+ ],
+ "passages": 223,
+ "filledFromWikisource": 223,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

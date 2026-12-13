@@ -1,0 +1,53 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Tosefta B'rachot",
+  "versionSource": "http://mechon-mamre.org/b/f/f11.htm",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "תוספתא/ברכות/א",
+   "revisionId": 736892,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=736892",
+   "textSha256": "d193b6e536ca73bd5a2d24cef39d86bfe29c3f5db97cf003602f1bafc4ea69eb"
+  },
+  {
+   "title": "תוספתא/ברכות/ב",
+   "revisionId": 695689,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=695689",
+   "textSha256": "604c31330496cd975bb636a0f3508d0e41438b217699d80bdda29b3ce3c4bc2b"
+  },
+  {
+   "title": "תוספתא/ברכות/ג",
+   "revisionId": 695691,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=695691",
+   "textSha256": "4e9cdad643dbd2124ad0c046c9d7ab6e7ea376dee79c7ac2b27068a5f8aca2a6"
+  },
+  {
+   "title": "תוספתא/ברכות/ד",
+   "revisionId": 695732,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=695732",
+   "textSha256": "feb3f7106514aa30b16b2a09293ae8062c39195666fabaebd77192bcc44d446a"
+  },
+  {
+   "title": "תוספתא/ברכות/ה",
+   "revisionId": 695727,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=695727",
+   "textSha256": "433521bc2a54175a3e9b47bac5246d6edfc378ac0f7a2db5945c8b50c1056c56"
+  },
+  {
+   "title": "תוספתא/ברכות/ו",
+   "revisionId": 695744,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=695744",
+   "textSha256": "0a0e5523974224d20a72a1b977de5dd191ab372dcc75508d0e2016f9139019b6"
+  }
+ ],
+ "passages": 151,
+ "filledFromWikisource": 138,
+ "emptyPassages": 13,
+ "builtAt": "2026-11-27"
+}

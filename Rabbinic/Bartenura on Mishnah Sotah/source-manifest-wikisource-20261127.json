@@ -1,0 +1,80 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על סוטה א",
+   "revisionId": 1428405,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428405",
+   "textSha256": "4e972136794b60704481df13e8e07fa311578a4a57d9ef089099d45275cf01b7"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על סוטה ב",
+   "revisionId": 1428410,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428410",
+   "textSha256": "5877d4f0524854bc91200422c4232e334e754e21322ac329f07cf174ec1cf94e"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על סוטה ג",
+   "revisionId": 1428415,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428415",
+   "textSha256": "9061724cca542fdd4e261065185db6ce3a3be6ad33dc129bf8361653c2329f56"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על סוטה ד",
+   "revisionId": 1428420,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428420",
+   "textSha256": "0e8b020a14133c53c0c5a5a01fabe9cdc8bbf74418130051099516776d14deb3"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על סוטה ה",
+   "revisionId": 1428425,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428425",
+   "textSha256": "b4fd22afb5edbf926c7d4166ac2ec1e5d1c8fdb000773b5db043cf893bce7a1d"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על סוטה ו",
+   "revisionId": 2756691,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2756691",
+   "textSha256": "62c5c3df635c573d702c05baacf7d126b360099ecb0b38c509a54a497e8cfc12"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על סוטה ז",
+   "revisionId": 2890323,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2890323",
+   "textSha256": "54bd4feec810f64e5c7967ac3a15bf6c1db953d4e738f1b34bbf7328b0e0d5b3"
+  },
+  {
+   "chapter": 8,
+   "title": "ברטנורא על סוטה ח",
+   "revisionId": 3007016,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=3007016",
+   "textSha256": "06ca451e31acefa28fce1957e661f7da17701c6a78b6d8e4c3acd18630d8157d"
+  },
+  {
+   "chapter": 9,
+   "title": "ברטנורא על סוטה ט",
+   "revisionId": 2894514,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2894514",
+   "textSha256": "104a8176f6381045723977379375c10b0b37dec9a0eaf4d72db334258037485c"
+  }
+ ],
+ "passages": 322,
+ "filledFromWikisource": 319,
+ "emptyPassages": 3,
+ "builtAt": "2026-11-27"
+}

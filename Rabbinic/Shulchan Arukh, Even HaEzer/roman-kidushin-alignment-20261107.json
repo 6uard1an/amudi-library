@@ -1,0 +1,90 @@
+{
+  "englishSource": "https://storage.googleapis.com/sefaria-export/json/Halakhah/Shulchan%20Arukh/Shulchan%20Arukh%2C%20Even%20HaEzer/English/Hupah%20veKiddushin%2C%20trans.%20by%20Norman%20T.%20Roman.%20HUC%2C%201975.json",
+  "englishSourceSha256": "e3815974ac982a05301c9be0b5fd662b5af5099d9b7217b248fc8f9f51eee948",
+  "hebrewSource": "https://storage.googleapis.com/sefaria-export/json/Halakhah/Shulchan%20Arukh/Shulchan%20Arukh%2C%20Even%20HaEzer/Hebrew/Torat%20Emet%20357.json",
+  "hebrewSourceSha256": "41cd54c0219ba5425800066669229fefd6968fd3ba47bf38f0fc40a5845d1a17",
+  "versionsApi": "https://www.sefaria.org/api/texts/versions/Shulchan%20Arukh%2C%20Even%20HaEzer",
+  "versionsSha256": "15891bf8913036705c0c7d79585dd01077b412c4ed532094bcce1e4b9964f741",
+  "providerLicense": "CC-BY",
+  "publicationEvidence": "http://library.huc.edu/pdf/theses/Roman%20Norman-CN-Rab-1985%20rdf.pdf",
+  "attribution": "Shulchan Arukh, Even HaEzer, Hupah veKiddushin, translated by Norman T. Roman; Hebrew Union College; digitized by Sefaria.",
+  "changes": "Existing source text converted to Amudi JSON and placed at corresponding source sections after verifying every affected Hebrew chapter against the local edition. No OCR or new translation.",
+  "scope": "7 passages in section 55 only; not a complete translation.",
+  "mappings": [
+    {
+      "sourceCoordinate": [
+        55,
+        1
+      ],
+      "localChapter": 55,
+      "localPosition": 1,
+      "sourceHebrewSha256": "992e4bb19eab0308599d9b4330a03bb601f7f7643e88dd187a77d90235191bad",
+      "englishSha256": "f287a40e5e608808c6b072b3808490b90af0538ba9d3674449938ba2b9a02679"
+    },
+    {
+      "sourceCoordinate": [
+        55,
+        2
+      ],
+      "localChapter": 55,
+      "localPosition": 2,
+      "sourceHebrewSha256": "7ff3d2e0240fe8ef5467239a66968ffdbb56a12042c2dad63f8ef76d8b542f96",
+      "englishSha256": "0213734cd5378b36f8922a99f6c285e483866de6041cc6591e2ebf32297e0d3d"
+    },
+    {
+      "sourceCoordinate": [
+        55,
+        3
+      ],
+      "localChapter": 55,
+      "localPosition": 3,
+      "sourceHebrewSha256": "269772e7738d32cdb7afaa328943012a915d71614c32091c6e8a959ec6149c3a",
+      "englishSha256": "15e09ab309d991119c75fb2ff90ee2f264b703d2f095696a061e6b1e65a5fe70"
+    },
+    {
+      "sourceCoordinate": [
+        55,
+        4
+      ],
+      "localChapter": 55,
+      "localPosition": 4,
+      "sourceHebrewSha256": "66e40d1743298c4cda1bd61ca3bd4b4c5090900011bf75078cd9d570cb92a0ff",
+      "englishSha256": "e6703cb15ebbaedcceb393823d69a9c1ea367f94fb2def6aaec7f2c5d2362c35"
+    },
+    {
+      "sourceCoordinate": [
+        55,
+        5
+      ],
+      "localChapter": 55,
+      "localPosition": 5,
+      "sourceHebrewSha256": "5166eed0f636db7179e179bb2a0dde4a19c4f8c6cac4a6d2711b4b3279a86086",
+      "englishSha256": "b7201b1edd9fe210169708569122323611d6006567ba0ab5f30acfbc32fa659a"
+    },
+    {
+      "sourceCoordinate": [
+        55,
+        6
+      ],
+      "localChapter": 55,
+      "localPosition": 6,
+      "sourceHebrewSha256": "0c813fc9538e4f9ae251934df6dd03b0ecc7ab5b84564b8ff44ec0b4686dc133",
+      "englishSha256": "65afb4ed8e6d97f67a503bcd5b1fe44325a24ae6bf95a081cf404f5024157774"
+    },
+    {
+      "sourceCoordinate": [
+        55,
+        7
+      ],
+      "localChapter": 55,
+      "localPosition": 7,
+      "sourceHebrewSha256": "3709217fa926c170976d8cef3fa55c3699f0b5642fbf379bb5ff1e3c86d999f0",
+      "englishSha256": "a0e77d4622e13ef2c5bade09652b3fb39fe69fa1be4cb49da3c41945016f371e"
+    }
+  ],
+  "notes": "Source-position alignment; each affected local Hebrew chapter is identical to the provider Hebrew chapter. Provider license label is mapped to CC BY 3.0 by Sefaria; actual release obligations must be satisfied.",
+  "providerLicenseEvidenceUrl": "https://www.sefaria.org/Shulchan_Arukh%2C_Even_HaEzer?tab=versions",
+  "licenseMappingEvidenceUrl": "https://raw.githubusercontent.com/Sefaria/Sefaria-Project/master/static/js/sefaria/sefaria.js",
+  "bibliographicDateDiscrepancy": "Provider version title says 1975, but its linked thesis filename includes 1985. Neither date is asserted as independently verified.",
+  "releaseLimitation": "Provider license claim and source-position alignment documented; actual distribution and attribution obligations remain to be verified in the final release."
+}

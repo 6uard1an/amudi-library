@@ -1,0 +1,73 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על יומא א",
+   "revisionId": 1427980,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427980",
+   "textSha256": "b8b7745109f8db934766d3a5148acceff5a7a266c0c97f800b9eaa71b706e4ce"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על יומא ב",
+   "revisionId": 2763572,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2763572",
+   "textSha256": "997f4b887df1508340fa7efccc3c92727fcd725fd87292d6d804a549941aeb51"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על יומא ג",
+   "revisionId": 1427990,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427990",
+   "textSha256": "8776ffa0fbb79b3fd82c044333f985c032ec94cc9501b9524472e919f0c8a267"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על יומא ד",
+   "revisionId": 1427995,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427995",
+   "textSha256": "2a0e9fbf12c3d9b0e10c2ca2a44549899acf9e9d16636d605ec97e4af2a68200"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על יומא ה",
+   "revisionId": 1428000,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428000",
+   "textSha256": "71f88184de7eb04b1213c96488e32c41b20a6f8b4e96863b6f13855cae521bf9"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על יומא ו",
+   "revisionId": 1428005,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428005",
+   "textSha256": "91c673fb4b4a5b026cd6b6ee22e3afdb43d5714e5ef9a218d2ecf1f071726cd4"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על יומא ז",
+   "revisionId": 1428010,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428010",
+   "textSha256": "6d529bb25c796a4fcc56f16a82b505aa694222e8206a667d83034547745e8810"
+  },
+  {
+   "chapter": 8,
+   "title": "ברטנורא על יומא ח",
+   "revisionId": 1428015,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428015",
+   "textSha256": "b4d3d6eea17f6fe01e0ef0f45b2651c66a8d4589d1f2da6258329abe29460314"
+  }
+ ],
+ "passages": 274,
+ "filledFromWikisource": 274,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

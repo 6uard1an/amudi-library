@@ -1,0 +1,40 @@
+{
+  "parentPath": "Rabbinic/Tosafot on Chagigah",
+  "translationPath": "Sefaria Community Translation (source-aligned)",
+  "chapterFingerprints": {
+    "1": {
+      "original": "2b603f7a005dec568ce80f91314f98c44b74363befa68e502dfa8e4557c65a34",
+      "translation": "15c3ccfe7ba0ec4fa58293ea3447f45393206d9adb0c8724a144d9438363c503"
+    },
+    "3": {
+      "original": "6ed233fda7ef5148e3f254a3e5303a590a7006a609cff57042c7447902b855b9",
+      "translation": "b8813e5159bf30552414afc02a27ead524da5308d616ff4cabeb258327d1faa5"
+    },
+    "4": {
+      "original": "216bf4f02dbed17fe3c2fdcae9c8e02787091189533d708b07bed4a2fd5044e2",
+      "translation": "8d14bc633f9ed595bcafb3331a5f42eabc41a2c24ea207e80b29fb4fa0ce4059"
+    },
+    "7": {
+      "original": "61522efb93bb08496325f7b18e13c29fbb945e1e72b031b190e18dd6b93ad858",
+      "translation": "d6c08934c9784937f61253795b9b90902be4f81dd3399084bc64fd957c57b8ea"
+    },
+    "26": {
+      "original": "41f0eef910e98e72d34e6f1e9ff6745f5feac92dd2d7033bf62f080bb5e190cb",
+      "translation": "8e1edb1cce327df085e2518ef53fd4b64cda0bd6d64bc59b79f478e4dd7851c9"
+    },
+    "27": {
+      "original": "f502d858edd709852d8a63d33eac32f88152735a12c3da7009f5b883864aa472",
+      "translation": "13edf0271807ac4c31e6eb34f85393d32566cf007a70294287657c37921a900b"
+    },
+    "28": {
+      "original": "fae5f406af37965bd48079a31f0adfb57a38def2a31578da77ad69362717eea4",
+      "translation": "c03b12bf9e4d661c091f6077c3071c5515a972b1f0f336b1f4bf25ca8fe0a771"
+    }
+  },
+  "sourceEnglish": "https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim on Talmud/Tosafot/Seder Moed/Tosafot on Chagigah/English/Sefaria Community Translation.json",
+  "sourceHebrew": "https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim on Talmud/Tosafot/Seder Moed/Tosafot on Chagigah/Hebrew/Vilna Edition.json",
+  "license": "CC0 1.0",
+  "matchingMethod": "Provider nested Hebrew coordinates matched uniquely across the local work after HTML, entity and whitespace normalization.",
+  "changes": "Aligned 9 source passages by unique Hebrew match; added 0, moved 0, and withheld 0 without a unique local Hebrew match. No OCR or new translation.",
+  "limitations": "Source placement only, not translation quality, independent rights authority or final release compliance."
+}

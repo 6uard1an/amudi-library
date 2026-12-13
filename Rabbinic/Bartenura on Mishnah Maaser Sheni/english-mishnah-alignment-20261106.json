@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "parentPath": "Rabbinic/Bartenura on Mishnah Maaser Sheni",
+  "translationPath": "Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020",
+  "source": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim on Mishnah/Bartenura/Seder Zeraim/Bartenura on Mishnah Maaser Sheni/English/Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020.json",
+  "license": "CC-BY",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "attribution": "Bartenura on Mishnah Maaser Sheni; Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; supplied by Sefaria Export under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).",
+  "changes": "Existing English passages repositioned to matching Hebrew source coordinates; untranslated positions remain blank.",
+  "chapterFingerprints": {
+    "1": {
+      "original": "09fcdf40b9b24c01d47183200378f5a6e8e94b9f0f766ba59fd38bc7e0a9c66d",
+      "translation": "f44a7d93a2f5a8364d46e0af66c5d895ed94a1aefe1c0e8d5fb593e5769af94c"
+    },
+    "2": {
+      "original": "d90edf1094f04d54b81828c2b3887aa685796f0b14f0ed8a545ac75257ed4a16",
+      "translation": "acf4e4c8231321ad321cadd66fbb2534c47711fd220fc09abdb986350d3a4c58"
+    },
+    "3": {
+      "original": "48f8c33cb1c16b1c5a13cd5ee75d68fdf589c19864bf93ca2e31a6a45f158c9c",
+      "translation": "2269d3c3c3b42315d0a29b80e304ce4445fd154c94dee02c1e2976d6c32552c7"
+    },
+    "4": {
+      "original": "0f08f321e5efa071e6222672d2c53abfae2d249fa2041e27e20a92830f887cf9",
+      "translation": "cb6af58ebc35273c4cc27cd8d28c8b62e684abaf3ba2f81f0ad9c41e0a12b6de"
+    },
+    "5": {
+      "original": "bd503ab6cfbbcaf0a7d70f385b589c5e0fb7e44b65f36f3d19c977ac946329a6",
+      "translation": "ab0ed720b208121a4b591647d3646e7c3a8197547a390d5cea16a4e1bf76e277"
+    }
+  },
+  "sourceSnapshot": "Amudi/data/rights/linked-english-coordinate-source-snapshots-20261106/45ff8dfadb72f54c",
+  "evidence": "Amudi/data/rights/shas-commentary-english-coordinate-repairs-20261106.json"
+}

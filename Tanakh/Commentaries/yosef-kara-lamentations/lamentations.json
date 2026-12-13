@@ -223,7 +223,10 @@
           }
         ],
         "sourcePagesSha256": "0f0d833bcf88417b223e68283d03f5f315ce8833702f443af87efd18b0cba68d",
-        "sourceManifestPath": "Tanakh/Commentaries/yosef-kara-lamentations/source-manifest.json"
+        "sourceManifestPath": "Tanakh/Commentaries/yosef-kara-lamentations/source-manifest.json",
+        "licenseEvidenceUrl": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+        "verifiedAt": "2026-11-25",
+        "rightsStatus": "CC BY-SA 4.0 (free with attribution, share-alike)"
       },
       "characterCount": 4456,
       "coverageStatus": "Partial: 15 verse entries; other verses intentionally empty."

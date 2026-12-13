@@ -1,0 +1,52 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על סוכה א",
+   "revisionId": 1428020,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428020",
+   "textSha256": "6f518bfc2d7b6ffdae70f4f80dde4528eeea3bf59b6a7b7dbbeae921a2840c9d"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על סוכה ב",
+   "revisionId": 1428025,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428025",
+   "textSha256": "99113ff9ef2ca8a037a75a470ccbad0e336f4de9eb44b481270e697804d73dc4"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על סוכה ג",
+   "revisionId": 1428030,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428030",
+   "textSha256": "16bd4adc2074e86b6f2ca07fa342207808eaf1be4eaaae99345d5c0f0e7f0e8d"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על סוכה ד",
+   "revisionId": 2966171,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2966171",
+   "textSha256": "46795e95b5ee2db98439a4623dcfd0928e446746b304672a5dbe69ad5b3424d4"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על סוכה ה",
+   "revisionId": 2964238,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2964238",
+   "textSha256": "7dc4741bf59edc93e04bb75ef67ce08ad5c4ecf5caa85adf17427d4b8b3c9c1d"
+  }
+ ],
+ "passages": 236,
+ "filledFromWikisource": 235,
+ "emptyPassages": 1,
+ "builtAt": "2026-11-27"
+}

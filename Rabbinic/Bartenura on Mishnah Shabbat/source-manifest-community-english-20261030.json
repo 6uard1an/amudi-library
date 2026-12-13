@@ -1,0 +1,214 @@
+{
+  "generatedAt": "2026-10-30T03:33:23.416Z",
+  "work": "Bartenura on Mishnah Shabbat",
+  "edition": {
+    "name": "Sefaria Community Translation",
+    "language": "English",
+    "actualLanguage": "en",
+    "path": "Sefaria Community Translation",
+    "versionTitle": "Sefaria Community Translation",
+    "source": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim%20on%20Mishnah/Bartenura/Seder%20Moed/Bartenura%20on%20Mishnah%20Shabbat/English/Sefaria%20Community%20Translation.json",
+    "versionSource": "https://www.sefaria.org",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Ovadiah of Bartenura, original commentary; Sefaria Community contributors, Bartenura on Mishnah Shabbat, Sefaria Community Translation (CC0 1.0).",
+    "changes": "English source words preserved. Each source chapter/Mishnah/commentary-entry coordinate maps to its matching retained original entry after exact Hebrew chapter-text equality checks; missing English positions remain empty. Source placeholders or coordinates without an original entry are excluded and logged. No OCR or newly generated translation.",
+    "coverageStatus": "Partial community translation; only exact source-entry positions listed in source-manifest-community-english-20261030.json are available",
+    "sourceRawSha256": "c08220cdbba49000e06750fc8f89ea378556c2622af7452f947a27ef0adbc851",
+    "licenseEvidenceUrl": "https://www.sefaria.org/api/texts/versions/Bartenura%20on%20Mishnah%20Shabbat",
+    "licenseEvidenceSha256": "9ab6a1efd2bf6e135641a925ead65bdaa427a25b5c6d97171f506cf5551e2d28"
+  },
+  "sourceFile": "Amudi/data/rights/english-candidate-review-20261030/13c920200dff230b910a.json",
+  "originalMappingSource": {
+    "url": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim on Mishnah/Bartenura/Seder Moed/Bartenura on Mishnah Shabbat/Hebrew/On Your Way.json",
+    "sha256": "32543a9a67ebc974488199ed2415303090a1178960107802809624753d160cda",
+    "versionTitle": "On Your Way",
+    "allRetainedOriginalChaptersExactlyMatched": true
+  },
+  "positions": [
+    {
+      "chapter": 2,
+      "sourcePosition": [
+        2,
+        6,
+        2
+      ],
+      "readerParagraph": 41,
+      "textSha256": "0fae56b994e9bbd757f22e92238d308a7ac2dcce3f4252720b09ae5b056adc4a"
+    },
+    {
+      "chapter": 3,
+      "sourcePosition": [
+        3,
+        3,
+        1
+      ],
+      "readerParagraph": 15,
+      "textSha256": "354e4a9513a5d8e9109192180b9922be61170b5fa79a77b7b5ac0ad9c81a4c35"
+    },
+    {
+      "chapter": 5,
+      "sourcePosition": [
+        5,
+        4,
+        1
+      ],
+      "readerParagraph": 29,
+      "textSha256": "cddd8a46b66ed17bb71ffa85e16100c61a2ea9d42eb6c78a393a2fb0bf0a6ebd"
+    },
+    {
+      "chapter": 10,
+      "sourcePosition": [
+        10,
+        1,
+        4
+      ],
+      "readerParagraph": 4,
+      "textSha256": "712d5742cf9b3ae6218ecc25d4b139d08c36f9754486c1716de9fc2533c041e7"
+    },
+    {
+      "chapter": 12,
+      "sourcePosition": [
+        12,
+        1,
+        8
+      ],
+      "readerParagraph": 8,
+      "textSha256": "50dbc226b7e259b32a9f0b5b0de8bb137088521355242235e4471b3c868ba78b"
+    },
+    {
+      "chapter": 19,
+      "sourcePosition": [
+        19,
+        5,
+        1
+      ],
+      "readerParagraph": 25,
+      "textSha256": "08123d1b81178cfb1fe3f2c964b1a112f3d9a8d433226f464b547dcb2c4277f9"
+    }
+  ],
+  "unmappedSourceEntries": [],
+  "chapterFiles": [
+    {
+      "chapter": 1,
+      "file": "Sefaria Community Translation/1.json",
+      "sha256": "b613d93022739b38d8da047e164efdd332c332c7994e54d2f38efea7a03805c4"
+    },
+    {
+      "chapter": 2,
+      "file": "Sefaria Community Translation/2.json",
+      "sha256": "192d2cb6630a742509502a29ca702e4c82f41ad83ce55dd113bbddf88859ce72"
+    },
+    {
+      "chapter": 3,
+      "file": "Sefaria Community Translation/3.json",
+      "sha256": "478508de9b6e83359a7405a8789a348dab30f6c810a826a7a58256b23d9c4ce6"
+    },
+    {
+      "chapter": 4,
+      "file": "Sefaria Community Translation/4.json",
+      "sha256": "8b19b65b33d10f27b3bc7fe5ae70ad91f81f4766f11120bb5859e7d724b7d741"
+    },
+    {
+      "chapter": 5,
+      "file": "Sefaria Community Translation/5.json",
+      "sha256": "22c8eb4e9412a45ae7aaf62471a658f92154a750a805e3dfe78ba3dd73dbf787"
+    },
+    {
+      "chapter": 6,
+      "file": "Sefaria Community Translation/6.json",
+      "sha256": "83ed73eeb2a895edc5531f7677f0d91a66f7cebac13d193ddae842f5f81b2705"
+    },
+    {
+      "chapter": 7,
+      "file": "Sefaria Community Translation/7.json",
+      "sha256": "d77b1904e5c556409e020ef0928927125378be3823705ca03898257ead789bad"
+    },
+    {
+      "chapter": 8,
+      "file": "Sefaria Community Translation/8.json",
+      "sha256": "68931e7b2a6fa162f5fe60bc0e5a20ad967718b9098313be6a261c9280b92563"
+    },
+    {
+      "chapter": 9,
+      "file": "Sefaria Community Translation/9.json",
+      "sha256": "05fcd17cebc68f3698dd2ce48c87965047d04c0ff882ee01c9befcd96e8e6863"
+    },
+    {
+      "chapter": 10,
+      "file": "Sefaria Community Translation/10.json",
+      "sha256": "1890d0a895850f08f5be9ed053179671a0c4714925f47c91f0b4c9c6b0574dbd"
+    },
+    {
+      "chapter": 11,
+      "file": "Sefaria Community Translation/11.json",
+      "sha256": "b8c55346fbe1ca23a5c7c5423e3474df4bddc3948bcd2b84f92f79890d470e1a"
+    },
+    {
+      "chapter": 12,
+      "file": "Sefaria Community Translation/12.json",
+      "sha256": "bcf69547aa293bbcc93f3244838fdc887244686183cbc17f519f1385d2f6225e"
+    },
+    {
+      "chapter": 13,
+      "file": "Sefaria Community Translation/13.json",
+      "sha256": "bdecbd7af73d69d982468735f14307b1556ca26a3984aa4bb862b126658eb53d"
+    },
+    {
+      "chapter": 14,
+      "file": "Sefaria Community Translation/14.json",
+      "sha256": "934559d1f8e19a11b3ad630cb0539c6e3c6ea3ff419caa43941a3d9178de5f55"
+    },
+    {
+      "chapter": 15,
+      "file": "Sefaria Community Translation/15.json",
+      "sha256": "e1edb8e682dc162e29558ee2cdeb34cde94b9f626c879e6c2bc684274c82740e"
+    },
+    {
+      "chapter": 16,
+      "file": "Sefaria Community Translation/16.json",
+      "sha256": "b9c6f03affa2d15157742f84676dc6a41cb0729566db5bba4764508b640f373c"
+    },
+    {
+      "chapter": 17,
+      "file": "Sefaria Community Translation/17.json",
+      "sha256": "dbfa85ff20086da3caadb78752b8677fe5aa88217bb24e42b7455e9f5f927dc6"
+    },
+    {
+      "chapter": 18,
+      "file": "Sefaria Community Translation/18.json",
+      "sha256": "5b79f07422123fc8a021481ac263527fb981e510bbe362787d8d23ebc554f0f4"
+    },
+    {
+      "chapter": 19,
+      "file": "Sefaria Community Translation/19.json",
+      "sha256": "1cf6fb16d403407e66de6182a2c7d85b0c42131bf40d9c1d70a6a8d165d93a4f"
+    },
+    {
+      "chapter": 20,
+      "file": "Sefaria Community Translation/20.json",
+      "sha256": "ad6d44a3ce3451166216c9157a821409a9207965750c3e7f5e7048d00f49ee75"
+    },
+    {
+      "chapter": 21,
+      "file": "Sefaria Community Translation/21.json",
+      "sha256": "3326b4c60b20cc250cf78d57bc49860dacba3147d2de61b97d036c67120f2530"
+    },
+    {
+      "chapter": 22,
+      "file": "Sefaria Community Translation/22.json",
+      "sha256": "a336afed552d960547dc438895d91b506d2700240bf2483919be65ce35067dc1"
+    },
+    {
+      "chapter": 23,
+      "file": "Sefaria Community Translation/23.json",
+      "sha256": "bf91e1706d5b8c08b88b3dce74dd46d7899c6ca01516134a6b43a2604202a83c"
+    },
+    {
+      "chapter": 24,
+      "file": "Sefaria Community Translation/24.json",
+      "sha256": "0cfc94028ebc55fae4c67026588690a2f38d5477c95abf749d2ee7c30709a296"
+    }
+  ],
+  "scope": "A supplemental partial English edition. Existing translations and all Hebrew files are unchanged."
+}

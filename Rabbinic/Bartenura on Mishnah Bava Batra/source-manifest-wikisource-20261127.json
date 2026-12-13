@@ -1,0 +1,87 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על בבא בתרא א",
+   "revisionId": 1428615,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428615",
+   "textSha256": "311c4508f9de3abd91114c79b81374512beac6bf8ee5212dc2d6888b093a1f2a"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על בבא בתרא ב",
+   "revisionId": 1428620,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428620",
+   "textSha256": "4bf121d5f7e5f666a06ba969d7576fcd15e78bbbee0c0e14859a5d5800bef119"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על בבא בתרא ג",
+   "revisionId": 1428625,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428625",
+   "textSha256": "3abdce7e423f7eb9487dfc7fe52bdf9bf3ba2665bc3a136ca4afd3fc8da6d358"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על בבא בתרא ד",
+   "revisionId": 1428630,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428630",
+   "textSha256": "0f7602477bcf1af12c4b77cf27911eefd2da49ca02dd537caf75ae868bd4925b"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על בבא בתרא ה",
+   "revisionId": 2713650,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2713650",
+   "textSha256": "45866ab274d69ca05145cc5804d6ce0d5932109ec60fbbe72a45f545062353a6"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על בבא בתרא ו",
+   "revisionId": 1428640,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428640",
+   "textSha256": "0d4064ff858f03fe37baa5907d18fc91b8cd00a14a44897c41b5b09616828a4c"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על בבא בתרא ז",
+   "revisionId": 1428645,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428645",
+   "textSha256": "b7a26d6b228e2b4d8a40f68fa059b63aac6340199112ef1b411f207e94ad5680"
+  },
+  {
+   "chapter": 8,
+   "title": "ברטנורא על בבא בתרא ח",
+   "revisionId": 1428650,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428650",
+   "textSha256": "d713483096eae2b13fef984ff25a4b38c2e031d1bfa1272a689f9787faf8659f"
+  },
+  {
+   "chapter": 9,
+   "title": "ברטנורא על בבא בתרא ט",
+   "revisionId": 1428655,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428655",
+   "textSha256": "d93d69bcf7486f27ebabc5a3ff913ea873da8b91527ae2d6042e355d0fb9fc19"
+  },
+  {
+   "chapter": 10,
+   "title": "ברטנורא על בבא בתרא י",
+   "revisionId": 2756792,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2756792",
+   "textSha256": "f586f249a53788f488d011a29dde688ae50b5d54fd5086a5200edf58bd883e95"
+  }
+ ],
+ "passages": 498,
+ "filledFromWikisource": 497,
+ "emptyPassages": 1,
+ "builtAt": "2026-11-27"
+}

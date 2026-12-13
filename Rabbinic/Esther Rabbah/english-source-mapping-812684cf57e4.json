@@ -1,0 +1,732 @@
+{
+  "schemaVersion": 1,
+  "work": "Esther Rabbah",
+  "path": "Rabbinic/Esther Rabbah",
+  "sourceUrl": "https://storage.googleapis.com/sefaria-export/json/Midrash/Aggadah/Midrash%20Rabbah/Esther%20Rabbah/English/Sefaria%20Community%20Translation.json",
+  "versionTitle": "Sefaria Community Translation",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution": "Esther Rabbah, original work; Sefaria Community Translation; Sefaria Export contributors/translator as named by the source edition.",
+  "changeNotice": "Added existing English at exact provider source-coordinate matches to independently matched Original-source paragraphs. Current numeric chapter IDs, Original text and older English editions preserved. The selected Original can itself be English or Judeo-Arabic; its language is recorded here. No OCR or new translation performed.",
+  "sourceFile": "Amudi/data/rights/english-candidate-review-20261030/812684cf57e4718abeac.json",
+  "sourceRawSha256": "7af2eff85566a47c13e7d7895f8d0abd4efa348a9f3efa611d1ffd3bde15e5cd",
+  "apiEvidence": {
+    "url": "https://www.sefaria.org/api/texts/versions/Esther%20Rabbah",
+    "rawSha256": "f46adaea81c99455ee9220816bc162957bb0b6f5de5e348a04f50f221e09381e",
+    "sourceFile": "C:/Users/meirt/OneDrive/Documents/Torahtranslation/Amudi/data/rights/generic-english-mapping-cache-20261030/versions-b9e78fa5c80ba5d3b543.json",
+    "versionTitle": "Sefaria Community Translation",
+    "language": "en",
+    "actualLanguage": "en",
+    "license": "CC0"
+  },
+  "mappingAudit": "Amudi/data/rights/beit-midrash-generic-english-mapping-audit-20261030.json",
+  "oldIdsAndEditionsPreserved": true,
+  "entries": [
+    {
+      "localChapter": 1,
+      "localParagraph": 1,
+      "sourcePosition": [
+        "",
+        1,
+        1
+      ],
+      "sourceTextSha256": "a120d5b26baf7539d3cdccfc8bc0b1c9af2c2c5f802901700294d6ec014094a6",
+      "retainedTextSha256": "a120d5b26baf7539d3cdccfc8bc0b1c9af2c2c5f802901700294d6ec014094a6",
+      "originalAnchorSha256": "df5241a517ff74e8ca8e10503ee81005df08367c3a7501a2328665e87af6f1fa",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 3,
+      "localParagraph": 2,
+      "sourcePosition": [
+        "",
+        3,
+        2
+      ],
+      "sourceTextSha256": "d39bfc428b49dc0ec7bcdff6eb3be81ae3bbbe47bd0495662f5aa65768cff6a3",
+      "retainedTextSha256": "38812bd6c64d9248939c24f7469f0c0971174790243ff6a7d62c5e0e7b33ebf1",
+      "originalAnchorSha256": "550542c5e93451ac635c593525bc803d323eaf4dc4ea85eab9c96191f33d2e3f",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 3,
+      "localParagraph": 3,
+      "sourcePosition": [
+        "",
+        3,
+        3
+      ],
+      "sourceTextSha256": "ff9de57b77eb0fa3f063c2c95712b5667536a251640270ab358549c82bb7bd4d",
+      "retainedTextSha256": "83c27743b038d1097a9588e42f833d02f34d3ea5dce34ad08f8ac71a1b609448",
+      "originalAnchorSha256": "6eda1f1f1e497ebc747471c9c84c567354554f5b4280f74c8ec2a86bf98132d7",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 3,
+      "localParagraph": 5,
+      "sourcePosition": [
+        "",
+        3,
+        5
+      ],
+      "sourceTextSha256": "2fba410bb8793d22b6fc78d354e67f6c9967c512f793d088fe2e40db3fb3f563",
+      "retainedTextSha256": "54b9c88efb9ae1d2b4132631e19f6d78a12438480225a32e47f9561de0ebfdac",
+      "originalAnchorSha256": "c95111de23c3b3e07fef03f6e6d628bf8b00b1735a725e5ea4b4ed2766296c8d",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 3,
+      "localParagraph": 6,
+      "sourcePosition": [
+        "",
+        3,
+        6
+      ],
+      "sourceTextSha256": "1125765ac13cb0a6e07ea178ad593de05e8d22cade732ef9d37269420b27e3d1",
+      "retainedTextSha256": "5654439d6aa3bb5123f724968c50816fa582208db2e98c220d49f0dc87a4a65d",
+      "originalAnchorSha256": "87e0678275fec722a03c9fe14cad776d1b2337c4656be49c6bd338d735ba1dfa",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 3,
+      "localParagraph": 7,
+      "sourcePosition": [
+        "",
+        3,
+        7
+      ],
+      "sourceTextSha256": "a87089a457d760d5ce909e4d95e1fead0dca116f02e040aace027b3db3dbdb55",
+      "retainedTextSha256": "a0ca048c36010a80ca2301b78cccf92199606ba124ae715f44b56426b289ab49",
+      "originalAnchorSha256": "483566e84729e0a9723277821b9d7e37d1d6cd75b3e12ad708797f88e1788846",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 3,
+      "localParagraph": 8,
+      "sourcePosition": [
+        "",
+        3,
+        8
+      ],
+      "sourceTextSha256": "cc7b7de7e19cc4de60b446fcea2b0b0e92098acc0cd86871b493301b718f343d",
+      "retainedTextSha256": "2bd09a23513d1e14571e049aabe94bca68b93d298a8ce373c8101bb8534ae110",
+      "originalAnchorSha256": "baa3908078633b954f203f1c5c004e0e3feaa01a903f1b8cfaaf4ccff7886fef",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 3,
+      "localParagraph": 9,
+      "sourcePosition": [
+        "",
+        3,
+        9
+      ],
+      "sourceTextSha256": "9b940bbd122bb3b3bcf108cbcd3b41920f427d09fe62d80d2e89f76471f25e81",
+      "retainedTextSha256": "bca3923b670a66e7a40ec8f45b4a0ceb03c3b4a061c1b4edb8e03ab22868aa74",
+      "originalAnchorSha256": "777cd6f685b712831b413021297a545103cd9f74973d90518c9407e70574919d",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 3,
+      "localParagraph": 10,
+      "sourcePosition": [
+        "",
+        3,
+        10
+      ],
+      "sourceTextSha256": "7a5fe3e8b7a26c1996e51e017b1983e41d0cd72b6c70c788ed4ad3243dd23e84",
+      "retainedTextSha256": "e6da5655631255062155dfd0e54f9d7c43048e2cacf9f233cbbea6b6b6167235",
+      "originalAnchorSha256": "4bc5c7bdb1d21bcb586c290f1ee5aaad393b02656cbb85ce575cd0aed29e0ba9",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 3,
+      "localParagraph": 11,
+      "sourcePosition": [
+        "",
+        3,
+        11
+      ],
+      "sourceTextSha256": "1361e0c0d3f1f88646a928d65071a0a3ad0d791961591018b21b97d3053f8608",
+      "retainedTextSha256": "3dab2eb3fdc2bb0da51999c61a874379308fc235116875032352b49fb3556670",
+      "originalAnchorSha256": "efdeadee31a035bba5ae6043a2858aeabb2451c3b0e7071c07989f4158e38559",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 3,
+      "localParagraph": 12,
+      "sourcePosition": [
+        "",
+        3,
+        12
+      ],
+      "sourceTextSha256": "f3d6b915c24a25d9542432a861f422699f8aa76aed49e997bc99a9c60af1617c",
+      "retainedTextSha256": "382b3cc423cbbe7082913dda7f9542943716c9260ef0508274c162f64bf3253e",
+      "originalAnchorSha256": "4c6bb0e6abf919e9714cdce6c4e1a454e9feca517590059596286fdf334b22ad",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 3,
+      "localParagraph": 13,
+      "sourcePosition": [
+        "",
+        3,
+        13
+      ],
+      "sourceTextSha256": "dc646951b8eca8bff6da5e22d524d6555f7200d46523a888f0c87b2ae36bd4c9",
+      "retainedTextSha256": "c9e4500b36ef546748111339e3ffaea2c3ac0e6fec8a1bede0aa876057d3961b",
+      "originalAnchorSha256": "f16f50224c60f001c0f4948d2e403296f05ae11e513e17880d0a28b7a5a86243",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 3,
+      "localParagraph": 14,
+      "sourcePosition": [
+        "",
+        3,
+        14
+      ],
+      "sourceTextSha256": "3bb5aaf73475fa66ead89b3b028d34ad1a78dbf917251d4f022a426772d47e2d",
+      "retainedTextSha256": "ada273297836e7ef54799025ea89ff0c80fbd160163df3576b55b18022baf0c0",
+      "originalAnchorSha256": "feaf00d2de73baf78500117ae6a8df228c04e698aa09c8e8966ab1e226c39da8",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 3,
+      "localParagraph": 15,
+      "sourcePosition": [
+        "",
+        3,
+        15
+      ],
+      "sourceTextSha256": "4b153dba05cddad9c3c85a29aa37972fe56813502b62a964a3b2592b25c23aae",
+      "retainedTextSha256": "ba8f9ac6cb13b2472975bb5d96dd1089281603088dc5990cbdd07663f22ff24f",
+      "originalAnchorSha256": "ba2dafdb47e6ac81aeb45d1a07717c5aa4b4de1d99647fa32bfc7db132971bfa",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 4,
+      "localParagraph": 1,
+      "sourcePosition": [
+        "",
+        4,
+        1
+      ],
+      "sourceTextSha256": "2cc650fa82489302e3a4c644ab631057977e57f8d77d53bd390a9323423f7a6a",
+      "retainedTextSha256": "402fe29f93586348f4eabb8fbb37b2429e817030be375babae3574f22f9d8fd8",
+      "originalAnchorSha256": "1df67ee220ed0684cb4c1a4544860a3274003479171abb9bdc5e22765ab35cb2",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 4,
+      "localParagraph": 2,
+      "sourcePosition": [
+        "",
+        4,
+        2
+      ],
+      "sourceTextSha256": "b556d392ba71c9f78766798c95f9cd908a22c7343895b59021ae4c4a0517d087",
+      "retainedTextSha256": "f6a97d807da86e6b5045a8e8d3ff1b03eb3eed2edfa35122b73fd3f2a7e77559",
+      "originalAnchorSha256": "b051ad76278becfc86433932fea05af974a6d68546402a7a237dd5f4798491fa",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 4,
+      "localParagraph": 3,
+      "sourcePosition": [
+        "",
+        4,
+        3
+      ],
+      "sourceTextSha256": "89181911c2a0e142b787425cb60f67b5876a8704688e2fe0f5c3adc3d35c8d12",
+      "retainedTextSha256": "312499efef450e6eddfd3cd62140d7d0f678e8882fe97c997001a707c60fb608",
+      "originalAnchorSha256": "547bdc9435502fef55ce96cfa3d4d54b7088e1102482a77c8b0532c21297b4e4",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 4,
+      "localParagraph": 4,
+      "sourcePosition": [
+        "",
+        4,
+        4
+      ],
+      "sourceTextSha256": "2c088e582c3e94683b5cf507628db6b069beb602728fcb66fd35c610d9b58b98",
+      "retainedTextSha256": "364a0f80f62215528306628c9be53f497fd07c7c4829cee937f8dfe99ce88a07",
+      "originalAnchorSha256": "07e29d1db11811d590a963402bc697c1ac50f838955049f0894854efa864be89",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 4,
+      "localParagraph": 5,
+      "sourcePosition": [
+        "",
+        4,
+        5
+      ],
+      "sourceTextSha256": "2b976cb77573c9aa7efef4402da7cc9c93e37b31a39b67f510e3cf24952a2159",
+      "retainedTextSha256": "ac9101f997b119174622cb7281080d4c871add586115fb4b6dee719385a68ae8",
+      "originalAnchorSha256": "d1a8564a75f0d5f3ae3e2074563e7122fc8b8057591947160d92beeaa14fde1a",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 4,
+      "localParagraph": 6,
+      "sourcePosition": [
+        "",
+        4,
+        6
+      ],
+      "sourceTextSha256": "d3979f0a1539a4774b0f1221bac3cab0184653fcf97facd01ca646a738ffff65",
+      "retainedTextSha256": "0a632724124bbad8c4faa6094c8745a51cedbad81cc6adf451c03f63dda0b1d3",
+      "originalAnchorSha256": "ebfe9c887867b1bc76f9586c6a02f5ad59880aa7aa4ca57139b299e7476316a1",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 4,
+      "localParagraph": 7,
+      "sourcePosition": [
+        "",
+        4,
+        7
+      ],
+      "sourceTextSha256": "347bf19bab2247a7e1aa32d3a23f03184e5283b6fa6ee154e4995ad2c7c24d3c",
+      "retainedTextSha256": "895e3b2bc59a4d2768a0f47f740cdfa44a5edf03ea9d79aba4fd33b7d7c1edb4",
+      "originalAnchorSha256": "ccdfea721690577ad31ab79af3791098bd7336c474ae2fe8f1dda9294840a887",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 4,
+      "localParagraph": 8,
+      "sourcePosition": [
+        "",
+        4,
+        8
+      ],
+      "sourceTextSha256": "7f56ba98006b79d4e58c45de4dbfa5edace7cf69b8632a4f2e65f35381ceb24f",
+      "retainedTextSha256": "0a222b7e97572b2d0614ce06f118d980f9deab7e9f2afa5f84dd2e60b0eae284",
+      "originalAnchorSha256": "962db52c926613ff4393ec0d59934c1d10d34533dc5f171ef7b39c39e5d36cdd",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 4,
+      "localParagraph": 9,
+      "sourcePosition": [
+        "",
+        4,
+        9
+      ],
+      "sourceTextSha256": "a04aee11d312b78df01a5595e4587cbd48bd128659bbed707d49c312f5ba4a78",
+      "retainedTextSha256": "4eec3657d45440acd2adde29fb12a03114d7253a8bddf49db88b716398549433",
+      "originalAnchorSha256": "45746b51557c1ef074a90b2a1e57a3a5e1da93b46633019eb77d2c8cdd9abd08",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 4,
+      "localParagraph": 10,
+      "sourcePosition": [
+        "",
+        4,
+        10
+      ],
+      "sourceTextSha256": "ad003b354ceb50e70b3fae18d7bbc949088fe0e3dcf47abd37694e64eed2a314",
+      "retainedTextSha256": "c465fdfdbecdf969e9773a34c3c5b5bb3d93802333839e5c9c407482e7af5295",
+      "originalAnchorSha256": "3c6442f8866bbe02859d7fb1720980b0f7fa9b80bfcbb240ad89d97595d27be7",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 4,
+      "localParagraph": 11,
+      "sourcePosition": [
+        "",
+        4,
+        11
+      ],
+      "sourceTextSha256": "cba1128d7a50286c98cc7fe163b34c5c3d43f11bee311eff2c964ffdbbe1dbfd",
+      "retainedTextSha256": "2a3e996cd3faa1f30231f4e6a7feaec0bbbbcfa9cb554cc73cc448acc6b2b492",
+      "originalAnchorSha256": "9979e9bec91711732639f87b736b39464808717660a9b10e5ac2cc446f089f53",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 4,
+      "localParagraph": 12,
+      "sourcePosition": [
+        "",
+        4,
+        12
+      ],
+      "sourceTextSha256": "54f6a3c9b1ba36559e5c56abfc6e6e2693244f5e4ed207079169d8caa389f9e9",
+      "retainedTextSha256": "ee0e894143846d1eb1d43ae9e80249f40fdfb394166e376f34b2c6fda0cbe55a",
+      "originalAnchorSha256": "8b6e982825d38ff05221bd29160adc01176aed2b2d02ff15883dd5f1cf0df6b0",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 5,
+      "localParagraph": 1,
+      "sourcePosition": [
+        "",
+        5,
+        1
+      ],
+      "sourceTextSha256": "1978d5b25debce06361a99a99cbab6a4d875fd87fb3232098c01e5cdc147c57a",
+      "retainedTextSha256": "530110cc8413241621fbdc1ea2db38719ba6bcbb3ccc00fecef97f3f1641629e",
+      "originalAnchorSha256": "faf0f031ef30149dbb32bb8e50b2fa77c5761645171519f64c98b9e6be23e494",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 5,
+      "localParagraph": 2,
+      "sourcePosition": [
+        "",
+        5,
+        2
+      ],
+      "sourceTextSha256": "8e85c840d5ab99e9af6ce8d23a8b83e7d1f5190d499271b818c89e58ce15140b",
+      "retainedTextSha256": "c095c54aec6f043bca39c3c8b82b942660431a49f02539ee319a06895aca3dc3",
+      "originalAnchorSha256": "2290ac6456807d84eebca0cab5f3f152bcfbfc3b869c02b98bfbecec9377da6e",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 5,
+      "localParagraph": 3,
+      "sourcePosition": [
+        "",
+        5,
+        3
+      ],
+      "sourceTextSha256": "2fb8f409643241468938bcf2c03b46aa286662830ccc94a8beeef9822809762d",
+      "retainedTextSha256": "14cf5885af310921b4760c49ab95a7a159a10f40b468585e96dc5d4e263e006d",
+      "originalAnchorSha256": "b34bf3bbf2db5f414d0c37430740356b687158f07da01ae2be0596d943ddf7e7",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 5,
+      "localParagraph": 4,
+      "sourcePosition": [
+        "",
+        5,
+        4
+      ],
+      "sourceTextSha256": "713b48377947631b900de83fbdf70653f862806238b0c40f21f31d50032901fe",
+      "retainedTextSha256": "8569f0e79fc9aae7585b19919325b505b457ae499846387e796478a273f5cb4c",
+      "originalAnchorSha256": "ba5b92fb7b8776b463859bff49294bc44c68c9fb69bc3abf73b8d8b225fb9af8",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 6,
+      "localParagraph": 1,
+      "sourcePosition": [
+        "",
+        6,
+        1
+      ],
+      "sourceTextSha256": "72ff1d876367efb8b226576de0ada42e58fa04c3fe748eb983ff5e75027473c9",
+      "retainedTextSha256": "a694339cfaac8ac0c9adef81319e6e032fe2e21255ae8173a6df86405dbb463c",
+      "originalAnchorSha256": "f8e9bebaf0741e6dfdb089117141860678f62aceb65dbd7f85194b0c3097d2ba",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 6,
+      "localParagraph": 2,
+      "sourcePosition": [
+        "",
+        6,
+        2
+      ],
+      "sourceTextSha256": "7a01780832b01d0def2b31c5f54abe648b50fdcfe4ee7d1d71e431ffc2c725fb",
+      "retainedTextSha256": "813eda1518e2cc1f361d67de4167a607aaba152aee28b319576d1166c3a537b6",
+      "originalAnchorSha256": "0dcc101f03fb86f78123f253d9896e60ce57e95cecc51dd17fe5da9b22acf722",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 6,
+      "localParagraph": 4,
+      "sourcePosition": [
+        "",
+        6,
+        4
+      ],
+      "sourceTextSha256": "51f402a7cd9fd812e14ac754163ea6dd29f13b87198d456eaa905f9fcae8929e",
+      "retainedTextSha256": "74fa7089651c05b2035024d23a25ddfd0af5a2044e98510addb47524f666a0ed",
+      "originalAnchorSha256": "4e5ca02e4369d76a4b37350648a0c4b52527e44ee36bef078348ee498dbe829c",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 6,
+      "localParagraph": 5,
+      "sourcePosition": [
+        "",
+        6,
+        5
+      ],
+      "sourceTextSha256": "72199208a876d6063f8db3929601b3b1ca4eb1a3b283292d89fde6b65787d3b1",
+      "retainedTextSha256": "9ca1a760eb81a336942ee80a56b7b09487db8d3e7496177cc2efe9beeb8dde66",
+      "originalAnchorSha256": "ae304ee0ff852a7f9fc1fbe9e535ba8a16553d331881e3bb2ab05806a7bf0128",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 6,
+      "localParagraph": 6,
+      "sourcePosition": [
+        "",
+        6,
+        6
+      ],
+      "sourceTextSha256": "3243e54169595a2ab295ba2a85cd4f75fbd017e2a03c446fc404e912252e4b0d",
+      "retainedTextSha256": "47b43163a175d208fdfe2bff4e19b383feedcc8880e4dedcb1da6ea95bc45cfc",
+      "originalAnchorSha256": "fa99bee2c1418c5af784fe9cef8cb638538773bd0a15a84b46135a0925686937",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 6,
+      "localParagraph": 7,
+      "sourcePosition": [
+        "",
+        6,
+        7
+      ],
+      "sourceTextSha256": "d0f39aaca12a883e4ec3ebe5f85039ae6f2a067707cd7629d0efe7c17fcdeb34",
+      "retainedTextSha256": "d0f39aaca12a883e4ec3ebe5f85039ae6f2a067707cd7629d0efe7c17fcdeb34",
+      "originalAnchorSha256": "35ca43b3cc02794708cf461eeb3329e6cb80945646ecd47c100b84137d741b01",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 6,
+      "localParagraph": 9,
+      "sourcePosition": [
+        "",
+        6,
+        9
+      ],
+      "sourceTextSha256": "d8516c7f2806622607b578bfb61b72c9698929d142c320574b8415b12c0741f2",
+      "retainedTextSha256": "d8516c7f2806622607b578bfb61b72c9698929d142c320574b8415b12c0741f2",
+      "originalAnchorSha256": "37562f4cce0c790dcd21df0afbed279e523340f4f798e3344059411f5e32bd80",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 7,
+      "localParagraph": 13,
+      "sourcePosition": [
+        "",
+        7,
+        13
+      ],
+      "sourceTextSha256": "7ef4c6bffd392eec3a6bab664eb0b741f16663a2318791aa379c19f1023a81df",
+      "retainedTextSha256": "7ef4c6bffd392eec3a6bab664eb0b741f16663a2318791aa379c19f1023a81df",
+      "originalAnchorSha256": "4526f9605aba1c7d0b92cee75b6d0b706766f9c2cb4ce6e50e9ad69b49bface1",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 8,
+      "localParagraph": 7,
+      "sourcePosition": [
+        "",
+        8,
+        7
+      ],
+      "sourceTextSha256": "d83ac6ccb8697bf58843092d9ddbec6776eacf721c9307cedbec3563e9be80d6",
+      "retainedTextSha256": "c788a1b55f6214eb966949a1803880b3d30e495d7ed62184765c133d875fde6e",
+      "originalAnchorSha256": "c985aee273de956ff4f15c8b0d12f8a03e7af121ded88da15807b9efbe4f57c8",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 9,
+      "localParagraph": 4,
+      "sourcePosition": [
+        "",
+        9,
+        4
+      ],
+      "sourceTextSha256": "de49bf8c5788530b316c1a6eb948a4e3d36f354fd5cec2cb4b7939a1dacc9131",
+      "retainedTextSha256": "de49bf8c5788530b316c1a6eb948a4e3d36f354fd5cec2cb4b7939a1dacc9131",
+      "originalAnchorSha256": "dc60912cb5359d839fa53363c4ad6b66b78b5a53c9d1f03d531e38a8496b5125",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 10,
+      "localParagraph": 1,
+      "sourcePosition": [
+        "",
+        10,
+        1
+      ],
+      "sourceTextSha256": "c1af65306cf37384cb7cd121de7801e775a8a1bd113ebc1daa6894993da3fb44",
+      "retainedTextSha256": "c1af65306cf37384cb7cd121de7801e775a8a1bd113ebc1daa6894993da3fb44",
+      "originalAnchorSha256": "b467a106ca3ffa1eeacd711624d668e117124e37ac925aedf030b095d4479f04",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 10,
+      "localParagraph": 2,
+      "sourcePosition": [
+        "",
+        10,
+        2
+      ],
+      "sourceTextSha256": "5cb35ccfaf8bdd8a20ee8d7d510cdb10e42042457f2a887b3f38495fe03fa350",
+      "retainedTextSha256": "5cb35ccfaf8bdd8a20ee8d7d510cdb10e42042457f2a887b3f38495fe03fa350",
+      "originalAnchorSha256": "17a64b1270f54102edabbe72bdd4c773b549b1c659914a826269e54b1be07250",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 10,
+      "localParagraph": 3,
+      "sourcePosition": [
+        "",
+        10,
+        3
+      ],
+      "sourceTextSha256": "8725633a36e76f7ec2bdd84c34b422007dc48987b58f63be89f2ce325686eb45",
+      "retainedTextSha256": "8725633a36e76f7ec2bdd84c34b422007dc48987b58f63be89f2ce325686eb45",
+      "originalAnchorSha256": "e4b943c36738db11ab27734200ec842ba048db3f9c4f81f18a447559c40f705d",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 10,
+      "localParagraph": 4,
+      "sourcePosition": [
+        "",
+        10,
+        4
+      ],
+      "sourceTextSha256": "a4ab7e1e07f73c4c5a0fc658c2e800c8364bae6ae1e51758b12b63c4381af86d",
+      "retainedTextSha256": "a4ab7e1e07f73c4c5a0fc658c2e800c8364bae6ae1e51758b12b63c4381af86d",
+      "originalAnchorSha256": "8211b10feba5d056b12643d4e4626231ddb15b7700727ab4926ac652055b9e8f",
+      "originalSourceLanguage": "en"
+    },
+    {
+      "localChapter": 10,
+      "localParagraph": 6,
+      "sourcePosition": [
+        "",
+        10,
+        6
+      ],
+      "sourceTextSha256": "b0fa9bb669f023a7a5314b1b1e77c1fa5db3fdbbf5bffdb2211bc693ba49921e",
+      "retainedTextSha256": "b0fa9bb669f023a7a5314b1b1e77c1fa5db3fdbbf5bffdb2211bc693ba49921e",
+      "originalAnchorSha256": "7d3eb05f456215273e0f3297f46fb404c79e356ac78ceb3c29376d1cdcefc381",
+      "originalSourceLanguage": "en"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "sourcePosition": [
+        "",
+        1
+      ],
+      "payloadSha256": "4edba0f9220afdbfa6306e7f05c8a5ba7ff9456885f592fefcc7ad25106171f1",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 2,
+      "sourcePosition": [
+        "",
+        2
+      ],
+      "payloadSha256": "e1025811877ce77142f2cd7881157f9c71e8df78917566fbe7def94377a7a351",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 3,
+      "sourcePosition": [
+        "",
+        3
+      ],
+      "payloadSha256": "8c6bb6d7426a2a70ef7f063ea640568aefe8c25b184cdc8b598407ff49bb46d1",
+      "mappedEntries": 13
+    },
+    {
+      "chapter": 4,
+      "sourcePosition": [
+        "",
+        4
+      ],
+      "payloadSha256": "4528081372c711c04a08d575182800abd058b32050524eb76e84d23f6fa98460",
+      "mappedEntries": 12
+    },
+    {
+      "chapter": 5,
+      "sourcePosition": [
+        "",
+        5
+      ],
+      "payloadSha256": "8a832b540e25b3051e9fde3a1a4337bd82b77548fd34cee100a0ca2f3701a142",
+      "mappedEntries": 4
+    },
+    {
+      "chapter": 6,
+      "sourcePosition": [
+        "",
+        6
+      ],
+      "payloadSha256": "97d25aeac71da7af5aa8dd7823673a438202420526cfab3a8fdb935708e1e026",
+      "mappedEntries": 7
+    },
+    {
+      "chapter": 7,
+      "sourcePosition": [
+        "",
+        7
+      ],
+      "payloadSha256": "d2c6a47748ffc63b98857916a08bfff109ab3efc195140bf0e28f5c99dd0b086",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 8,
+      "sourcePosition": [
+        "",
+        8
+      ],
+      "payloadSha256": "dfc8142b6773c8cf664782aa165566f63af5fd089e62dc838d4f0b7cff56a90d",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 9,
+      "sourcePosition": [
+        "",
+        9
+      ],
+      "payloadSha256": "72ddf23210c762f45a815c3727a4d007088d41d7b808743cb248b5caeb7948c2",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 10,
+      "sourcePosition": [
+        "",
+        10
+      ],
+      "payloadSha256": "264d98a0e8b478ca23666657c3ce8d36e80cabdab160f1f73ad2e8382c9433aa",
+      "mappedEntries": 5
+    }
+  ],
+  "unmappedSourceEntries": [
+    {
+      "position": [
+        "Petichta",
+        5
+      ],
+      "sourceTextSha256": "9d76e2e04f9cda1a3432efec251e3d3dcddc1fb0c52acaee0ade386b791651fe",
+      "reason": "No exact current Original paragraph coordinate match; not guessed"
+    },
+    {
+      "position": [
+        "Petichta",
+        8
+      ],
+      "sourceTextSha256": "33ad81304993d24e9b36e35cfd5f3b4935b159294116fa72c85f4476c6730f02",
+      "reason": "No exact current Original paragraph coordinate match; not guessed"
+    },
+    {
+      "position": [
+        "Petichta",
+        10
+      ],
+      "sourceTextSha256": "0c7ac3ee6bdab81ba61774bf6cbeeb6710523d7b34525787f570739836e2c7f1",
+      "reason": "No exact current Original paragraph coordinate match; not guessed"
+    }
+  ],
+  "originalSource": "https://storage.googleapis.com/sefaria-export/json/Midrash/Aggadah/Midrash Rabbah/Esther Rabbah/English/The Sefaria Midrash Rabbah, 2022.json",
+  "originalSourceRawSha256": "307fbdd4dc76d4c0580b4adddaef7424a1c3bef0b4ee7855163f74fda5375256",
+  "originalSourceLanguage": "en"
+}

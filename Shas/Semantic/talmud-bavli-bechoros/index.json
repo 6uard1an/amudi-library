@@ -1,0 +1,960 @@
+{
+  "title": "Talmud Bavli Bechoros",
+  "hebrewTitle": "בכורות",
+  "collection": "bavli",
+  "semanticSectionId": "talmud-bavli-bechoros",
+  "pages": [
+    {
+      "id": 1,
+      "tractate": "Bekhorot",
+      "daf": 2,
+      "side": "a",
+      "label": "2a",
+      "ref": "Bekhorot.2a"
+    },
+    {
+      "id": 2,
+      "tractate": "Bekhorot",
+      "daf": 2,
+      "side": "b",
+      "label": "2b",
+      "ref": "Bekhorot.2b"
+    },
+    {
+      "id": 3,
+      "tractate": "Bekhorot",
+      "daf": 3,
+      "side": "a",
+      "label": "3a",
+      "ref": "Bekhorot.3a"
+    },
+    {
+      "id": 4,
+      "tractate": "Bekhorot",
+      "daf": 3,
+      "side": "b",
+      "label": "3b",
+      "ref": "Bekhorot.3b"
+    },
+    {
+      "id": 5,
+      "tractate": "Bekhorot",
+      "daf": 4,
+      "side": "a",
+      "label": "4a",
+      "ref": "Bekhorot.4a"
+    },
+    {
+      "id": 6,
+      "tractate": "Bekhorot",
+      "daf": 4,
+      "side": "b",
+      "label": "4b",
+      "ref": "Bekhorot.4b"
+    },
+    {
+      "id": 7,
+      "tractate": "Bekhorot",
+      "daf": 5,
+      "side": "a",
+      "label": "5a",
+      "ref": "Bekhorot.5a"
+    },
+    {
+      "id": 8,
+      "tractate": "Bekhorot",
+      "daf": 5,
+      "side": "b",
+      "label": "5b",
+      "ref": "Bekhorot.5b"
+    },
+    {
+      "id": 9,
+      "tractate": "Bekhorot",
+      "daf": 6,
+      "side": "a",
+      "label": "6a",
+      "ref": "Bekhorot.6a"
+    },
+    {
+      "id": 10,
+      "tractate": "Bekhorot",
+      "daf": 6,
+      "side": "b",
+      "label": "6b",
+      "ref": "Bekhorot.6b"
+    },
+    {
+      "id": 11,
+      "tractate": "Bekhorot",
+      "daf": 7,
+      "side": "a",
+      "label": "7a",
+      "ref": "Bekhorot.7a"
+    },
+    {
+      "id": 12,
+      "tractate": "Bekhorot",
+      "daf": 7,
+      "side": "b",
+      "label": "7b",
+      "ref": "Bekhorot.7b"
+    },
+    {
+      "id": 13,
+      "tractate": "Bekhorot",
+      "daf": 8,
+      "side": "a",
+      "label": "8a",
+      "ref": "Bekhorot.8a"
+    },
+    {
+      "id": 14,
+      "tractate": "Bekhorot",
+      "daf": 8,
+      "side": "b",
+      "label": "8b",
+      "ref": "Bekhorot.8b"
+    },
+    {
+      "id": 15,
+      "tractate": "Bekhorot",
+      "daf": 9,
+      "side": "a",
+      "label": "9a",
+      "ref": "Bekhorot.9a"
+    },
+    {
+      "id": 16,
+      "tractate": "Bekhorot",
+      "daf": 9,
+      "side": "b",
+      "label": "9b",
+      "ref": "Bekhorot.9b"
+    },
+    {
+      "id": 17,
+      "tractate": "Bekhorot",
+      "daf": 10,
+      "side": "a",
+      "label": "10a",
+      "ref": "Bekhorot.10a"
+    },
+    {
+      "id": 18,
+      "tractate": "Bekhorot",
+      "daf": 10,
+      "side": "b",
+      "label": "10b",
+      "ref": "Bekhorot.10b"
+    },
+    {
+      "id": 19,
+      "tractate": "Bekhorot",
+      "daf": 11,
+      "side": "a",
+      "label": "11a",
+      "ref": "Bekhorot.11a"
+    },
+    {
+      "id": 20,
+      "tractate": "Bekhorot",
+      "daf": 11,
+      "side": "b",
+      "label": "11b",
+      "ref": "Bekhorot.11b"
+    },
+    {
+      "id": 21,
+      "tractate": "Bekhorot",
+      "daf": 12,
+      "side": "a",
+      "label": "12a",
+      "ref": "Bekhorot.12a"
+    },
+    {
+      "id": 22,
+      "tractate": "Bekhorot",
+      "daf": 12,
+      "side": "b",
+      "label": "12b",
+      "ref": "Bekhorot.12b"
+    },
+    {
+      "id": 23,
+      "tractate": "Bekhorot",
+      "daf": 13,
+      "side": "a",
+      "label": "13a",
+      "ref": "Bekhorot.13a"
+    },
+    {
+      "id": 24,
+      "tractate": "Bekhorot",
+      "daf": 13,
+      "side": "b",
+      "label": "13b",
+      "ref": "Bekhorot.13b"
+    },
+    {
+      "id": 25,
+      "tractate": "Bekhorot",
+      "daf": 14,
+      "side": "a",
+      "label": "14a",
+      "ref": "Bekhorot.14a"
+    },
+    {
+      "id": 26,
+      "tractate": "Bekhorot",
+      "daf": 14,
+      "side": "b",
+      "label": "14b",
+      "ref": "Bekhorot.14b"
+    },
+    {
+      "id": 27,
+      "tractate": "Bekhorot",
+      "daf": 15,
+      "side": "a",
+      "label": "15a",
+      "ref": "Bekhorot.15a"
+    },
+    {
+      "id": 28,
+      "tractate": "Bekhorot",
+      "daf": 15,
+      "side": "b",
+      "label": "15b",
+      "ref": "Bekhorot.15b"
+    },
+    {
+      "id": 29,
+      "tractate": "Bekhorot",
+      "daf": 16,
+      "side": "a",
+      "label": "16a",
+      "ref": "Bekhorot.16a"
+    },
+    {
+      "id": 30,
+      "tractate": "Bekhorot",
+      "daf": 16,
+      "side": "b",
+      "label": "16b",
+      "ref": "Bekhorot.16b"
+    },
+    {
+      "id": 31,
+      "tractate": "Bekhorot",
+      "daf": 17,
+      "side": "a",
+      "label": "17a",
+      "ref": "Bekhorot.17a"
+    },
+    {
+      "id": 32,
+      "tractate": "Bekhorot",
+      "daf": 17,
+      "side": "b",
+      "label": "17b",
+      "ref": "Bekhorot.17b"
+    },
+    {
+      "id": 33,
+      "tractate": "Bekhorot",
+      "daf": 18,
+      "side": "a",
+      "label": "18a",
+      "ref": "Bekhorot.18a"
+    },
+    {
+      "id": 34,
+      "tractate": "Bekhorot",
+      "daf": 18,
+      "side": "b",
+      "label": "18b",
+      "ref": "Bekhorot.18b"
+    },
+    {
+      "id": 35,
+      "tractate": "Bekhorot",
+      "daf": 19,
+      "side": "a",
+      "label": "19a",
+      "ref": "Bekhorot.19a"
+    },
+    {
+      "id": 36,
+      "tractate": "Bekhorot",
+      "daf": 19,
+      "side": "b",
+      "label": "19b",
+      "ref": "Bekhorot.19b"
+    },
+    {
+      "id": 37,
+      "tractate": "Bekhorot",
+      "daf": 20,
+      "side": "a",
+      "label": "20a",
+      "ref": "Bekhorot.20a"
+    },
+    {
+      "id": 38,
+      "tractate": "Bekhorot",
+      "daf": 20,
+      "side": "b",
+      "label": "20b",
+      "ref": "Bekhorot.20b"
+    },
+    {
+      "id": 39,
+      "tractate": "Bekhorot",
+      "daf": 21,
+      "side": "a",
+      "label": "21a",
+      "ref": "Bekhorot.21a"
+    },
+    {
+      "id": 40,
+      "tractate": "Bekhorot",
+      "daf": 21,
+      "side": "b",
+      "label": "21b",
+      "ref": "Bekhorot.21b"
+    },
+    {
+      "id": 41,
+      "tractate": "Bekhorot",
+      "daf": 22,
+      "side": "a",
+      "label": "22a",
+      "ref": "Bekhorot.22a"
+    },
+    {
+      "id": 42,
+      "tractate": "Bekhorot",
+      "daf": 22,
+      "side": "b",
+      "label": "22b",
+      "ref": "Bekhorot.22b"
+    },
+    {
+      "id": 43,
+      "tractate": "Bekhorot",
+      "daf": 23,
+      "side": "a",
+      "label": "23a",
+      "ref": "Bekhorot.23a"
+    },
+    {
+      "id": 44,
+      "tractate": "Bekhorot",
+      "daf": 23,
+      "side": "b",
+      "label": "23b",
+      "ref": "Bekhorot.23b"
+    },
+    {
+      "id": 45,
+      "tractate": "Bekhorot",
+      "daf": 24,
+      "side": "a",
+      "label": "24a",
+      "ref": "Bekhorot.24a"
+    },
+    {
+      "id": 46,
+      "tractate": "Bekhorot",
+      "daf": 24,
+      "side": "b",
+      "label": "24b",
+      "ref": "Bekhorot.24b"
+    },
+    {
+      "id": 47,
+      "tractate": "Bekhorot",
+      "daf": 25,
+      "side": "a",
+      "label": "25a",
+      "ref": "Bekhorot.25a"
+    },
+    {
+      "id": 48,
+      "tractate": "Bekhorot",
+      "daf": 25,
+      "side": "b",
+      "label": "25b",
+      "ref": "Bekhorot.25b"
+    },
+    {
+      "id": 49,
+      "tractate": "Bekhorot",
+      "daf": 26,
+      "side": "a",
+      "label": "26a",
+      "ref": "Bekhorot.26a"
+    },
+    {
+      "id": 50,
+      "tractate": "Bekhorot",
+      "daf": 26,
+      "side": "b",
+      "label": "26b",
+      "ref": "Bekhorot.26b"
+    },
+    {
+      "id": 51,
+      "tractate": "Bekhorot",
+      "daf": 27,
+      "side": "a",
+      "label": "27a",
+      "ref": "Bekhorot.27a"
+    },
+    {
+      "id": 52,
+      "tractate": "Bekhorot",
+      "daf": 27,
+      "side": "b",
+      "label": "27b",
+      "ref": "Bekhorot.27b"
+    },
+    {
+      "id": 53,
+      "tractate": "Bekhorot",
+      "daf": 28,
+      "side": "a",
+      "label": "28a",
+      "ref": "Bekhorot.28a"
+    },
+    {
+      "id": 54,
+      "tractate": "Bekhorot",
+      "daf": 28,
+      "side": "b",
+      "label": "28b",
+      "ref": "Bekhorot.28b"
+    },
+    {
+      "id": 55,
+      "tractate": "Bekhorot",
+      "daf": 29,
+      "side": "a",
+      "label": "29a",
+      "ref": "Bekhorot.29a"
+    },
+    {
+      "id": 56,
+      "tractate": "Bekhorot",
+      "daf": 29,
+      "side": "b",
+      "label": "29b",
+      "ref": "Bekhorot.29b"
+    },
+    {
+      "id": 57,
+      "tractate": "Bekhorot",
+      "daf": 30,
+      "side": "a",
+      "label": "30a",
+      "ref": "Bekhorot.30a"
+    },
+    {
+      "id": 58,
+      "tractate": "Bekhorot",
+      "daf": 30,
+      "side": "b",
+      "label": "30b",
+      "ref": "Bekhorot.30b"
+    },
+    {
+      "id": 59,
+      "tractate": "Bekhorot",
+      "daf": 31,
+      "side": "a",
+      "label": "31a",
+      "ref": "Bekhorot.31a"
+    },
+    {
+      "id": 60,
+      "tractate": "Bekhorot",
+      "daf": 31,
+      "side": "b",
+      "label": "31b",
+      "ref": "Bekhorot.31b"
+    },
+    {
+      "id": 61,
+      "tractate": "Bekhorot",
+      "daf": 32,
+      "side": "a",
+      "label": "32a",
+      "ref": "Bekhorot.32a"
+    },
+    {
+      "id": 62,
+      "tractate": "Bekhorot",
+      "daf": 32,
+      "side": "b",
+      "label": "32b",
+      "ref": "Bekhorot.32b"
+    },
+    {
+      "id": 63,
+      "tractate": "Bekhorot",
+      "daf": 33,
+      "side": "a",
+      "label": "33a",
+      "ref": "Bekhorot.33a"
+    },
+    {
+      "id": 64,
+      "tractate": "Bekhorot",
+      "daf": 33,
+      "side": "b",
+      "label": "33b",
+      "ref": "Bekhorot.33b"
+    },
+    {
+      "id": 65,
+      "tractate": "Bekhorot",
+      "daf": 34,
+      "side": "a",
+      "label": "34a",
+      "ref": "Bekhorot.34a"
+    },
+    {
+      "id": 66,
+      "tractate": "Bekhorot",
+      "daf": 34,
+      "side": "b",
+      "label": "34b",
+      "ref": "Bekhorot.34b"
+    },
+    {
+      "id": 67,
+      "tractate": "Bekhorot",
+      "daf": 35,
+      "side": "a",
+      "label": "35a",
+      "ref": "Bekhorot.35a"
+    },
+    {
+      "id": 68,
+      "tractate": "Bekhorot",
+      "daf": 35,
+      "side": "b",
+      "label": "35b",
+      "ref": "Bekhorot.35b"
+    },
+    {
+      "id": 69,
+      "tractate": "Bekhorot",
+      "daf": 36,
+      "side": "a",
+      "label": "36a",
+      "ref": "Bekhorot.36a"
+    },
+    {
+      "id": 70,
+      "tractate": "Bekhorot",
+      "daf": 36,
+      "side": "b",
+      "label": "36b",
+      "ref": "Bekhorot.36b"
+    },
+    {
+      "id": 71,
+      "tractate": "Bekhorot",
+      "daf": 37,
+      "side": "a",
+      "label": "37a",
+      "ref": "Bekhorot.37a"
+    },
+    {
+      "id": 72,
+      "tractate": "Bekhorot",
+      "daf": 37,
+      "side": "b",
+      "label": "37b",
+      "ref": "Bekhorot.37b"
+    },
+    {
+      "id": 73,
+      "tractate": "Bekhorot",
+      "daf": 38,
+      "side": "a",
+      "label": "38a",
+      "ref": "Bekhorot.38a"
+    },
+    {
+      "id": 74,
+      "tractate": "Bekhorot",
+      "daf": 38,
+      "side": "b",
+      "label": "38b",
+      "ref": "Bekhorot.38b"
+    },
+    {
+      "id": 75,
+      "tractate": "Bekhorot",
+      "daf": 39,
+      "side": "a",
+      "label": "39a",
+      "ref": "Bekhorot.39a"
+    },
+    {
+      "id": 76,
+      "tractate": "Bekhorot",
+      "daf": 39,
+      "side": "b",
+      "label": "39b",
+      "ref": "Bekhorot.39b"
+    },
+    {
+      "id": 77,
+      "tractate": "Bekhorot",
+      "daf": 40,
+      "side": "a",
+      "label": "40a",
+      "ref": "Bekhorot.40a"
+    },
+    {
+      "id": 78,
+      "tractate": "Bekhorot",
+      "daf": 40,
+      "side": "b",
+      "label": "40b",
+      "ref": "Bekhorot.40b"
+    },
+    {
+      "id": 79,
+      "tractate": "Bekhorot",
+      "daf": 41,
+      "side": "a",
+      "label": "41a",
+      "ref": "Bekhorot.41a"
+    },
+    {
+      "id": 80,
+      "tractate": "Bekhorot",
+      "daf": 41,
+      "side": "b",
+      "label": "41b",
+      "ref": "Bekhorot.41b"
+    },
+    {
+      "id": 81,
+      "tractate": "Bekhorot",
+      "daf": 42,
+      "side": "a",
+      "label": "42a",
+      "ref": "Bekhorot.42a"
+    },
+    {
+      "id": 82,
+      "tractate": "Bekhorot",
+      "daf": 42,
+      "side": "b",
+      "label": "42b",
+      "ref": "Bekhorot.42b"
+    },
+    {
+      "id": 83,
+      "tractate": "Bekhorot",
+      "daf": 43,
+      "side": "a",
+      "label": "43a",
+      "ref": "Bekhorot.43a"
+    },
+    {
+      "id": 84,
+      "tractate": "Bekhorot",
+      "daf": 43,
+      "side": "b",
+      "label": "43b",
+      "ref": "Bekhorot.43b"
+    },
+    {
+      "id": 85,
+      "tractate": "Bekhorot",
+      "daf": 44,
+      "side": "a",
+      "label": "44a",
+      "ref": "Bekhorot.44a"
+    },
+    {
+      "id": 86,
+      "tractate": "Bekhorot",
+      "daf": 44,
+      "side": "b",
+      "label": "44b",
+      "ref": "Bekhorot.44b"
+    },
+    {
+      "id": 87,
+      "tractate": "Bekhorot",
+      "daf": 45,
+      "side": "a",
+      "label": "45a",
+      "ref": "Bekhorot.45a"
+    },
+    {
+      "id": 88,
+      "tractate": "Bekhorot",
+      "daf": 45,
+      "side": "b",
+      "label": "45b",
+      "ref": "Bekhorot.45b"
+    },
+    {
+      "id": 89,
+      "tractate": "Bekhorot",
+      "daf": 46,
+      "side": "a",
+      "label": "46a",
+      "ref": "Bekhorot.46a"
+    },
+    {
+      "id": 90,
+      "tractate": "Bekhorot",
+      "daf": 46,
+      "side": "b",
+      "label": "46b",
+      "ref": "Bekhorot.46b"
+    },
+    {
+      "id": 91,
+      "tractate": "Bekhorot",
+      "daf": 47,
+      "side": "a",
+      "label": "47a",
+      "ref": "Bekhorot.47a"
+    },
+    {
+      "id": 92,
+      "tractate": "Bekhorot",
+      "daf": 47,
+      "side": "b",
+      "label": "47b",
+      "ref": "Bekhorot.47b"
+    },
+    {
+      "id": 93,
+      "tractate": "Bekhorot",
+      "daf": 48,
+      "side": "a",
+      "label": "48a",
+      "ref": "Bekhorot.48a"
+    },
+    {
+      "id": 94,
+      "tractate": "Bekhorot",
+      "daf": 48,
+      "side": "b",
+      "label": "48b",
+      "ref": "Bekhorot.48b"
+    },
+    {
+      "id": 95,
+      "tractate": "Bekhorot",
+      "daf": 49,
+      "side": "a",
+      "label": "49a",
+      "ref": "Bekhorot.49a"
+    },
+    {
+      "id": 96,
+      "tractate": "Bekhorot",
+      "daf": 49,
+      "side": "b",
+      "label": "49b",
+      "ref": "Bekhorot.49b"
+    },
+    {
+      "id": 97,
+      "tractate": "Bekhorot",
+      "daf": 50,
+      "side": "a",
+      "label": "50a",
+      "ref": "Bekhorot.50a"
+    },
+    {
+      "id": 98,
+      "tractate": "Bekhorot",
+      "daf": 50,
+      "side": "b",
+      "label": "50b",
+      "ref": "Bekhorot.50b"
+    },
+    {
+      "id": 99,
+      "tractate": "Bekhorot",
+      "daf": 51,
+      "side": "a",
+      "label": "51a",
+      "ref": "Bekhorot.51a"
+    },
+    {
+      "id": 100,
+      "tractate": "Bekhorot",
+      "daf": 51,
+      "side": "b",
+      "label": "51b",
+      "ref": "Bekhorot.51b"
+    },
+    {
+      "id": 101,
+      "tractate": "Bekhorot",
+      "daf": 52,
+      "side": "a",
+      "label": "52a",
+      "ref": "Bekhorot.52a"
+    },
+    {
+      "id": 102,
+      "tractate": "Bekhorot",
+      "daf": 52,
+      "side": "b",
+      "label": "52b",
+      "ref": "Bekhorot.52b"
+    },
+    {
+      "id": 103,
+      "tractate": "Bekhorot",
+      "daf": 53,
+      "side": "a",
+      "label": "53a",
+      "ref": "Bekhorot.53a"
+    },
+    {
+      "id": 104,
+      "tractate": "Bekhorot",
+      "daf": 53,
+      "side": "b",
+      "label": "53b",
+      "ref": "Bekhorot.53b"
+    },
+    {
+      "id": 105,
+      "tractate": "Bekhorot",
+      "daf": 54,
+      "side": "a",
+      "label": "54a",
+      "ref": "Bekhorot.54a"
+    },
+    {
+      "id": 106,
+      "tractate": "Bekhorot",
+      "daf": 54,
+      "side": "b",
+      "label": "54b",
+      "ref": "Bekhorot.54b"
+    },
+    {
+      "id": 107,
+      "tractate": "Bekhorot",
+      "daf": 55,
+      "side": "a",
+      "label": "55a",
+      "ref": "Bekhorot.55a"
+    },
+    {
+      "id": 108,
+      "tractate": "Bekhorot",
+      "daf": 55,
+      "side": "b",
+      "label": "55b",
+      "ref": "Bekhorot.55b"
+    },
+    {
+      "id": 109,
+      "tractate": "Bekhorot",
+      "daf": 56,
+      "side": "a",
+      "label": "56a",
+      "ref": "Bekhorot.56a"
+    },
+    {
+      "id": 110,
+      "tractate": "Bekhorot",
+      "daf": 56,
+      "side": "b",
+      "label": "56b",
+      "ref": "Bekhorot.56b"
+    },
+    {
+      "id": 111,
+      "tractate": "Bekhorot",
+      "daf": 57,
+      "side": "a",
+      "label": "57a",
+      "ref": "Bekhorot.57a"
+    },
+    {
+      "id": 112,
+      "tractate": "Bekhorot",
+      "daf": 57,
+      "side": "b",
+      "label": "57b",
+      "ref": "Bekhorot.57b"
+    },
+    {
+      "id": 113,
+      "tractate": "Bekhorot",
+      "daf": 58,
+      "side": "a",
+      "label": "58a",
+      "ref": "Bekhorot.58a"
+    },
+    {
+      "id": 114,
+      "tractate": "Bekhorot",
+      "daf": 58,
+      "side": "b",
+      "label": "58b",
+      "ref": "Bekhorot.58b"
+    },
+    {
+      "id": 115,
+      "tractate": "Bekhorot",
+      "daf": 59,
+      "side": "a",
+      "label": "59a",
+      "ref": "Bekhorot.59a"
+    },
+    {
+      "id": 116,
+      "tractate": "Bekhorot",
+      "daf": 59,
+      "side": "b",
+      "label": "59b",
+      "ref": "Bekhorot.59b"
+    },
+    {
+      "id": 117,
+      "tractate": "Bekhorot",
+      "daf": 60,
+      "side": "a",
+      "label": "60a",
+      "ref": "Bekhorot.60a"
+    },
+    {
+      "id": 118,
+      "tractate": "Bekhorot",
+      "daf": 60,
+      "side": "b",
+      "label": "60b",
+      "ref": "Bekhorot.60b"
+    },
+    {
+      "id": 119,
+      "tractate": "Bekhorot",
+      "daf": 61,
+      "side": "a",
+      "label": "61a",
+      "ref": "Bekhorot.61a"
+    }
+  ]
+}

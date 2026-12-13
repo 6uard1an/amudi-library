@@ -1,0 +1,65 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Tosefta Shvi'it",
+  "versionSource": "http://www.mechon-mamre.org/b/f/f15.htm",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "תוספתא/שביעית/א",
+   "revisionId": 3088950,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=3088950",
+   "textSha256": "0eeafb0944f5c4a0c6041f42f71f13693c4982c8230b5cee51c74ac9de17c347"
+  },
+  {
+   "title": "תוספתא/שביעית/ב",
+   "revisionId": 3088040,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=3088040",
+   "textSha256": "f8a2b376fc2bb25362c1d1a5e8dca5e9cd74f0699242bc29c9bc60d6e09b7781"
+  },
+  {
+   "title": "תוספתא/שביעית/ג",
+   "revisionId": 3088955,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=3088955",
+   "textSha256": "d0bb6b0db8ca371f27c14bc7b603fad035a5a1e74a6016a6bce379a09f9ef22e"
+  },
+  {
+   "title": "תוספתא/שביעית/ד",
+   "revisionId": 955804,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=955804",
+   "textSha256": "327010fef3c4e48e060d17b9aa6ea532ea14a7787b612405330757c13e77e90e"
+  },
+  {
+   "title": "תוספתא/שביעית/ה",
+   "revisionId": 740010,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=740010",
+   "textSha256": "11835d476ce3b49d339461b4185e2efbc0ec1c8a30394b78a38834938331f8f9"
+  },
+  {
+   "title": "תוספתא/שביעית/ו",
+   "revisionId": 740011,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=740011",
+   "textSha256": "fd82bb9ca66e78f63c554840ee812ed373175b8e964633752c9e6dba826667df"
+  },
+  {
+   "title": "תוספתא/שביעית/ז",
+   "revisionId": 740012,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=740012",
+   "textSha256": "fd71dcbd377a61a08ea60562bb6e82212ba28f5369c6ae933d4635edf2db4ef4"
+  },
+  {
+   "title": "תוספתא/שביעית/ח",
+   "revisionId": 740013,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=740013",
+   "textSha256": "ee39ce3e2cbaff8a7192d3d7caadda5504bc78daaf74d4f19205559c49961008"
+  }
+ ],
+ "passages": 120,
+ "filledFromWikisource": 120,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

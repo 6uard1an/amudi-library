@@ -1,0 +1,38 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על מכות א",
+   "revisionId": 1428720,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428720",
+   "textSha256": "46dcbb38d2ea71567deb399bb23b8d9d75ac2e156a1238f9e8f802aef4fc8121"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על מכות ב",
+   "revisionId": 1428725,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428725",
+   "textSha256": "014d4ba529243dcffab09e85019e6b6ff86a40c0fc93feb3e6a28a1acb336193"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על מכות ג",
+   "revisionId": 2737433,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2737433",
+   "textSha256": "73ba776d7f1c2437224c2e73b2c40fc7b67c377b9ab21e6ff8319212ce8b9206"
+  }
+ ],
+ "passages": 148,
+ "filledFromWikisource": 148,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

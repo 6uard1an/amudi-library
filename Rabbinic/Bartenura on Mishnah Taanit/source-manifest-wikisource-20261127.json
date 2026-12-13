@@ -1,0 +1,45 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על תענית א",
+   "revisionId": 1428090,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428090",
+   "textSha256": "0331b77ad3347aea03556fbd386ec5daae88c3a121ebfa92cba3a2b109b113fd"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על תענית ב",
+   "revisionId": 2895877,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2895877",
+   "textSha256": "bdb8e71f3a4ca97fe86ad9349f4084325f5c211d48658d68869bf52f46c95ffe"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על תענית ג",
+   "revisionId": 1428100,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428100",
+   "textSha256": "c5d52f68a524ea5b0dd8cb664b4dbee123df84040130ac5b4df1add9dc68f1f0"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על תענית ד",
+   "revisionId": 2960382,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2960382",
+   "textSha256": "a37d32e1cc8960d3fcb24795858d8b9dc6630f09aad19a748cdc36f9d81ceb29"
+  }
+ ],
+ "passages": 131,
+ "filledFromWikisource": 131,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

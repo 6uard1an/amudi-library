@@ -1,0 +1,52 @@
+{
+  "parentPath": "Rabbinic/Rashi on Chagigah",
+  "translationPath": "Sefaria Community Translation (source-aligned)",
+  "chapterFingerprints": {
+    "1": {
+      "original": "3038414dd85c147406d7e414b07ed885c6cfa916cf9e272e94045a1006d1a07f",
+      "translation": "81ced68de2f91e803e592dc34db0fccc01c3e802cfc24ca01ad8646d2b1bd286"
+    },
+    "4": {
+      "original": "6602fad34dad488fade4086efd79f5429775ae99300a799bb63e999d30363390",
+      "translation": "5aa7f45a40bdb27ee846f0b4de23efb1dc61366ed6807278327f8b177b9021ae"
+    },
+    "17": {
+      "original": "e37d02fa6ae852cb376cb5e610c8f8c0777ced18fc9356504354009db7d5ded7",
+      "translation": "38fbfc3bc3653459bc9d4b983463f0824206ecd4e905083c55652fc304124ce6"
+    },
+    "21": {
+      "original": "7443a036e1c23e9b02c88ed50a512d544befcb1f1779220df8af7840b576b1b4",
+      "translation": "a3f8027cb62d7a3b806ea7ce0a6fa90f4d9b9f20fc7bd4039a1ca04edef111e5"
+    },
+    "24": {
+      "original": "6c69ad781bc42ab770165761190bdaa5e4a59072e9a36a61942b689f983fa32f",
+      "translation": "32a24cd0ac12d3a92b29f3ba008eb8d6e623eeccb8a0237e0d8a77a8d39bbe90"
+    },
+    "26": {
+      "original": "76c67155e1580508d86d6998ebf26632ff6c2780a99dfb2733461dd99afe7a19",
+      "translation": "66d789cde22c7d575117876106be9da77c10cc61b59bf585f45c6b06ad61baa0"
+    },
+    "27": {
+      "original": "c813ddc6b7731497ff81c9121eb33437256b20f24257885209ffe3169fe854e5",
+      "translation": "5b59265146091412795ce55dd7954a6d8ce427f4599410e1df8ea9bf12565bbe"
+    },
+    "28": {
+      "original": "4d129d9bddbed4603de2a3cfee67152c1d9753262b869bfca4bd28f361814713",
+      "translation": "5cb5be2a47943a48e7ad3449523dfd377f0715b0d5460854d3df71a668cce0d5"
+    },
+    "29": {
+      "original": "722d1aa7e9170a92c716bd9f53af2df68631155e7eaf0b90aed32302491b8572",
+      "translation": "66eb7b79fe02c282b845a5e130500ce2afbf748720963623666c4a035c625212"
+    },
+    "51": {
+      "original": "af63304826ac0d41190440fe3d9e085e722304152eade29330441ea9de9370a6",
+      "translation": "72fe5561f13daa83296608e7990a54c7b114a981ec7543d9ecc5cf6f6dff2e00"
+    }
+  },
+  "sourceEnglish": "https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim on Talmud/Rashi/Seder Moed/Rashi on Chagigah/English/Sefaria Community Translation.json",
+  "sourceHebrew": "https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim on Talmud/Rashi/Seder Moed/Rashi on Chagigah/Hebrew/Vilna Edition.json",
+  "license": "CC0 1.0",
+  "matchingMethod": "Provider nested coordinates matched to a unique local Hebrew passage after HTML, entity and whitespace normalization; two leading empty provider daf slots precede local chapter 1.",
+  "changes": "Aligned 63 CC0 source passages by nested source coordinates; added 1 newly matched passages, moved 0 misplaced passages, and withheld 0 without a unique Hebrew match. No OCR or translation performed.",
+  "limitations": "The alignment checks source text identity, not English translation quality, independent license authority or final release compliance."
+}

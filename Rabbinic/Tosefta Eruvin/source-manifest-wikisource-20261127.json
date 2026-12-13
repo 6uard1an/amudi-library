@@ -1,0 +1,65 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Tosefta Eruvin",
+  "versionSource": "http://www.mechon-mamre.org/b/f/f22.htm",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "תוספתא/עירובין/א",
+   "revisionId": 636698,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=636698",
+   "textSha256": "50feb8e4ecd0fef95e69d6dd663759aca1fbb43e483b7b9b49422966c10be9c8"
+  },
+  {
+   "title": "תוספתא/עירובין/ב",
+   "revisionId": 636699,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=636699",
+   "textSha256": "eb1efb5aaa71f2b6ab46a87e75c7dc8588239237775f07e71e5671c00b135e3b"
+  },
+  {
+   "title": "תוספתא/עירובין/ג",
+   "revisionId": 636700,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=636700",
+   "textSha256": "cdd63d23e41c231d1973e3574a1c9e2cf710b4fb76fe11a63c019ba82f571603"
+  },
+  {
+   "title": "תוספתא/עירובין/ד",
+   "revisionId": 636701,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=636701",
+   "textSha256": "02a53b90325009054c4b75b20b55bce27482ad92871bfd2841b4d3c2c794b791"
+  },
+  {
+   "title": "תוספתא/עירובין/ה",
+   "revisionId": 991472,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=991472",
+   "textSha256": "6d3f3f7733e25bb44a2f2a428ff7826c2c8d2d9dd0f205ef3cb01e0edd890a21"
+  },
+  {
+   "title": "תוספתא/עירובין/ו",
+   "revisionId": 636703,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=636703",
+   "textSha256": "1bf201a3b94eadf5db0671b2ce7163bf2d2fcda34576aa9885306d627bf720ce"
+  },
+  {
+   "title": "תוספתא/עירובין/ז",
+   "revisionId": 636704,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=636704",
+   "textSha256": "0693c63a48afc184aaa1ae899d165a8aaea82bb8d056efe6246f11b8e403f390"
+  },
+  {
+   "title": "תוספתא/עירובין/ח",
+   "revisionId": 636705,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=636705",
+   "textSha256": "8c60c3d54dca88fb8aba1fc707dc1dd25ac4fc55838b5acbb73f221b81f8c449"
+  }
+ ],
+ "passages": 117,
+ "filledFromWikisource": 117,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

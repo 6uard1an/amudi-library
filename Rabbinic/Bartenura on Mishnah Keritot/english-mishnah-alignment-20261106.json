@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "parentPath": "Rabbinic/Bartenura on Mishnah Keritot",
+  "translationPath": "Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020",
+  "source": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim on Mishnah/Bartenura/Seder Kodashim/Bartenura on Mishnah Keritot/English/Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020.json",
+  "license": "CC-BY",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "attribution": "Bartenura on Mishnah Keritot; Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; supplied by Sefaria Export under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).",
+  "changes": "Existing English passages repositioned to matching Hebrew source coordinates; untranslated positions remain blank.",
+  "chapterFingerprints": {
+    "1": {
+      "original": "1cb6ff9f57380c43fb60ab341e1d19f1b20d3e447586270b161ae2af1786270e",
+      "translation": "13c14c7a79cbbe6bf33a07a077126d5c7f5ee61e446672296a4260eabcbf57a5"
+    },
+    "2": {
+      "original": "f538ffd4b70353c8f7b938c0a7d21c6c537c4cc4183ab8fb75de9742c5b2cb2a",
+      "translation": "c723eddd58d840642aac82b862293105fd6e467d984ec5e719b0a8192ccd1c58"
+    },
+    "3": {
+      "original": "1713197fdc0a0d7f09d753c8d7fb12a60093da68bf707892d90f49507a463121",
+      "translation": "21a5521b41255b19daad150438e54f841bc6a6f61fe3a63c445c55aa59580396"
+    },
+    "4": {
+      "original": "fce06fb38c682cf0379dbe69414b77a53dec1502cda9b09e05e4eede8130b9a7",
+      "translation": "abd4dc68f4bddaac487c5315abb825c2bbd38bc9d730616bbcae6338b419d32a"
+    },
+    "5": {
+      "original": "de1e83330150ae7145d51d66b280730509889cc49044f36f2a643810e6e5c6f8",
+      "translation": "7bdf6ac7e17726af6f3458650b2115aac05f18301ead86966d6d816e9355a402"
+    },
+    "6": {
+      "original": "4146f717962cbe3b4819a06657ef26048b84f36c9fc8712aeff1856166180bb1",
+      "translation": "7f3c8a38a453ab7ca553bd379047aef9618ebfd473601b4eb7a2c647163e7ba8"
+    }
+  },
+  "sourceSnapshot": "Amudi/data/rights/linked-english-coordinate-source-snapshots-20261106/2a90ec50a2bcc5c2",
+  "evidence": "Amudi/data/rights/shas-commentary-english-coordinate-repairs-20261106.json"
+}

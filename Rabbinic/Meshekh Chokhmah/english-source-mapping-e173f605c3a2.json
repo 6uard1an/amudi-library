@@ -1,0 +1,1017 @@
+{
+  "schemaVersion": 1,
+  "work": "Meshekh Chokhmah",
+  "path": "Rabbinic/Meshekh Chokhmah",
+  "sourceUrl": "https://storage.googleapis.com/sefaria-export/json/Tanakh/Acharonim%20on%20Tanakh/Meshech%20Hochma/Meshekh%20Chokhmah/English/Yalkut%2C%20Sifsei%20Chachomim%20Chumash%2C%20Metsudah%20Publications%2C%202009.json",
+  "versionTitle": "Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009",
+  "license": "CC-BY",
+  "licenseDisplay": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "attribution": "Meshekh Chokhmah; Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; original publisher/source: https://www.nli.org.il/he/books/NNL_ALEPH002691623; Sefaria Export.",
+  "changeNotice": "Added existing English at exact provider source-coordinate matches to independently matched Original-source paragraphs. Current book numeric chapter IDs, Original text and older English editions are preserved. The selected Original can itself be English or Judeo-Arabic; its language is recorded in the manifest. Blank untranslated slots remain blank; unmatchable source positions are recorded rather than guessed. No OCR or new translation performed.",
+  "sourceFile": "Amudi/data/rights/english-candidate-review-20261030/e173f605c3a2fb3b60c8.json",
+  "sourceRawSha256": "66da8343a41c937b8699824ec40212a1b0c774e9c373ab1e61ea0f8c575ead20",
+  "apiEvidence": {
+    "url": "https://www.sefaria.org/api/texts/versions/Meshekh%20Chokhmah",
+    "rawSha256": "443e9a051a1d4267ac537abe6116e26ed49ccd864b2348731237f77d257a568d",
+    "sourceFile": "C:/Users/meirt/OneDrive/Documents/Torahtranslation/Amudi/data/rights/generic-english-mapping-cache-20261030/versions-5bfee4e7e4c02071c023.json",
+    "versionTitle": "Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009",
+    "language": "en",
+    "actualLanguage": "en",
+    "license": "CC-BY"
+  },
+  "sourceSpecificLicenseProof": {
+    "workTitle": "Meshekh Chokhmah",
+    "versionTitle": "Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009",
+    "scannerVersionTitle": "Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009",
+    "scannerVersionTitleNormalization": null,
+    "paths": [
+      "Rabbinic/Meshekh Chokhmah"
+    ],
+    "alreadyRecorded": false,
+    "sourceJsonUrl": "https://storage.googleapis.com/sefaria-export/json/Tanakh/Acharonim%20on%20Tanakh/Meshech%20Hochma/Meshekh%20Chokhmah/English/Yalkut%2C%20Sifsei%20Chachomim%20Chumash%2C%20Metsudah%20Publications%2C%202009.json",
+    "sourceSnapshotPath": "Amudi/data/rights/english-candidate-review-20261030/e173f605c3a2fb3b60c8.json",
+    "sourceRawSha256": "66da8343a41c937b8699824ec40212a1b0c774e9c373ab1e61ea0f8c575ead20",
+    "sourceTextSha256": "ef0c3a4f596fa949ee3d429733d92a8ed9bf7c72fca819fe709f107a8ffdb4d6",
+    "sourceLicenseVerbatim": "CC-BY",
+    "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002691623",
+    "sourceVersionNotes": "",
+    "actualLanguage": "en",
+    "sourceNonemptyLeaves": 32,
+    "sourceLicenseUrl": null,
+    "liveVersionsApi": {
+      "requestedUrl": "https://www.sefaria.org/api/texts/versions/Meshekh%20Chokhmah",
+      "finalUrl": "https://www.sefaria.org/api/texts/versions/Meshekh%20Chokhmah",
+      "status": 200,
+      "ok": true,
+      "checkedAt": "2026-10-30T03:55:53.997Z",
+      "rawSha256": "443e9a051a1d4267ac537abe6116e26ed49ccd864b2348731237f77d257a568d",
+      "snapshotPath": "Amudi/data/rights/sefaria-ccby-license-review-cache-20261030/versions-5bfee4e7e4c02071c02396.txt"
+    },
+    "liveExactVersion": {
+      "status": "locked",
+      "priority": "",
+      "license": "CC-BY",
+      "versionNotes": "",
+      "formatAsPoetry": "",
+      "digitizedBySefaria": "",
+      "method": "",
+      "heversionSource": "",
+      "versionUrl": "",
+      "versionTitleInHebrew": "",
+      "versionNotesInHebrew": "",
+      "shortVersionTitle": "Metsudah Publications, 2009",
+      "shortVersionTitleInHebrew": "",
+      "extendedNotes": "",
+      "extendedNotesHebrew": "",
+      "purchaseInformationImage": "https://storage.googleapis.com/sefaria-physical-editions/fb14e65ecb3e8b65737afabc1623f8ea.png",
+      "purchaseInformationURL": "https://www.israelbookshoppublications.com/store/pc/Sifsei-Chachamim-Chumash-Vol-1-p482.htm",
+      "hasManuallyWrappedRefs": "",
+      "language": "en",
+      "title": "Meshekh Chokhmah",
+      "versionSource": "https://www.nli.org.il/he/books/NNL_ALEPH002691623",
+      "versionTitle": "Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009",
+      "actualLanguage": "en",
+      "languageFamilyName": "english",
+      "isSource": false,
+      "isPrimary": false,
+      "direction": "ltr",
+      "firstSectionRef": "Meshekh Chokhmah, Vaera"
+    },
+    "exactEditionMetadataMatched": true,
+    "sourceHashAndIdentityMatched": true,
+    "actualEnglish": true,
+    "sourceEditionDeclaresMachineAssistance": false,
+    "resolvedLicense": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "licenseVersionBasis": "Sefaria exact edition CC-BY field + official current About-version UI mapping at immutable repository commit.",
+    "providerGrantEvidence": [],
+    "eligibleForCommercialTypedImport": true,
+    "outcome": "Exact English edition current CC-BY record verified and provider-linked version terms resolved; commercial typed redistribution permitted with the listed conditions. Import scope and app compliance must be retained.",
+    "requiredConditions": [
+      "Credit original translator, work title and supplied publisher/attribution parties; retain copyright/license/disclaimer notices.",
+      "Link the exact applicable CC BY license and the original source/version.",
+      "Disclose Amudi modifications and retain the provider’s existing modification notice.",
+      "Do not impose effective technological measures or additional legal restrictions on recipients’ licensed reuse; provide accessible plaintext reuse/export.",
+      "Do not imply endorsement."
+    ],
+    "sourceAuthorityBasis": "Exact current provider edition rights declaration, interpreted through provider’s actual version-license link mapping; separate publisher permission announcement not independently located for this row.",
+    "finalAppOrReleaseComplianceVerified": false,
+    "holdReasons": []
+  },
+  "licenseProofReport": "Amudi/data/rights/beit-midrash-sefaria-ccby-exact-license-review-20261030.json",
+  "originalSource": "https://storage.googleapis.com/sefaria-export/json/Tanakh/Acharonim%20on%20Tanakh/Meshech%20Hochma/Meshekh%20Chokhmah/Hebrew/Riga%2C%201927.json",
+  "originalSourceRawSha256": "6dce915ef58c999e1cd9fbf29a04dd9c3cb64edf6d226edecd293c150a71ceec",
+  "originalSourceLanguage": "he",
+  "mappingAudit": "Amudi/data/rights/beit-midrash-generic-ccby-english-mapping-audit-20261030.json",
+  "oldIdsAndEditionsPreserved": true,
+  "entries": [
+    {
+      "localChapter": 14,
+      "localParagraph": 2,
+      "sourcePosition": [
+        "Vaera",
+        2
+      ],
+      "sourceTextSha256": "d1b4c8a6c9e612332500602c3edd4f77ab72d76d9d6008b9f0e772068a9806f3",
+      "retainedTextSha256": "cf688fdbe6d88a720cdc927df0bdf0a8b77197990107835d7e775d1282f576ca",
+      "originalAnchorSha256": "76779b6c20eed1890b69480014def29046f6335a0bbab977c8aa81f40c914b05",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 15,
+      "localParagraph": 29,
+      "sourcePosition": [
+        "Bo",
+        29
+      ],
+      "sourceTextSha256": "8b52a08e6d6e67f226d555f8dc3aa6bdaea440556aeaf2cae6d2056ad4290087",
+      "retainedTextSha256": "53a0d5a92beeb94f319d723039b0fe6604fcdf8fd756c1bbc748681d741b51d9",
+      "originalAnchorSha256": "97d95fbac5ec1e6936162fc5aa6d4b44b65e005fcbb246116d3fa0397b51c826",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 18,
+      "localParagraph": 81,
+      "sourcePosition": [
+        "Mishpatim",
+        81
+      ],
+      "sourceTextSha256": "68c8592c8092ea03fde6cbee3f40d9e18edae94bd06eb0f77aead135785924d3",
+      "retainedTextSha256": "7bd2a1f88f15ef4c57062ebe30fa7f370b9193d1c47c5831e3688c8a8bc5d35e",
+      "originalAnchorSha256": "fa3cb327b941609ecd0ca591f48be9e8ceb3c78bec3fdb290a714023da964518",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 21,
+      "localParagraph": 4,
+      "sourcePosition": [
+        "Ki Tisa",
+        4
+      ],
+      "sourceTextSha256": "0236c527da8166505cae558fa398ca713d320f66f1c36d0e35d373645a791cff",
+      "retainedTextSha256": "9e2372f49feaf33bc25878194dcdff3ebe29356fb27cfe2f7ed398d2fc955de9",
+      "originalAnchorSha256": "6e0d2e5511fded20111aece81a0838bb73aac023bf2f6b4a68c1476e61f2e280",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 21,
+      "localParagraph": 42,
+      "sourcePosition": [
+        "Ki Tisa",
+        42
+      ],
+      "sourceTextSha256": "0dbb01b2a0f42b89d6bd8bf7b645a2c70996819dfb81b178cda0a66122bf2edd",
+      "retainedTextSha256": "664d55b90f3bae15a2881d2b814e087f49a516b6111116a397107b3b018a1f87",
+      "originalAnchorSha256": "31c7046d8451ded9cca878f292768455183bf73caf169c3d1043e2964753d18c",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 24,
+      "localParagraph": 73,
+      "sourcePosition": [
+        "Vayikra",
+        73
+      ],
+      "sourceTextSha256": "56d63e3476f2bda081f7e44ee3019f521b7f284cf64044098306e72e4a081b28",
+      "retainedTextSha256": "6177e85d35acc864ac20e5a056a98853386ff65ed370ac567955bd39e895b9c2",
+      "originalAnchorSha256": "5bb18911da31ba5bd1cc361f9788e4bbd0a6c8d7fea66b17f4be067b7d650fa8",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 25,
+      "localParagraph": 44,
+      "sourcePosition": [
+        "Tzav",
+        44
+      ],
+      "sourceTextSha256": "188ba4c5775eb7a5cd65e5b72044606469b96a91ebc7f58494e897b44cfcf444",
+      "retainedTextSha256": "cabb73ad50cd3acc77e45e41c32fa2c9c983d44e07acb12094ebf3be5cd0b614",
+      "originalAnchorSha256": "0419c8e2765756e110e1f8984a6f0e2fea93a820a4a4fb443781a8c69f226681",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 25,
+      "localParagraph": 45,
+      "sourcePosition": [
+        "Tzav",
+        45
+      ],
+      "sourceTextSha256": "644a9fc9d27fb056ef8cf0c79659722d816205879543123e002610b3679a086e",
+      "retainedTextSha256": "644a9fc9d27fb056ef8cf0c79659722d816205879543123e002610b3679a086e",
+      "originalAnchorSha256": "d05e483edb72f4dfd07efbd9b26270568641aeaff5e334d77098571b15ad3b11",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 31,
+      "localParagraph": 68,
+      "sourcePosition": [
+        "Emor",
+        68
+      ],
+      "sourceTextSha256": "f872d13cc1b26e361f76a9d0179ae912af2e8b8461972aef53b81e7f3721b900",
+      "retainedTextSha256": "3fd31429df557a0ec65b489722b207eef9013fcef0fed1d60c49249dd75ab6a9",
+      "originalAnchorSha256": "76517a44c7c1eab04a5c477bddbb592aa2fdedc31b18b9466b765b246bbbd021",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 33,
+      "localParagraph": 28,
+      "sourcePosition": [
+        "Bamidbar",
+        28
+      ],
+      "sourceTextSha256": "46cefc7c9cc70fba5fbd4f669c526b9068ae7dedf355819ef86069adc06ec95e",
+      "retainedTextSha256": "12c98267a78006414ff76f16cd896e290b016d1a24ce871f13e526cbe62e56c6",
+      "originalAnchorSha256": "b6c36579dd7e0f90649cddabacec419b7e41739eb3c02b20828b812aa047283e",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 34,
+      "localParagraph": 8,
+      "sourcePosition": [
+        "Naso",
+        8
+      ],
+      "sourceTextSha256": "4b158f5fb4f980cf6e1d81040819e7540c9a0a55687b06525470ff53bde3f6ca",
+      "retainedTextSha256": "157ab4c8df15166a2143881cb2982f172c7690e8f12e5f6798e2500d0de4af59",
+      "originalAnchorSha256": "abfa97f5c5e11ffc9573117ea3b1af6fa79835f18c9b05281b688543c50dead3",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 34,
+      "localParagraph": 28,
+      "sourcePosition": [
+        "Naso",
+        28
+      ],
+      "sourceTextSha256": "ae2a0903cef52000b5472f7a44222b809d923df824eeca1f5b216b9574365b85",
+      "retainedTextSha256": "f9c3eb40644ffa31dd28a11775b88cfced0bf1743c7fa7c8523e9b8a844fa16e",
+      "originalAnchorSha256": "c1ebc9c49ddc86d3e06d132c6302786ea7a20b85f0726eef2b02d35c8ec088a7",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 35,
+      "localParagraph": 46,
+      "sourcePosition": [
+        "Behaalotkha",
+        46
+      ],
+      "sourceTextSha256": "e535761fda2a3e5bed085081ac26c05d3dd324165d19323faf3d485b7c86abe6",
+      "retainedTextSha256": "7eb97e4fad41e1f090b4ba1c8967f4fa98644a91bae5d5134ab3dc0307b27bc4",
+      "originalAnchorSha256": "ad421ce345435445c6a51ddd265e9c12ff9026e266942a3bafb28be4d6bce7c0",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 36,
+      "localParagraph": 19,
+      "sourcePosition": [
+        "Shelakh",
+        19
+      ],
+      "sourceTextSha256": "f7aecb1a8cb784326ba5526d6960533475c6932d0378a568b943cc2ff9dd5afc",
+      "retainedTextSha256": "b55ed990af415e7e0569ac59051db1b02f2b299fed6d9323388ac429384efc46",
+      "originalAnchorSha256": "bf8bf6c736d580848b1ad427578da138ae13a63030112248609d34b4ca2a87c7",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 38,
+      "localParagraph": 25,
+      "sourcePosition": [
+        "Khukkat",
+        25
+      ],
+      "sourceTextSha256": "abaf26724335402420693161cdc0e2d3733f41de2f04fd6d5d80f6f1e8e535cc",
+      "retainedTextSha256": "e07877ef3915b1e5a20dbad3e36db93e7d30a810349defeacb93cca07a54970f",
+      "originalAnchorSha256": "9bf3f049b83bd3948f8bcd2330116ba7de92db84fdb65adf6890e725ba05b3fa",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 40,
+      "localParagraph": 16,
+      "sourcePosition": [
+        "Pinekhas",
+        16
+      ],
+      "sourceTextSha256": "a7d3599b81629109a6ad5f328cab8f0b0ae7ea95e4b4f73f0e5c5494efad48be",
+      "retainedTextSha256": "9f60c91916e21ca536d65832b55db78bd630fcd4703d4ef2a1194fc475ec2803",
+      "originalAnchorSha256": "b1dc87254879a3e06567298f33d52a1303f7514cae3360e6a27c05489ab4d59a",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 40,
+      "localParagraph": 26,
+      "sourcePosition": [
+        "Pinekhas",
+        26
+      ],
+      "sourceTextSha256": "8fecde808de544b1dfa6c66dc4d4c634dfe0b73f29e305145c263257629661bf",
+      "retainedTextSha256": "8200f9c19de15ce3330fdd1148e578bf871dcf5a61b4658621a1f01c193af3f1",
+      "originalAnchorSha256": "ffa725cfd5ecac487cacc25e3ff5f4df073318e78421b54cafbf19c34f314d2c",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 40,
+      "localParagraph": 51,
+      "sourcePosition": [
+        "Pinekhas",
+        51
+      ],
+      "sourceTextSha256": "2a9fdc386fb419f825ef771b538bf3899db213c37c4d04ac19299bc5ce233abe",
+      "retainedTextSha256": "d4ee611a0c2f5fd92a833700fd6016f873456871d40ed3fc2abc33fe3171d7ff",
+      "originalAnchorSha256": "94002ebce0a9d0f2aeb3a0ab652d02bab6ae72d170d20ecf6cb202ce33c13fc8",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 41,
+      "localParagraph": 10,
+      "sourcePosition": [
+        "Mattot",
+        10
+      ],
+      "sourceTextSha256": "8b3d01c7fc6b6fca8b4a0ca48a32ea1f0a130e95975604b1208f04ca43626596",
+      "retainedTextSha256": "3290811bca0f66ffb21b50e15ded357140bb02e82cbd1f576cb13e267dc825c4",
+      "originalAnchorSha256": "f07f7827ba861204e5e45665e9740dc56340516eac0f58b00f4e48479acdb1bb",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 41,
+      "localParagraph": 19,
+      "sourcePosition": [
+        "Mattot",
+        19
+      ],
+      "sourceTextSha256": "5dce4acf87a7df41ca7ffb5c26b77d61a236051eb0ab9a717909651125a5bf45",
+      "retainedTextSha256": "f21e8cbf450718ea88b63121d4e2862b69de9b4a727153c6b7765e569de03c83",
+      "originalAnchorSha256": "9c68573adee4281d3387f38345d53da3b91fdd6f3f12c87d29cc3adbb866bd48",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 41,
+      "localParagraph": 21,
+      "sourcePosition": [
+        "Mattot",
+        21
+      ],
+      "sourceTextSha256": "ce70ecb8d85c7409e6552d0959479c12293e89b4dea6f2468daf59710d2f06cb",
+      "retainedTextSha256": "e77eed30a3440cf49278c27957bf018fb22a0e445ec981f1d442738f8806afe4",
+      "originalAnchorSha256": "26504e490ce0a6756220c5e364d6f65ec948e4b3b49eb1ecefc56702b2eddc66",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 42,
+      "localParagraph": 24,
+      "sourcePosition": [
+        "Masei",
+        24
+      ],
+      "sourceTextSha256": "60d5922a3c8d2bc92aedd2a503018d98d34797712f6c6f1a45559fc4247e7f38",
+      "retainedTextSha256": "bf4d9dba30da9d42b57efed7b05be10127de539cadf3907490ffdd4160957b87",
+      "originalAnchorSha256": "29b17100d12b6f60a2a57d59ec81f39b3f08eb4839bcb86a071447320ed5dcfc",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 45,
+      "localParagraph": 10,
+      "sourcePosition": [
+        "Ekev",
+        10
+      ],
+      "sourceTextSha256": "728804e55674c3449c154c6212126766682bc2971d57acab580f1575dc3edf52",
+      "retainedTextSha256": "a38177f7392e2a209da0b8ac9235e731794c6263533ab1ada92e0cf1e15e6584",
+      "originalAnchorSha256": "41b01fad0abd2512e6bcbb9839a974509c9b759c48b06a1d1a68aaa41e4885a8",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 45,
+      "localParagraph": 11,
+      "sourcePosition": [
+        "Ekev",
+        11
+      ],
+      "sourceTextSha256": "53517a95322e5a810142c1e1d32aa9ab9567df0d5148cc0e8c82ebc81e6d3833",
+      "retainedTextSha256": "53517a95322e5a810142c1e1d32aa9ab9567df0d5148cc0e8c82ebc81e6d3833",
+      "originalAnchorSha256": "e41460b747405c1e83ee0c53efb5e09b01dffed7efff3d72d2feab8fcc05083f",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 45,
+      "localParagraph": 28,
+      "sourcePosition": [
+        "Ekev",
+        28
+      ],
+      "sourceTextSha256": "d620174fd116fa58d9bbdff0f8e1745cc96caa4065aa371437cacbafeeb8f259",
+      "retainedTextSha256": "b954d42fc0440fd95ea8457a334285233cb523dfcad6331029aa1c025ceafb57",
+      "originalAnchorSha256": "9fdc6ccfac7a0d3e514887e103e69e539f2861f99d44b49bdfe34003d4e806ed",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 46,
+      "localParagraph": 49,
+      "sourcePosition": [
+        "Re'eh",
+        49
+      ],
+      "sourceTextSha256": "88a659f35184801d3160af057cc92f6664ac6b19bf7fbc3bcc8fdb410cfac48c",
+      "retainedTextSha256": "2ee2b84aa92537abd2086e2a080af4f72d506dd9c32399edf44d83a068935a65",
+      "originalAnchorSha256": "6bc0a1384b7f8e5c7b300433821f8ee27fae6c7b91a663fe3e34dee3bc68c417",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 47,
+      "localParagraph": 4,
+      "sourcePosition": [
+        "Shoftim",
+        4
+      ],
+      "sourceTextSha256": "8ba0f2bce46db7ca4bb40dbddc5d4ba77f5c027a8e85252e10fc39141a98ca64",
+      "retainedTextSha256": "743dd7c69c3c343a4e0788ca7d62824ec1c9a6b580341def63240185c5d068f4",
+      "originalAnchorSha256": "d805d28fc1461456a0405deda4f7822e8d5f268ab040b8c18f2aa6f0bd842407",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 47,
+      "localParagraph": 5,
+      "sourcePosition": [
+        "Shoftim",
+        5
+      ],
+      "sourceTextSha256": "47062022d246d257724a996d2ef25decdc7285d71c55d557ffdc5b959046eb1b",
+      "retainedTextSha256": "47062022d246d257724a996d2ef25decdc7285d71c55d557ffdc5b959046eb1b",
+      "originalAnchorSha256": "fc2df78fcece90158a62ace8a0e73b7740241999cf3c7b20788704db7f7113c7",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 48,
+      "localParagraph": 24,
+      "sourcePosition": [
+        "Ki Tetze",
+        24
+      ],
+      "sourceTextSha256": "09734f613a56bde00dbac38eb140dee1298fee557dc210626c33472754ab49eb",
+      "retainedTextSha256": "f99d43bc658108406325652de459c3e5253799e93a62bec27d1dfeedbd605128",
+      "originalAnchorSha256": "62545c9f3febaae331cb7d49a9aebcf27184f96dd0158f994b95ae01724381a2",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 49,
+      "localParagraph": 14,
+      "sourcePosition": [
+        "Ki Tavo",
+        14
+      ],
+      "sourceTextSha256": "4702d836057713076ac7d050c6f4ed2bcd7dd339c8ab08695e7f7dce19e9734f",
+      "retainedTextSha256": "d87e3ae04117810034c881e2cafb42287d496e95399f7a33e16505ffe9bab5e4",
+      "originalAnchorSha256": "cda320456c78ebc38fdf09ec3d61bcd035ee6f42fd70daba2fbd38223cd7f9dc",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 62,
+      "localParagraph": 10,
+      "sourcePosition": [
+        "Bekhukotai",
+        10
+      ],
+      "sourceTextSha256": "087910781ca2db424c293674944208f3f005908e9732d9edfb18abe959f4a421",
+      "retainedTextSha256": "08758cd7f1885a284ab0586b18b972e838a80fcd990987f96d7bd82524d643a3",
+      "originalAnchorSha256": "9f2f95838e31f95eb46825fd733e8f4ad101140d9bae23065251bada57841927",
+      "originalSourceLanguage": "he"
+    },
+    {
+      "localChapter": 62,
+      "localParagraph": 11,
+      "sourcePosition": [
+        "Bekhukotai",
+        11
+      ],
+      "sourceTextSha256": "a5ad27d26841da19aed74d49561fc51b7e680fe913670adb61698bbb9e389f7c",
+      "retainedTextSha256": "a5ad27d26841da19aed74d49561fc51b7e680fe913670adb61698bbb9e389f7c",
+      "originalAnchorSha256": "f9fcc1fa4cfe5484da2644517e6cf58da983ccd4e53295e1d144e1bfc1a37bb6",
+      "originalSourceLanguage": "he"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "sourcePosition": [
+        "Bereshit"
+      ],
+      "payloadSha256": "59e87f34615dfbe977cb05bfe83db3b425efd023f3c06c9f138332f3cfd7d16a",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 2,
+      "sourcePosition": [
+        "Noakh"
+      ],
+      "payloadSha256": "0bf4e1417f409cb5267227dcc7dcf6a35ef6e059c29099e20b3856aac6cbf594",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 3,
+      "sourcePosition": [
+        "Lekh Lekha"
+      ],
+      "payloadSha256": "a272222ae8614c41f98128944359df127f95e782e1adee3e1b56ed91656a8c64",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 4,
+      "sourcePosition": [
+        "Vayera"
+      ],
+      "payloadSha256": "8733dd9218cc1a8c53dab62d32f08a0cec6e35972aa25c837a457395271f06b2",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 5,
+      "sourcePosition": [
+        "Khayei Sarah"
+      ],
+      "payloadSha256": "89c9df4f724943016ad1508d9d2b9b8832e1f82c6296122224df54b39313acd5",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 6,
+      "sourcePosition": [
+        "Toldot"
+      ],
+      "payloadSha256": "8fafd95c739e9fd16e06ae63cccb20a0fdad927c40a1bb65912d4f3cc8c6badd",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 7,
+      "sourcePosition": [
+        "Vayetze"
+      ],
+      "payloadSha256": "b1397693cbc3cbc3ca0fe9946b2615bf082d5cc9fdca4c56ef40a788041fa237",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 8,
+      "sourcePosition": [
+        "Vayishlakh"
+      ],
+      "payloadSha256": "badb4e5cdfef862c22e3f94c9c4e1b4deace445d645752f8b0cfc0dc41084383",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 9,
+      "sourcePosition": [
+        "Vayeshev"
+      ],
+      "payloadSha256": "c3265438a9c0e0df985a5a5cd2abb502f5eecc25972fce969500643069e9a861",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 10,
+      "sourcePosition": [
+        "Miketz"
+      ],
+      "payloadSha256": "c8bee968d42015b0589c7313c2ab65dc02b2443cdabe93dda8ca7492fb464f5f",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 11,
+      "sourcePosition": [
+        "Vayigash"
+      ],
+      "payloadSha256": "0b2e669dda89e881b4aa8c397fd0ccf145e65684fddb8a227e6db2c8dd47dead",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 12,
+      "sourcePosition": [
+        "Vayekhi"
+      ],
+      "payloadSha256": "0fb57f9499f4b1c843527d3d15be39c70d642ef1fba0527b49c6abf8c0ed2fff",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 13,
+      "sourcePosition": [
+        "Shemot"
+      ],
+      "payloadSha256": "eafe3ed65e5070faa5058f5dc7aadf5dd368b759cd114fb21ea3b463925d661d",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 14,
+      "sourcePosition": [
+        "Vaera"
+      ],
+      "payloadSha256": "9ffb6d1f5a4a9a6be2beb2fac2e2806a81b8bf52fc0238aec5d131e335154dc4",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 15,
+      "sourcePosition": [
+        "Bo"
+      ],
+      "payloadSha256": "cd048cab8cd1b9f9224bfc3826b98981f595896ff3b6e7aef9d34b6f1276f7e1",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 16,
+      "sourcePosition": [
+        "Beshalakh"
+      ],
+      "payloadSha256": "1b0559304c5e277c48e548b9f194b154f576e23c8c8ceaeefcf72c4513964189",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 17,
+      "sourcePosition": [
+        "Yitro"
+      ],
+      "payloadSha256": "6248428a220d0f8381b77e7ec08a46a160541a77d3e114716c5ab837d7ededfc",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 18,
+      "sourcePosition": [
+        "Mishpatim"
+      ],
+      "payloadSha256": "151a42acdc44d69983495cf84a34eebe954ef38b283d666413aa272bfd9c05b5",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 19,
+      "sourcePosition": [
+        "Terumah"
+      ],
+      "payloadSha256": "3cfcbc45b016726383e57a750be246072fa38356fbc3186c2a5e545e532d346f",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 20,
+      "sourcePosition": [
+        "Tetzaveh"
+      ],
+      "payloadSha256": "f227884f5de9156f15008b513b04f44e64c9c1ed049c6955d84d7663adbd4f56",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 21,
+      "sourcePosition": [
+        "Ki Tisa"
+      ],
+      "payloadSha256": "fef5ada1b1fc40f2ed9dfaaa8d8189a286aba45dc3228c3b31ba401f19e6ed7a",
+      "mappedEntries": 2
+    },
+    {
+      "chapter": 22,
+      "sourcePosition": [
+        "Vayakhel"
+      ],
+      "payloadSha256": "78c4ce6b3f748449805aab3fe2a953a182c7285be51f0c4c60ccfd0a678f2a90",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 23,
+      "sourcePosition": [
+        "Pekudei"
+      ],
+      "payloadSha256": "f2dd3720b7bb1d8dd404eb6164f7ee746b1d0e703ef38356fc88c977504086db",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 24,
+      "sourcePosition": [
+        "Vayikra"
+      ],
+      "payloadSha256": "fa41c7c2de429cd81226a25074c317d7600dd598a8aed4edf7a4b8891461d9eb",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 25,
+      "sourcePosition": [
+        "Tzav"
+      ],
+      "payloadSha256": "c5eb614cd295ba5ecdb1e2d215222be88b37d43fa214e514daeb02a5bd8d0307",
+      "mappedEntries": 2
+    },
+    {
+      "chapter": 26,
+      "sourcePosition": [
+        "Shemini"
+      ],
+      "payloadSha256": "d19857642e168a5065348570452a4ed0ee75486d31d488a9e9a8e91a55f679c1",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 27,
+      "sourcePosition": [
+        "Tazria"
+      ],
+      "payloadSha256": "f59aa258f00ecbca8f21e6730ed8a9be78af6b4af0b936db032a170e5f93dff9",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 28,
+      "sourcePosition": [
+        "Metzora"
+      ],
+      "payloadSha256": "c12f9785b515fc7dc30be08f71d3527fb826519b2b0fe71954849a6b4f7ca61e",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 29,
+      "sourcePosition": [
+        "Akharei Mot"
+      ],
+      "payloadSha256": "fdf953342ef50157813313bde84143d60904e7133c3d0d12fe54f05e15244d9d",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 30,
+      "sourcePosition": [
+        "Kedoshim"
+      ],
+      "payloadSha256": "6fee3b04f387411bce15cea45c8abb92b9b5f3e3cf6b19c4d642eb1e92f6656d",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 31,
+      "sourcePosition": [
+        "Emor"
+      ],
+      "payloadSha256": "8d912241a542017de0ab5aeadd14492002dc23a3615c2abf06c5a7c824bc248c",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 32,
+      "sourcePosition": [
+        "Behar"
+      ],
+      "payloadSha256": "b078e5df0c1070bfe599e470e81ecdd3f24f47cf3c2b464558866b0582ec092d",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 33,
+      "sourcePosition": [
+        "Bamidbar"
+      ],
+      "payloadSha256": "d46dbdf197ea726445a25179a9d1ff13a709bdc7c4e26c474b47e336f5992d39",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 34,
+      "sourcePosition": [
+        "Naso"
+      ],
+      "payloadSha256": "c38197a01c6217ac067d4686f90f46b1316374f39ff5fbff0dd12d07bb466ae3",
+      "mappedEntries": 2
+    },
+    {
+      "chapter": 35,
+      "sourcePosition": [
+        "Behaalotkha"
+      ],
+      "payloadSha256": "54ec9e4a276296ca91094049ddf438ae22175c565ce64b8671d9bedd2c31789e",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 36,
+      "sourcePosition": [
+        "Shelakh"
+      ],
+      "payloadSha256": "672c6ab08cd8adb01e34b66c21723806ae2ef0443f1d1c19d9987b0ac8d9e49a",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 37,
+      "sourcePosition": [
+        "Korakh"
+      ],
+      "payloadSha256": "8abc8f0f01f764e28f3bce045c87c15795c0245613eb6788b1a080b81a4febb1",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 38,
+      "sourcePosition": [
+        "Khukkat"
+      ],
+      "payloadSha256": "00774068687c94a5e06e1377897351c50647c9635af96ff0e67e5c4b0ba33601",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 39,
+      "sourcePosition": [
+        "Balak"
+      ],
+      "payloadSha256": "58cddd6b25b54da5c4ffcf3dcd80134f2cf5fb51a6150cdf9857cedf8d3bfb35",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 40,
+      "sourcePosition": [
+        "Pinekhas"
+      ],
+      "payloadSha256": "bcc8a48dad2ac4bf3814585b40ce8ee0cce130b96ffaa621e93c65fd876589ce",
+      "mappedEntries": 3
+    },
+    {
+      "chapter": 41,
+      "sourcePosition": [
+        "Mattot"
+      ],
+      "payloadSha256": "7ace14ffbe987fc626136bed2a7deb5f783acc7d012d12c58b7538852aeb0365",
+      "mappedEntries": 3
+    },
+    {
+      "chapter": 42,
+      "sourcePosition": [
+        "Masei"
+      ],
+      "payloadSha256": "75200c378ea238c8e0d897b45fa7ce1a77f58246413df619edbe087774e5858c",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 43,
+      "sourcePosition": [
+        "Devarim"
+      ],
+      "payloadSha256": "9f5597b5ac8ca17341d5640e0f23ea0d9bfa8143cd493679c1f980c8baa067d7",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 44,
+      "sourcePosition": [
+        "Va'etkhanan"
+      ],
+      "payloadSha256": "0d9d836112357a2be40f44ca551eac80d8e29aec76ca9d4de13fe04a81c9af61",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 45,
+      "sourcePosition": [
+        "Ekev"
+      ],
+      "payloadSha256": "09853e1d5f8e425d1fe7810b540ba737ed4ed17d055af5ca6baf4efafcfa4ada",
+      "mappedEntries": 3
+    },
+    {
+      "chapter": 46,
+      "sourcePosition": [
+        "Re'eh"
+      ],
+      "payloadSha256": "79756d8efee61fc7fcdc96da9e75fa4c6b67b147da6a1d5543c10ee18a41acfc",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 47,
+      "sourcePosition": [
+        "Shoftim"
+      ],
+      "payloadSha256": "1c964236df3b16610cae153368ec04c65fd55b2e4193a96f52d8ac85e8d0f066",
+      "mappedEntries": 2
+    },
+    {
+      "chapter": 48,
+      "sourcePosition": [
+        "Ki Tetze"
+      ],
+      "payloadSha256": "13dfded893f165d9dc26af442e46817eadfbb708b7d4812e7b4f9659f7854555",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 49,
+      "sourcePosition": [
+        "Ki Tavo"
+      ],
+      "payloadSha256": "c53cb32010011b6ba8161acc38d3de513c5557118816f3dbe563db78a4d9cb46",
+      "mappedEntries": 1
+    },
+    {
+      "chapter": 50,
+      "sourcePosition": [
+        "Nitzavim"
+      ],
+      "payloadSha256": "6c3b0bbd00c17af6c34c26ecd7ef24656d838587dedbc4a91b2b00b7aefcc23a",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 51,
+      "sourcePosition": [
+        "Vayelekh"
+      ],
+      "payloadSha256": "b458137a017d7d3d2469fefed8da18d4fbb1512cc4449e35e2c12d034d0835f1",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 52,
+      "sourcePosition": [
+        "Haazinu"
+      ],
+      "payloadSha256": "13f446047473a18b8f5363dc6f1caaeedb18b4ddd6e8b2f3819d31af94faa260",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 53,
+      "sourcePosition": [
+        "Vezot Haberakha"
+      ],
+      "payloadSha256": "2b634903ee277dd21c98142bc3e83e5c866bbce51737c492d51ab7849050f26e",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 54,
+      "sourcePosition": [
+        "Haftarat Shekalim"
+      ],
+      "payloadSha256": "0d70b3c71f762bfe5145e9c0d690d14c1103d910082ba5801fb661454830f87a",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 55,
+      "sourcePosition": [
+        "Haftarat Zakhor"
+      ],
+      "payloadSha256": "278fdeabcc760ab3209f5147eddc0d6b3f168e3c334a2e36a388d32a0b493b2b",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 56,
+      "sourcePosition": [
+        "Haftarat Hakhodesh"
+      ],
+      "payloadSha256": "bcf7d3c48b1c949bcca46fed2bda120a4963568b0000bf991df207365bd9c3de",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 57,
+      "sourcePosition": [
+        "Haftarat Shabbat Hagadol"
+      ],
+      "payloadSha256": "1aab8d2afe374c9890cb5aae5c04f4cea81efa65f9ba06cb084b22a4f5ffc14c",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 58,
+      "sourcePosition": [
+        "Haftarat First Day Pesakh"
+      ],
+      "payloadSha256": "e97be99974ed7eddb9a5304f7bad185d4751cc0365134f958da81c7d124fe819",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 59,
+      "sourcePosition": [
+        "Haftarat Last Day Pesakh"
+      ],
+      "payloadSha256": "d0841a39ca0e2520d096afc85b9a8c1e10daa7a1cb4df48909fc605750f16afb",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 60,
+      "sourcePosition": [
+        "Hafatarat Shabbat Rosh Khodesh"
+      ],
+      "payloadSha256": "f428580a0c56a997d0f3a724030aa904c0056b5e32abb156e936b55e816583a9",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 61,
+      "sourcePosition": [
+        "Megillat Esther"
+      ],
+      "payloadSha256": "9b2ae0a10c6496ed2fe7d367344e6ccc656a8d438c1d7b69e01b4e3fb5b19a03",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 62,
+      "sourcePosition": [
+        "Bekhukotai"
+      ],
+      "payloadSha256": "f31d4fa64ab03beb155e39da0ef747aaf1a01302bde9a4694bce877707c105b0",
+      "mappedEntries": 2
+    },
+    {
+      "chapter": 63,
+      "sourcePosition": [
+        "Ruth"
+      ],
+      "payloadSha256": "5c777a64addd2890da9a4288e258bd08059cea5785b6bde5b8b4ae38394c4bb7",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 64,
+      "sourcePosition": [
+        "Eikhah"
+      ],
+      "payloadSha256": "04d399a940069c404d75756e5ed1f6f5ded4205a012d8af32e794eb5d2acf0b9",
+      "mappedEntries": 0
+    },
+    {
+      "chapter": 65,
+      "sourcePosition": [
+        "Derush"
+      ],
+      "payloadSha256": "441ae5ba407a324822da31df64fc5e6bb6529c49fdf2c266b37ae3f4776e2aa0",
+      "mappedEntries": 0
+    }
+  ],
+  "unmappedSourceEntries": []
+}

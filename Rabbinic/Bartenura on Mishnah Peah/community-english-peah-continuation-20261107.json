@@ -1,0 +1,32 @@
+{
+  "scope": "Two source English fragments of one Hebrew commentary paragraph; other commentary remains partial.",
+  "sourceCoordinates": [
+    [
+      6,
+      0,
+      5
+    ],
+    [
+      6,
+      0,
+      6
+    ]
+  ],
+  "localChapter": 7,
+  "localPositionZeroBased": 5,
+  "hebrewSourceUrl": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim on Mishnah/Bartenura/Seder Zeraim/Bartenura on Mishnah Peah/Hebrew/On Your Way.json",
+  "hebrewSourceSha256": "871146dd1b3dbf9bdadad9f8a6a217d60c6fb19287dd4a8ebda529c90150107e",
+  "englishSourceUrl": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim%20on%20Mishnah/Bartenura/Seder%20Zeraim/Bartenura%20on%20Mishnah%20Peah/English/Sefaria%20Community%20Translation.json",
+  "englishSourceSha256": "1515bfed656bd9a41f600e797bf44462d19f922167b44ef90570beabade7058d",
+  "englishVersion": "Sefaria Community Translation",
+  "englishLicenseClaim": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution": "Sefaria Community Translation contributors; supplied by Sefaria.",
+  "versionsUrl": "https://www.sefaria.org/api/texts/versions/Bartenura%20on%20Mishnah%20Peah",
+  "versionsSha256": "b2cb2f777d5601c8a020f1e476578860fd12340a669cdf5e9412c5bf0153be6e",
+  "method": "The source splits this Hebrew paragraph into two English entries. Their content and the exact Hebrew source were checked against the local paragraph, then retained together at its original position without OCR or a new translation.",
+  "englishFragmentHashes": [
+    "3327c9a954471f268ee973c7fb945ce30feccfc75b4615642e78cd045e02fc98",
+    "588b42a72c4d634860840dbd3d771c28d223d94842f8f134f6404d471b300811"
+  ]
+}

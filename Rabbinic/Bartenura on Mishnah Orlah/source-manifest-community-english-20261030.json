@@ -1,0 +1,59 @@
+{
+  "generatedAt": "2026-10-30T03:33:22.209Z",
+  "work": "Bartenura on Mishnah Orlah",
+  "edition": {
+    "name": "Sefaria Community Translation",
+    "language": "English",
+    "actualLanguage": "en",
+    "path": "Sefaria Community Translation",
+    "versionTitle": "Sefaria Community Translation",
+    "source": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim%20on%20Mishnah/Bartenura/Seder%20Zeraim/Bartenura%20on%20Mishnah%20Orlah/English/Sefaria%20Community%20Translation.json",
+    "versionSource": "https://www.sefaria.org",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Ovadiah of Bartenura, original commentary; Sefaria Community contributors, Bartenura on Mishnah Orlah, Sefaria Community Translation (CC0 1.0).",
+    "changes": "English source words preserved. Each source chapter/Mishnah/commentary-entry coordinate maps to its matching retained original entry after exact Hebrew chapter-text equality checks; missing English positions remain empty. Source placeholders or coordinates without an original entry are excluded and logged. No OCR or newly generated translation.",
+    "coverageStatus": "Partial community translation; only exact source-entry positions listed in source-manifest-community-english-20261030.json are available",
+    "sourceRawSha256": "49decf1e8d3b76d731be504b19711f49f0db59082d6a575122fed69dfac12a1f",
+    "licenseEvidenceUrl": "https://www.sefaria.org/api/texts/versions/Bartenura%20on%20Mishnah%20Orlah",
+    "licenseEvidenceSha256": "368bffbe70407d9022e92ca607c76ce9379e6d5d0e7d96770d8cf78fd5171460"
+  },
+  "sourceFile": "Amudi/data/rights/english-candidate-review-20261030/70ac9c510f31b82edb46.json",
+  "originalMappingSource": {
+    "url": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim on Mishnah/Bartenura/Seder Zeraim/Bartenura on Mishnah Orlah/Hebrew/On Your Way.json",
+    "sha256": "319ed81d382738a474623a8c290257352f8e5f62314ef17f342d63d34d2c0557",
+    "versionTitle": "On Your Way",
+    "allRetainedOriginalChaptersExactlyMatched": true
+  },
+  "positions": [
+    {
+      "chapter": 2,
+      "sourcePosition": [
+        2,
+        2,
+        4
+      ],
+      "readerParagraph": 12,
+      "textSha256": "9606de302669cb6f89df60962b794c285f0426ff3f6f2f9ccccfc861c74c6f4d"
+    }
+  ],
+  "unmappedSourceEntries": [],
+  "chapterFiles": [
+    {
+      "chapter": 1,
+      "file": "Sefaria Community Translation/1.json",
+      "sha256": "e4098eb6078e17d36e5f1444d5b815209eaaa55bbc451007eeae13ad32e187f2"
+    },
+    {
+      "chapter": 2,
+      "file": "Sefaria Community Translation/2.json",
+      "sha256": "3dad486aefca8c6a6b3d03042b8f64f324c84c013ab370a9151276cb75bb069f"
+    },
+    {
+      "chapter": 3,
+      "file": "Sefaria Community Translation/3.json",
+      "sha256": "8f6fe959323f6eb997de86b13c1a7cf1af28e2722f952c8f4acfefba1368f238"
+    }
+  ],
+  "scope": "A supplemental partial English edition. Existing translations and all Hebrew files are unchanged."
+}

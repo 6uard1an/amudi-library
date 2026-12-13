@@ -2087,7 +2087,10 @@
         "attribution": "Malbim; Sefaria Export; Hebrew Wikisource contributors. Exact pages, revisions and contributor-history links are listed in source-manifest.json. Passage links: Sefaria links dataset, CC BY 4.0.",
         "changes": "Selected source paragraphs with matching Hebrew-letter or complete ordered Hebrew-word sequences on Wikisource verse pages and matching provider references or unambiguous single-verse page titles; preserved source wording and punctuation and reorganized by Bible verse. No OCR or translation. Sefaria labels its export Public Domain; this edition is conservatively distributed under CC BY-SA 4.0.",
         "sourceManifestPath": "Tanakh/Commentaries/malbim-leviticus-open-excerpts/source-manifest.json",
-        "coverageStatus": "Partial: 733 source-matched excerpts from nine parashot. Some source punctuation and editorial additions may differ from the current Wikisource pages."
+        "coverageStatus": "Partial: 733 source-matched excerpts from nine parashot. Some source punctuation and editorial additions may differ from the current Wikisource pages.",
+        "licenseEvidenceUrl": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+        "verifiedAt": "2026-11-25",
+        "rightsStatus": "CC BY-SA 4.0 (free with attribution, share-alike; Sefaria label: Public Domain)"
       },
       "coverageStatus": "Partial: 733 source-matched excerpts from nine parashot. Some source punctuation and editorial additions may differ from the current Wikisource pages."
     }

@@ -1,0 +1,22 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Torat Emet 363",
+  "reason": "the old source (Torat Emet) allows only non-commercial use"
+ },
+ "source": "https://storage.googleapis.com/sefaria-export/json/Halakhah/Mishneh%20Torah/Sefer%20Korbanot/Mishneh%20Torah,%20Firstlings/Hebrew/Wikisource%20Mishneh%20Torah.json",
+ "versionTitle": "Wikisource Mishneh Torah",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "רמב\"ם הלכות בכורות א",
+   "revisionId": 279441,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=279441"
+  }
+ ],
+ "emptyPassages": [],
+ "changes": "Page markup, headings and notes removed; text divided into Amudi passages; words unchanged.",
+ "builtAt": "2026-12-10"
+}

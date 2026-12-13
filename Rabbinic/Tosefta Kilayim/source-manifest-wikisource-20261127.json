@@ -1,0 +1,47 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Tosefta Kilayim",
+  "versionSource": "http://www.mechon-mamre.org/b/f/f14.htm",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "תוספתא/כלאים/א",
+   "revisionId": 1080617,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1080617",
+   "textSha256": "c7008520633125a550641996a4b94c300e970acf07fff0864a46b9ddb8b73067"
+  },
+  {
+   "title": "תוספתא/כלאים/ב",
+   "revisionId": 579771,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=579771",
+   "textSha256": "5b459285e8eefd9e65ed6437d664e04489a59373686b0e43c02dac6b6d4a494d"
+  },
+  {
+   "title": "תוספתא/כלאים/ג",
+   "revisionId": 579773,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=579773",
+   "textSha256": "6540149072af8b77ec99a7968874d9df2d7eb09124a11364efd7560b039a1205"
+  },
+  {
+   "title": "תוספתא/כלאים/ד",
+   "revisionId": 739631,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=739631",
+   "textSha256": "2a50b3517ab03b96a833345f2c8d4d98c099d492df564da73c3e1460c301d470"
+  },
+  {
+   "title": "תוספתא/כלאים/ה",
+   "revisionId": 739621,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=739621",
+   "textSha256": "e1f678fdf83bf46f9dc206b8c99cdb84043fd459598ecf1a8882d47706ee8bbc"
+  }
+ ],
+ "passages": 70,
+ "filledFromWikisource": 70,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

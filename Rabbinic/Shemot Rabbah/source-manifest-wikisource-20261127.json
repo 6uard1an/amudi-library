@@ -1,0 +1,812 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Daat Shemot Rabbah",
+  "versionSource": "http://www.daat.ac.il/daat/tanach/raba2/1.htm",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "שמות רבה א",
+   "revisionId": 503716,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=503716",
+   "sections": [
+    "שמות רבה א א",
+    "שמות רבה א ב",
+    "שמות רבה א ג",
+    "שמות רבה א ד",
+    "שמות רבה א ה",
+    "שמות רבה א ו",
+    "שמות רבה א ז",
+    "שמות רבה א ח",
+    "שמות רבה א ט",
+    "שמות רבה א י",
+    "שמות רבה א יא",
+    "שמות רבה א יב",
+    "שמות רבה א יג",
+    "שמות רבה א יד",
+    "שמות רבה א טו",
+    "שמות רבה א טז",
+    "שמות רבה א יז",
+    "שמות רבה א יח",
+    "שמות רבה א יט",
+    "שמות רבה א כ",
+    "שמות רבה א כא",
+    "שמות רבה א כב",
+    "שמות רבה א כג",
+    "שמות רבה א כד",
+    "שמות רבה א כה",
+    "שמות רבה א כו",
+    "שמות רבה א כז",
+    "שמות רבה א כח",
+    "שמות רבה א כט",
+    "שמות רבה א ל",
+    "שמות רבה א לא",
+    "שמות רבה א לב",
+    "שמות רבה א לג",
+    "שמות רבה א לד",
+    "שמות רבה א לה",
+    "שמות רבה א לו"
+   ]
+  },
+  {
+   "title": "שמות רבה ב",
+   "revisionId": 365146,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365146",
+   "sections": [
+    "שמות רבה ב א",
+    "שמות רבה ב ב",
+    "שמות רבה ב ג",
+    "שמות רבה ב ד",
+    "שמות רבה ב ה",
+    "שמות רבה ב ו"
+   ]
+  },
+  {
+   "title": "שמות רבה ג",
+   "revisionId": 503736,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=503736",
+   "sections": [
+    "שמות רבה ג א",
+    "שמות רבה ג ב",
+    "שמות רבה ג ג",
+    "שמות רבה ג ד",
+    "שמות רבה ג ה",
+    "שמות רבה ג ו",
+    "שמות רבה ג ז",
+    "שמות רבה ג ח",
+    "שמות רבה ג ט",
+    "שמות רבה ג י",
+    "שמות רבה ג יא",
+    "שמות רבה ג יב",
+    "שמות רבה ג יג",
+    "שמות רבה ג יד",
+    "שמות רבה ג טו",
+    "שמות רבה ג טז",
+    "שמות רבה ג יז"
+   ]
+  },
+  {
+   "title": "שמות רבה ד",
+   "revisionId": 503753,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=503753",
+   "sections": [
+    "שמות רבה ד א",
+    "שמות רבה ד ב",
+    "שמות רבה ד ג",
+    "שמות רבה ד ד"
+   ]
+  },
+  {
+   "title": "שמות רבה ה",
+   "revisionId": 503758,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=503758",
+   "sections": [
+    "שמות רבה ה א",
+    "שמות רבה ה ב",
+    "שמות רבה ה ג",
+    "שמות רבה ה ד",
+    "שמות רבה ה ה",
+    "שמות רבה ה ו",
+    "שמות רבה ה ז",
+    "שמות רבה ה ח",
+    "שמות רבה ה ט",
+    "שמות רבה ה י",
+    "שמות רבה ה יא",
+    "שמות רבה ה יב",
+    "שמות רבה ה יג",
+    "שמות רבה ה יד",
+    "שמות רבה ה טו",
+    "שמות רבה ה טז",
+    "שמות רבה ה יז",
+    "שמות רבה ה יח",
+    "שמות רבה ה יט",
+    "שמות רבה ה כ",
+    "שמות רבה ה כא",
+    "שמות רבה ה כב",
+    "שמות רבה ה כג"
+   ]
+  },
+  {
+   "title": "שמות רבה ו",
+   "revisionId": 365018,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365018",
+   "sections": [
+    "שמות רבה ו א",
+    "שמות רבה ו ב",
+    "שמות רבה ו ג",
+    "שמות רבה ו ד",
+    "שמות רבה ו ה"
+   ]
+  },
+  {
+   "title": "שמות רבה ז",
+   "revisionId": 365019,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365019",
+   "sections": [
+    "שמות רבה ז א",
+    "שמות רבה ז ב",
+    "שמות רבה ז ג",
+    "שמות רבה ז ד",
+    "שמות רבה ז ה"
+   ]
+  },
+  {
+   "title": "שמות רבה ח",
+   "revisionId": 365026,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365026",
+   "sections": [
+    "שמות רבה ח א",
+    "שמות רבה ח ב",
+    "שמות רבה ח ג"
+   ]
+  },
+  {
+   "title": "שמות רבה ט",
+   "revisionId": 365027,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365027",
+   "sections": [
+    "שמות רבה ט א",
+    "שמות רבה ט ב",
+    "שמות רבה ט ג",
+    "שמות רבה ט ד",
+    "שמות רבה ט ה",
+    "שמות רבה ט ו",
+    "שמות רבה ט ז",
+    "שמות רבה ט ח",
+    "שמות רבה ט ט",
+    "שמות רבה ט י",
+    "שמות רבה ט יא",
+    "שמות רבה ט יב",
+    "שמות רבה ט יג"
+   ]
+  },
+  {
+   "title": "שמות רבה י",
+   "revisionId": 365032,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365032",
+   "sections": [
+    "שמות רבה י א",
+    "שמות רבה י ב",
+    "שמות רבה י ג",
+    "שמות רבה י ד",
+    "שמות רבה י ה",
+    "שמות רבה י ו",
+    "שמות רבה י ז"
+   ]
+  },
+  {
+   "title": "שמות רבה יא",
+   "revisionId": 365041,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365041",
+   "sections": [
+    "שמות רבה יא א",
+    "שמות רבה יא ב",
+    "שמות רבה יא ג",
+    "שמות רבה יא ד",
+    "שמות רבה יא ה",
+    "שמות רבה יא ו"
+   ]
+  },
+  {
+   "title": "שמות רבה יב",
+   "revisionId": 365057,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365057",
+   "sections": [
+    "שמות רבה יב א",
+    "שמות רבה יב ב",
+    "שמות רבה יב ג",
+    "שמות רבה יב ד",
+    "שמות רבה יב ה",
+    "שמות רבה יב ו",
+    "שמות רבה יב ז"
+   ]
+  },
+  {
+   "title": "שמות רבה יג",
+   "revisionId": 267876,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=267876",
+   "sections": [
+    "שמות רבה יג א",
+    "שמות רבה יג ב",
+    "שמות רבה יג ג",
+    "שמות רבה יג ד",
+    "שמות רבה יג ה",
+    "שמות רבה יג ו",
+    "שמות רבה יג ז"
+   ]
+  },
+  {
+   "title": "שמות רבה יד",
+   "revisionId": 267877,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=267877",
+   "sections": [
+    "שמות רבה יד א",
+    "שמות רבה יד ב",
+    "שמות רבה יד ג",
+    "שמות רבה יד ד"
+   ]
+  },
+  {
+   "title": "שמות רבה טו",
+   "revisionId": 365412,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365412",
+   "sections": [
+    "שמות רבה טו א",
+    "שמות רבה טו ב",
+    "שמות רבה טו ג",
+    "שמות רבה טו ד",
+    "שמות רבה טו ה",
+    "שמות רבה טו ו",
+    "שמות רבה טו ז",
+    "שמות רבה טו ח",
+    "שמות רבה טו ט",
+    "שמות רבה טו י",
+    "שמות רבה טו יא",
+    "שמות רבה טו יב",
+    "שמות רבה טו יג",
+    "שמות רבה טו יד",
+    "שמות רבה טו טו",
+    "שמות רבה טו טז",
+    "שמות רבה טו יז",
+    "שמות רבה טו יח",
+    "שמות רבה טו יט",
+    "שמות רבה טו כ",
+    "שמות רבה טו כא",
+    "שמות רבה טו כב",
+    "שמות רבה טו כג",
+    "שמות רבה טו כד",
+    "שמות רבה טו כה",
+    "שמות רבה טו כו",
+    "שמות רבה טו כז",
+    "שמות רבה טו כח",
+    "שמות רבה טו כט",
+    "שמות רבה טו ל",
+    "שמות רבה טו לא"
+   ]
+  },
+  {
+   "title": "שמות רבה טז",
+   "revisionId": 365413,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365413",
+   "sections": [
+    "שמות רבה טז א",
+    "שמות רבה טז ב",
+    "שמות רבה טז ג",
+    "שמות רבה טז ד"
+   ]
+  },
+  {
+   "title": "שמות רבה יז",
+   "revisionId": 253606,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=253606",
+   "sections": [
+    "שמות רבה יז א",
+    "שמות רבה יז ב",
+    "שמות רבה יז ג",
+    "שמות רבה יז ד",
+    "שמות רבה יז ה"
+   ]
+  },
+  {
+   "title": "שמות רבה יח",
+   "revisionId": 504004,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=504004",
+   "sections": [
+    "שמות רבה יח א",
+    "שמות רבה יח ב",
+    "שמות רבה יח ג",
+    "שמות רבה יח ד",
+    "שמות רבה יח ה",
+    "שמות רבה יח ו",
+    "שמות רבה יח ז",
+    "שמות רבה יח ח",
+    "שמות רבה יח ט",
+    "שמות רבה יח י",
+    "שמות רבה יח יא",
+    "שמות רבה יח יב"
+   ]
+  },
+  {
+   "title": "שמות רבה יט",
+   "revisionId": 504019,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=504019",
+   "sections": [
+    "שמות רבה יט א",
+    "שמות רבה יט ב",
+    "שמות רבה יט ג",
+    "שמות רבה יט ד",
+    "שמות רבה יט ה",
+    "שמות רבה יט ו",
+    "שמות רבה יט ז",
+    "שמות רבה יט ח"
+   ]
+  },
+  {
+   "title": "שמות רבה כ",
+   "revisionId": 365743,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365743",
+   "sections": [
+    "שמות רבה כ א",
+    "שמות רבה כ ב",
+    "שמות רבה כ ג",
+    "שמות רבה כ ד",
+    "שמות רבה כ ה",
+    "שמות רבה כ ו",
+    "שמות רבה כ ז",
+    "שמות רבה כ ח",
+    "שמות רבה כ ט",
+    "שמות רבה כ י",
+    "שמות רבה כ יא",
+    "שמות רבה כ יב",
+    "שמות רבה כ יג",
+    "שמות רבה כ יד",
+    "שמות רבה כ טו",
+    "שמות רבה כ טז",
+    "שמות רבה כ יז",
+    "שמות רבה כ יח",
+    "שמות רבה כ יט"
+   ]
+  },
+  {
+   "title": "שמות רבה כא",
+   "revisionId": 365747,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365747",
+   "sections": [
+    "שמות רבה כא א",
+    "שמות רבה כא ב",
+    "שמות רבה כא ג",
+    "שמות רבה כא ד",
+    "שמות רבה כא ה",
+    "שמות רבה כא ו",
+    "שמות רבה כא ז",
+    "שמות רבה כא ח",
+    "שמות רבה כא ט",
+    "שמות רבה כא י",
+    "שמות רבה כא יא"
+   ]
+  },
+  {
+   "title": "שמות רבה כב",
+   "revisionId": 365748,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365748",
+   "sections": [
+    "שמות רבה כב א",
+    "שמות רבה כב ב",
+    "שמות רבה כב ג"
+   ]
+  },
+  {
+   "title": "שמות רבה כג",
+   "revisionId": 254052,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=254052",
+   "sections": [
+    "שמות רבה כג א",
+    "שמות רבה כג ב",
+    "שמות רבה כג ג",
+    "שמות רבה כג ד",
+    "שמות רבה כג ה",
+    "שמות רבה כג ו",
+    "שמות רבה כג ז",
+    "שמות רבה כג ח",
+    "שמות רבה כג ט",
+    "שמות רבה כג י",
+    "שמות רבה כג יא",
+    "שמות רבה כג יב",
+    "שמות רבה כג יג",
+    "שמות רבה כג יד",
+    "שמות רבה כג טו"
+   ]
+  },
+  {
+   "title": "שמות רבה כד",
+   "revisionId": 254139,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=254139",
+   "sections": [
+    "שמות רבה כד א",
+    "שמות רבה כד ב",
+    "שמות רבה כד ג",
+    "שמות רבה כד ד"
+   ]
+  },
+  {
+   "title": "שמות רבה כה",
+   "revisionId": 365750,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=365750",
+   "sections": [
+    "שמות רבה כה א",
+    "שמות רבה כה ב",
+    "שמות רבה כה ג",
+    "שמות רבה כה ד",
+    "שמות רבה כה ה",
+    "שמות רבה כה ו",
+    "שמות רבה כה ז",
+    "שמות רבה כה ח",
+    "שמות רבה כה ט",
+    "שמות רבה כה י",
+    "שמות רבה כה יא",
+    "שמות רבה כה יב"
+   ]
+  },
+  {
+   "title": "שמות רבה כו",
+   "revisionId": 254161,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=254161",
+   "sections": [
+    "שמות רבה כו א",
+    "שמות רבה כו ב",
+    "שמות רבה כו ג"
+   ]
+  },
+  {
+   "title": "שמות רבה כז",
+   "revisionId": 366093,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=366093",
+   "sections": [
+    "שמות רבה כז א",
+    "שמות רבה כז ב",
+    "שמות רבה כז ג",
+    "שמות רבה כז ד",
+    "שמות רבה כז ה",
+    "שמות רבה כז ו",
+    "שמות רבה כז ז",
+    "שמות רבה כז ח",
+    "שמות רבה כז ט"
+   ]
+  },
+  {
+   "title": "שמות רבה כח",
+   "revisionId": 258790,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=258790",
+   "sections": [
+    "שמות רבה כח א",
+    "שמות רבה כח ב",
+    "שמות רבה כח ג",
+    "שמות רבה כח ד",
+    "שמות רבה כח ה",
+    "שמות רבה כח ו"
+   ]
+  },
+  {
+   "title": "שמות רבה כט",
+   "revisionId": 258791,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=258791",
+   "sections": [
+    "שמות רבה כט א",
+    "שמות רבה כט ב",
+    "שמות רבה כט ג",
+    "שמות רבה כט ד",
+    "שמות רבה כט ה",
+    "שמות רבה כט ו",
+    "שמות רבה כט ז",
+    "שמות רבה כט ח",
+    "שמות רבה כט ט"
+   ]
+  },
+  {
+   "title": "שמות רבה ל",
+   "revisionId": 366733,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=366733",
+   "sections": [
+    "שמות רבה ל א",
+    "שמות רבה ל ב",
+    "שמות רבה ל ג",
+    "שמות רבה ל ד",
+    "שמות רבה ל ה",
+    "שמות רבה ל ו",
+    "שמות רבה ל ז",
+    "שמות רבה ל ח",
+    "שמות רבה ל ט",
+    "שמות רבה ל י",
+    "שמות רבה ל יא",
+    "שמות רבה ל יב",
+    "שמות רבה ל יג",
+    "שמות רבה ל יד",
+    "שמות רבה ל טו",
+    "שמות רבה ל טז",
+    "שמות רבה ל יז",
+    "שמות רבה ל יח",
+    "שמות רבה ל יט",
+    "שמות רבה ל כ",
+    "שמות רבה ל כא",
+    "שמות רבה ל כב",
+    "שמות רבה ל כג",
+    "שמות רבה ל כד"
+   ]
+  },
+  {
+   "title": "שמות רבה לא",
+   "revisionId": 366734,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=366734",
+   "sections": [
+    "שמות רבה לא א",
+    "שמות רבה לא ב",
+    "שמות רבה לא ג",
+    "שמות רבה לא ד",
+    "שמות רבה לא ה",
+    "שמות רבה לא ו",
+    "שמות רבה לא ז",
+    "שמות רבה לא ח",
+    "שמות רבה לא ט",
+    "שמות רבה לא י",
+    "שמות רבה לא יא",
+    "שמות רבה לא יב",
+    "שמות רבה לא יג",
+    "שמות רבה לא יד",
+    "שמות רבה לא טו",
+    "שמות רבה לא טז",
+    "שמות רבה לא יז"
+   ]
+  },
+  {
+   "title": "שמות רבה לב",
+   "revisionId": 366735,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=366735",
+   "sections": [
+    "שמות רבה לב א",
+    "שמות רבה לב ב",
+    "שמות רבה לב ג",
+    "שמות רבה לב ד",
+    "שמות רבה לב ה",
+    "שמות רבה לב ו",
+    "שמות רבה לב ז",
+    "שמות רבה לב ח",
+    "שמות רבה לב ט"
+   ]
+  },
+  {
+   "title": "שמות רבה לג",
+   "revisionId": 366736,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=366736",
+   "sections": [
+    "שמות רבה לג א",
+    "שמות רבה לג ב",
+    "שמות רבה לג ג",
+    "שמות רבה לג ד",
+    "שמות רבה לג ה",
+    "שמות רבה לג ו",
+    "שמות רבה לג ז",
+    "שמות רבה לג ח"
+   ]
+  },
+  {
+   "title": "שמות רבה לד",
+   "revisionId": 367048,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=367048",
+   "sections": [
+    "שמות רבה לד א",
+    "שמות רבה לד ב",
+    "שמות רבה לד ג"
+   ]
+  },
+  {
+   "title": "שמות רבה לה",
+   "revisionId": 261479,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=261479",
+   "sections": [
+    "שמות רבה לה א",
+    "שמות רבה לה ב",
+    "שמות רבה לה ג",
+    "שמות רבה לה ד",
+    "שמות רבה לה ה",
+    "שמות רבה לה ו"
+   ]
+  },
+  {
+   "title": "שמות רבה לו",
+   "revisionId": 262675,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=262675",
+   "sections": [
+    "שמות רבה לו א",
+    "שמות רבה לו ב",
+    "שמות רבה לו ג",
+    "שמות רבה לו ד"
+   ]
+  },
+  {
+   "title": "שמות רבה לז",
+   "revisionId": 262670,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=262670",
+   "sections": [
+    "שמות רבה לז א",
+    "שמות רבה לז ב",
+    "שמות רבה לז ג",
+    "שמות רבה לז ד"
+   ]
+  },
+  {
+   "title": "שמות רבה לח",
+   "revisionId": 262687,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=262687",
+   "sections": [
+    "שמות רבה לח א",
+    "שמות רבה לח ב",
+    "שמות רבה לח ג",
+    "שמות רבה לח ד",
+    "שמות רבה לח ה",
+    "שמות רבה לח ו",
+    "שמות רבה לח ז",
+    "שמות רבה לח ח",
+    "שמות רבה לח ט"
+   ]
+  },
+  {
+   "title": "שמות רבה לט",
+   "revisionId": 264387,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=264387",
+   "sections": [
+    "שמות רבה לט א"
+   ]
+  },
+  {
+   "title": "שמות רבה מ",
+   "revisionId": 504353,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=504353",
+   "sections": [
+    "שמות רבה מ א",
+    "שמות רבה מ ב",
+    "שמות רבה מ ג",
+    "שמות רבה מ ד"
+   ]
+  },
+  {
+   "title": "שמות רבה מא",
+   "revisionId": 504354,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=504354",
+   "sections": [
+    "שמות רבה מא ג",
+    "שמות רבה מא ז"
+   ]
+  },
+  {
+   "title": "שמות רבה מב",
+   "revisionId": 504362,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=504362",
+   "sections": [
+    "שמות רבה מב א",
+    "שמות רבה מב ב",
+    "שמות רבה מב ג",
+    "שמות רבה מב ד",
+    "שמות רבה מב ה",
+    "שמות רבה מב ט"
+   ]
+  },
+  {
+   "title": "שמות רבה מג",
+   "revisionId": 504372,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=504372",
+   "sections": [
+    "שמות רבה מג ט"
+   ]
+  },
+  {
+   "title": "שמות רבה מד",
+   "revisionId": 504382,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=504382",
+   "sections": [
+    "שמות רבה מד י"
+   ]
+  },
+  {
+   "title": "שמות רבה מה",
+   "revisionId": 504393,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=504393",
+   "sections": [
+    "שמות רבה מה ה",
+    "שמות רבה מה ו"
+   ]
+  },
+  {
+   "title": "שמות רבה מו",
+   "revisionId": 504400,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=504400",
+   "sections": [
+    "שמות רבה מו ה"
+   ]
+  },
+  {
+   "title": "שמות רבה מז",
+   "revisionId": 504406,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=504406",
+   "sections": [
+    "שמות רבה מז א",
+    "שמות רבה מז ב",
+    "שמות רבה מז ג",
+    "שמות רבה מז ד",
+    "שמות רבה מז ה",
+    "שמות רבה מז ו",
+    "שמות רבה מז ז",
+    "שמות רבה מז ח",
+    "שמות רבה מז ט"
+   ]
+  },
+  {
+   "title": "שמות רבה מח",
+   "revisionId": 368031,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=368031",
+   "sections": [
+    "שמות רבה מח א",
+    "שמות רבה מח ב",
+    "שמות רבה מח ג",
+    "שמות רבה מח ד",
+    "שמות רבה מח ה",
+    "שמות רבה מח ו"
+   ]
+  },
+  {
+   "title": "שמות רבה מט",
+   "revisionId": 268572,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=268572",
+   "sections": [
+    "שמות רבה מט א",
+    "שמות רבה מט ב"
+   ]
+  },
+  {
+   "title": "שמות רבה נ",
+   "revisionId": 268576,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=268576",
+   "sections": [
+    "שמות רבה נ א",
+    "שמות רבה נ ב",
+    "שמות רבה נ ג",
+    "שמות רבה נ ד",
+    "שמות רבה נ ה"
+   ]
+  },
+  {
+   "title": "שמות רבה נא",
+   "revisionId": 268587,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=268587",
+   "sections": [
+    "שמות רבה נא א",
+    "שמות רבה נא ב",
+    "שמות רבה נא ג",
+    "שמות רבה נא ד",
+    "שמות רבה נא ה",
+    "שמות רבה נא ו",
+    "שמות רבה נא ז",
+    "שמות רבה נא ח"
+   ]
+  },
+  {
+   "title": "שמות רבה נב",
+   "revisionId": 268737,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=268737",
+   "sections": [
+    "שמות רבה נב א",
+    "שמות רבה נב ב",
+    "שמות רבה נב ג",
+    "שמות רבה נב ד",
+    "שמות רבה נב ה"
+   ]
+  }
+ ],
+ "passages": 460,
+ "filledFromWikisource": 422,
+ "emptyPassages": 38,
+ "builtAt": "2026-11-27"
+}

@@ -1,0 +1,77 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Tosefta Terumot",
+  "versionSource": "http://www.mechon-mamre.org/b/f/f16.htm",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "תוספתא/תרומות/א",
+   "revisionId": 581794,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=581794",
+   "textSha256": "e6e16914de5d73f0922d531fba005db591da9028dc1ccc178f1b2b5fb079a9e7"
+  },
+  {
+   "title": "תוספתא/תרומות/ב",
+   "revisionId": 581795,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=581795",
+   "textSha256": "f2f870ebf56ed365d3cc041fcb8f6f35b4c438870ad10ee946f413f63b50114b"
+  },
+  {
+   "title": "תוספתא/תרומות/ג",
+   "revisionId": 581796,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=581796",
+   "textSha256": "fa9e5360a4ac41c192df7e26ead217ff946b7d0d18d331d0a10763efc88c914e"
+  },
+  {
+   "title": "תוספתא/תרומות/ד",
+   "revisionId": 581797,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=581797",
+   "textSha256": "766bc21286a20f405b6a60d89607e06390860f89dc7831b836a5cd6f43c1af46"
+  },
+  {
+   "title": "תוספתא/תרומות/ה",
+   "revisionId": 581798,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=581798",
+   "textSha256": "ab48e0a1d8b75e5e7201222ef6b96928f7816e4cb505ef6330767b3537bee0e2"
+  },
+  {
+   "title": "תוספתא/תרומות/ו",
+   "revisionId": 581799,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=581799",
+   "textSha256": "774f8916b738c475da5e77426fd510e65853653eb42fbc3d03aefba064c55670"
+  },
+  {
+   "title": "תוספתא/תרומות/ז",
+   "revisionId": 742128,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=742128",
+   "textSha256": "14602e15955a707204c4257c35c8a3c68d4306a4b2f418842510e377f66c98be"
+  },
+  {
+   "title": "תוספתא/תרומות/ח",
+   "revisionId": 676151,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=676151",
+   "textSha256": "29e3ba3be0dfafbc863275902b6501ac28f32d10b5202100d9008186dd29b9e2"
+  },
+  {
+   "title": "תוספתא/תרומות/ט",
+   "revisionId": 676150,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=676150",
+   "textSha256": "1040f5d6c65c354215931e213d5e713fefe816b1551d62ad57a77311eb15e8ac"
+  },
+  {
+   "title": "תוספתא/תרומות/י",
+   "revisionId": 676149,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=676149",
+   "textSha256": "12e984192cf9c1c7137740e6ab46d4006ef23372a92493be054abb8603d1b444"
+  }
+ ],
+ "passages": 168,
+ "filledFromWikisource": 168,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

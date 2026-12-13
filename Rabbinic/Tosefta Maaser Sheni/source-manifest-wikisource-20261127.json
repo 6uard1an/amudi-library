@@ -1,0 +1,47 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "Tosefta Maaser Sheini",
+  "versionSource": "http://www.mechon-mamre.org/b/f/f18.htm",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "title": "תוספתא/מעשר שני/א",
+   "revisionId": 821487,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=821487",
+   "textSha256": "8895c1f2aaa30b8d3b402a5f960f2beea3328d264785bb2834f7668876c8170d"
+  },
+  {
+   "title": "תוספתא/מעשר שני/ב",
+   "revisionId": 579483,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=579483",
+   "textSha256": "4c20d3a26af66db7976431f80726abd08df67f548f03d01a1749abde8383093a"
+  },
+  {
+   "title": "תוספתא/מעשר שני/ג",
+   "revisionId": 579484,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=579484",
+   "textSha256": "7864c3867df76de0d224fdb72d98bd178a301915558b99bc72539f58acf37788"
+  },
+  {
+   "title": "תוספתא/מעשר שני/ד",
+   "revisionId": 579485,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=579485",
+   "textSha256": "be72b0b61391a40b2e6aae89d8af7f71b1fed4e5995361066a82b2ba4a007088"
+  },
+  {
+   "title": "תוספתא/מעשר שני/ה",
+   "revisionId": 579489,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=579489",
+   "textSha256": "4ef101daf0c8457764fbdb595362868b301cb78d777383651282604034a345bc"
+  }
+ ],
+ "passages": 89,
+ "filledFromWikisource": 89,
+ "emptyPassages": 0,
+ "builtAt": "2026-11-27"
+}

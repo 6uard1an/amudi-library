@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "parentPath": "Rabbinic/Bartenura on Mishnah Ketubot",
+  "translationPath": "Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020",
+  "source": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim on Mishnah/Bartenura/Seder Nashim/Bartenura on Mishnah Ketubot/English/Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020.json",
+  "license": "CC-BY",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "attribution": "Bartenura on Mishnah Ketubot; Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; supplied by Sefaria Export under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).",
+  "changes": "Existing English passages repositioned to matching Hebrew source coordinates; untranslated positions remain blank.",
+  "chapterFingerprints": {
+    "1": {
+      "original": "694e440026ac5a2bf813df1a79d3042addd82e5a6c5486a7b46bab050c0751ff",
+      "translation": "d6e6c0185939af4e5a756eaa1ad58269be00508d652bc6224a5ae8878709eb6f"
+    },
+    "2": {
+      "original": "9b0bea3cdb2d4f6d0cf68fb1ce7430698e6e766c713e0c044f6aebef1714b11b",
+      "translation": "5e101cc7e72b1264607eabae6863f6e57b8ecb24841cce48e8a009e72575c2b9"
+    },
+    "3": {
+      "original": "c1d24b7e335a2d764e47919e0c15306b61610e5bfd3224f1e5809e306f8f7712",
+      "translation": "f7dc37782323a98ea7e6d2b1acd8bc5387a7d2c7c1c6efe82944547cafba345e"
+    },
+    "4": {
+      "original": "0d63c0509e12d048c4437b51b25a9c6bd2d2f4bcb9e98ce59f9a0d303add8185",
+      "translation": "312357ccc1689b53b1cc0a8ec1efb6e0dcfd74b2c2d7c03d8aa28ac8f696de2e"
+    },
+    "5": {
+      "original": "73b6fca1b68c416e45e98a175ffdb4234af1e78736e40565fcb1e3d0368da5f1",
+      "translation": "4527616184757c0292de5db48bbc7104ea9c6cd091fbdce3acdf66b289464ab6"
+    },
+    "6": {
+      "original": "ab91e5dd0b601005d4fce85b520db511d8d98cb4b7b9b65fac9128a54ee7f43f",
+      "translation": "6196295dce4c9ab7020b1fe5397ca64284587201c42660cd12de4702cab956d4"
+    },
+    "7": {
+      "original": "48e55b4c53729747b1bf10e677dac5370fed4bb42220ceb60ef5385c0f7eb4c4",
+      "translation": "3615d03e09dab4292488815a58df8ff717d2d66b11acdc71c79b444c40ad42f3"
+    },
+    "8": {
+      "original": "0cdb0275cc473f274c797209f40913ba5ddf2c51885852af6533533dd6875442",
+      "translation": "d13b33145d011fd6078408f92e3af7cf10b2e8f3a50b66b48e61b2b525fbf007"
+    },
+    "9": {
+      "original": "e7255e73406590e0f5abfe41f67231feb05c880d6273c80f600900be3eebc9ce",
+      "translation": "646c1a9ead271d00027abfb368c723bd1a0d797ea85713ac2fd4a7be00f92cfb"
+    },
+    "10": {
+      "original": "4d3b9a4ec7bf3a7c44d6d7c3cd2d96c1caaea57e2c8874fe2a2b898e5edcf89b",
+      "translation": "1b503c51de7b79818a18583cce9d09b9c86aed3f6377deb8e8d11dfce45e5886"
+    },
+    "11": {
+      "original": "4de4590c0c6e205db77faf93c4fbacf51ec8d4f9b235813cf8a76bd7167181c8",
+      "translation": "7b75ecb41092dc1f064e8230dc4c2b2c91be7263a4c2d4a243ce757548aaf711"
+    },
+    "12": {
+      "original": "b52681df218dd332511527366cb6ad4c38f0597e2325bf3dbbd973a0c0eae5bc",
+      "translation": "31ce5f23f8b1efca0268a681c5ffe78ff3250ec288798a4fcefeea9e111658f8"
+    },
+    "13": {
+      "original": "d44f5bd6d9447bd21b01dc251f60a820b4bd93d160ce394fcdbd4ba0c55269a3",
+      "translation": "97b6e242acf00f57894d9ca5cc2872af93e9e6917d8cb9a237d5c8e2acf1b0b4"
+    }
+  },
+  "sourceSnapshot": "Amudi/data/rights/linked-english-coordinate-source-snapshots-20261106/bf0e52476396d57f",
+  "evidence": "Amudi/data/rights/shas-commentary-english-coordinate-repairs-20261106.json"
+}

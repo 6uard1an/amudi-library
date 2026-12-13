@@ -1,0 +1,16 @@
+{
+  "parentPath": "Rabbinic/Rashi on Keritot",
+  "translationPath": "Sefaria Community Translation (source-aligned)",
+  "chapterFingerprints": {
+    "10": {
+      "original": "a765323fc76ad68135ce71814dcfc4fab2c7b61cd5d681102696ad44e83147de",
+      "translation": "fd34a53e3a6e9084af169df2ec070f230e43ec22033a6151a9bf23600edb87a4"
+    }
+  },
+  "sourceEnglish": "https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim on Talmud/Rashi/Seder Kodashim/Rashi on Keritot/English/Sefaria Community Translation.json",
+  "sourceHebrew": "https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim on Talmud/Rashi/Seder Kodashim/Rashi on Keritot/Hebrew/Vilna Edition.json",
+  "license": "CC0 1.0",
+  "matchingMethod": "Provider nested coordinates matched to a unique local Hebrew passage after HTML, entity and whitespace normalization; two leading empty provider daf slots precede local chapter 1.",
+  "changes": "Aligned 1 CC0 source passages by nested source coordinates; added 0 newly matched passages, moved 0 misplaced passages, and withheld 0 without a unique Hebrew match. No OCR or translation performed.",
+  "limitations": "The alignment checks source text identity, not English translation quality, independent license authority or final release compliance."
+}

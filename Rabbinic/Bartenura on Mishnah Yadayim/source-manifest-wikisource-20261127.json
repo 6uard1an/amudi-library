@@ -1,0 +1,45 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על ידיים א",
+   "revisionId": 2876670,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2876670",
+   "textSha256": "45fde62821721f5981364e07c9a69d76d29e5e8a368455ad6a9a46f4dad2fe73"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על ידיים ב",
+   "revisionId": 2876684,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2876684",
+   "textSha256": "6719fc22c734d1e826caf3e55331a5bdb4cde1952bc4baf565ec61b27659a5c6"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על ידיים ג",
+   "revisionId": 2876697,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2876697",
+   "textSha256": "8b73165bca950b56a6abec93e9d08eaf4237813e028cc534d26752b2d8399f98"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על ידיים ד",
+   "revisionId": 2876711,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2876711",
+   "textSha256": "67d4ca17c0a17408d8f21d9dbb8df909ba60ae1ebfd60c9487dd159cfacf1404"
+  }
+ ],
+ "passages": 110,
+ "filledFromWikisource": 109,
+ "emptyPassages": 1,
+ "builtAt": "2026-11-27"
+}

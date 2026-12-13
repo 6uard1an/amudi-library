@@ -1,0 +1,101 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על חולין א",
+   "revisionId": 2797209,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2797209",
+   "textSha256": "bdbe7b39a673ec8af9cfe9cec103e0ad06ca8c9a26646f02b25de166c441243d"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על חולין ב",
+   "revisionId": 1429026,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429026",
+   "textSha256": "f41ba710e9c8eecf6c0fedeb398586c637101870874ce0a9fabda7a346059e88"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על חולין ג",
+   "revisionId": 1429031,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429031",
+   "textSha256": "1ebf857595ca5834c3baa7b851fa76f3b7a9103383a764591c498f0ba942093a"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על חולין ד",
+   "revisionId": 1429036,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429036",
+   "textSha256": "789548d047a0e600d6a9c5e8162b7fbb3ab3a6df0e99b359e7afdfada82563b4"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על חולין ה",
+   "revisionId": 1429041,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429041",
+   "textSha256": "eab0044246024ae30169e24e66c405173dc45c7b0c49455b9e1f3dcad5af884c"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על חולין ו",
+   "revisionId": 1429046,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429046",
+   "textSha256": "27c99ddbc97cba76926d46d8875b512910478864d0f4976e31d3a11978fec179"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על חולין ז",
+   "revisionId": 1429051,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429051",
+   "textSha256": "26b4cf7214c5e42325edc965454426aeb21e3b3e0ad0646cabafc6c69bb98e4d"
+  },
+  {
+   "chapter": 8,
+   "title": "ברטנורא על חולין ח",
+   "revisionId": 1429056,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429056",
+   "textSha256": "ac9cc33bffd54a4706ff7c8fe9b80b6e2a1264e8dd14eba3103037925133489a"
+  },
+  {
+   "chapter": 9,
+   "title": "ברטנורא על חולין ט",
+   "revisionId": 1429061,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429061",
+   "textSha256": "e08725fcec7b0899276d297df1fc19eb332168c38e71feaf3d75c735466beeb4"
+  },
+  {
+   "chapter": 10,
+   "title": "ברטנורא על חולין י",
+   "revisionId": 1429066,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429066",
+   "textSha256": "512717f927b40056b8b18e33c1c005553cc11b685187074e067806d3f65906cd"
+  },
+  {
+   "chapter": 11,
+   "title": "ברטנורא על חולין יא",
+   "revisionId": 1429071,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429071",
+   "textSha256": "a8b6eae0b43e410cef0eb2ae49a0e19c4337059f7039067caef124064e474fe1"
+  },
+  {
+   "chapter": 12,
+   "title": "ברטנורא על חולין יב",
+   "revisionId": 1429076,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429076",
+   "textSha256": "f45e1328d7cf5e64293c7011bdee6407c97eea8507e4aadf09bf410e38e81345"
+  }
+ ],
+ "passages": 521,
+ "filledFromWikisource": 520,
+ "emptyPassages": 1,
+ "builtAt": "2026-11-27"
+}

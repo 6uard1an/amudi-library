@@ -1,0 +1,45 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על חלה א",
+   "revisionId": 1427679,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427679",
+   "textSha256": "68405dbdba4d8d4800dc5af4eaac1c78a53bf4e14bc79c9fa3f431a9fff6255a"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על חלה ב",
+   "revisionId": 1726191,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1726191",
+   "textSha256": "86cfc416866518a18788d12a3b8845fb4933a5677ec7f4d100084c5dc586a16f"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על חלה ג",
+   "revisionId": 1427689,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427689",
+   "textSha256": "760d5e647782dcb6c7cd2ec5948d16d0cb6f6a77cc93c82e636e60baba3d191a"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על חלה ד",
+   "revisionId": 1427694,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1427694",
+   "textSha256": "b31e798f534c7bea1a9d5d669b3dfa7b1b9a05ec455fc6b2e65cc327af9b500d"
+  }
+ ],
+ "passages": 194,
+ "filledFromWikisource": 193,
+ "emptyPassages": 1,
+ "builtAt": "2026-11-27"
+}

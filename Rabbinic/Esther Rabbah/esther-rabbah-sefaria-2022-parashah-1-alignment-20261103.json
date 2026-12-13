@@ -1,0 +1,202 @@
+{
+  "baseBookPath": "Rabbinic/Esther Rabbah (Hebrew Wikisource)",
+  "baseChapter": 3,
+  "translationBookPath": "Rabbinic/Esther Rabbah",
+  "source": "https://storage.googleapis.com/sefaria-export/json/Midrash/Aggadah/Midrash%20Rabbah/Esther%20Rabbah/English/The%20Sefaria%20Midrash%20Rabbah%2C%202022.json",
+  "license": "CC BY 3.0 (provider license mapped in existing edition review)",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "attribution": "Esther Rabbah, The Sefaria Midrash Rabbah (2022), translator Joshua Schreier, managing editor Jason Rappoport, editors Michael Siev and Yaacov Francus, copy-editors Deborah Meghnagi Bailey and Ilana Sobel; Sefaria, https://www.sefaria.org.",
+  "method": "Matched parashah 1 sections 4–8 and 10–20 by section number, opening and subject. Source section 9 has no English text and is not aligned. Base section 20 text occupies reading block 45. First three source sections are not mapped because the retained Hebrew splits them across blocks.",
+  "pairs": [
+    {
+      "basePosition": 7,
+      "baseTextSha256": "176c9e0d557ca059dc7696e9bacd4ece019dbccd662b2e721e78775361d1a888",
+      "fragments": [
+        {
+          "translationChapter": 1,
+          "translationPosition": 1,
+          "translationTextSha256": "df5241a517ff74e8ca8e10503ee81005df08367c3a7501a2328665e87af6f1fa",
+          "start": 0,
+          "end": 1542
+        }
+      ]
+    },
+    {
+      "basePosition": 9,
+      "baseTextSha256": "02f4dcd8d66ba51252c235c121261141b63e9e4974aeb30454efb7fd60f21c24",
+      "fragments": [
+        {
+          "translationChapter": 1,
+          "translationPosition": 1,
+          "translationTextSha256": "df5241a517ff74e8ca8e10503ee81005df08367c3a7501a2328665e87af6f1fa",
+          "start": 1542,
+          "end": 3163
+        }
+      ]
+    },
+    {
+      "basePosition": 13,
+      "baseTextSha256": "c2c85416b78bb318e6ba7d6108122f0674002353a38b00b1966a96b451b2587f",
+      "fragments": [
+        {
+          "translationChapter": 1,
+          "translationPosition": 2,
+          "translationTextSha256": "9ad34f620fd4197abf6d6dbb6c94375385d841fd90ff171bbbc506ae81fa2601",
+          "start": 217,
+          "end": 562
+        }
+      ]
+    },
+    {
+      "basePosition": 15,
+      "baseTextSha256": "387cb4acc342e0da32972cef8b79ff6ea0a38824dd6fbd5c3ea259f3c0e254b1",
+      "fragments": [
+        {
+          "translationChapter": 1,
+          "translationPosition": 2,
+          "translationTextSha256": "9ad34f620fd4197abf6d6dbb6c94375385d841fd90ff171bbbc506ae81fa2601",
+          "start": 563,
+          "end": 884
+        }
+      ]
+    },
+    {
+      "basePosition": 17,
+      "baseTextSha256": "57a261713eb0864f17bf1a023ab1d670337441947b26c13ad1b0c081b6b0b9f5",
+      "fragments": [
+        {
+          "translationChapter": 1,
+          "translationPosition": 2,
+          "translationTextSha256": "9ad34f620fd4197abf6d6dbb6c94375385d841fd90ff171bbbc506ae81fa2601",
+          "start": 885,
+          "end": 1116
+        }
+      ]
+    },
+    {
+      "basePosition": 19,
+      "baseTextSha256": "86e19acefa33e9bc6d36963b303d281acaf18af16e82bf8d129f938c2863b8d2",
+      "fragments": [
+        {
+          "translationChapter": 1,
+          "translationPosition": 3,
+          "translationTextSha256": "3fb31f4fb77171d35a1c618ea9e770c83f847f2ed6b4ee7374de7b529f5d1266",
+          "start": 0,
+          "end": 362
+        }
+      ]
+    },
+    {
+      "basePosition": 27,
+      "baseTextSha256": "5e5e776dc26413b234af9e00e1be3c19c27c6d7635d7c86a1f5a23c75a8d436c",
+      "translationChapter": 1,
+      "translationPosition": 4,
+      "translationTextSha256": "c1dc963ecc0a24f1ce2ded7291fa62e6e076a5da549f773576e3e6c5f0775e61"
+    },
+    {
+      "basePosition": 28,
+      "baseTextSha256": "b0e7060425d3fb5cdec47434772e95f5b24b3a4209a5e6d3921e819a9b55b0aa",
+      "translationChapter": 1,
+      "translationPosition": 5,
+      "translationTextSha256": "c6258650dfa4608074535baf059198a3210fa2e0bfb444c5b39bb30a5a37a843"
+    },
+    {
+      "basePosition": 29,
+      "baseTextSha256": "cb4ade7a905c33a881ad96b900fa483feef1461b89eeeb0981336e128e48ffcb",
+      "translationChapter": 1,
+      "translationPosition": 6,
+      "translationTextSha256": "4a2bd758da81dbd2a93791dc784823c485de1cb80d674a9e1fdb201c59933215"
+    },
+    {
+      "basePosition": 30,
+      "baseTextSha256": "2cc55567f4ff5b9aeadde016c0094e506c5f2962212724733ea35f04307a022d",
+      "translationChapter": 1,
+      "translationPosition": 7,
+      "translationTextSha256": "77a88afff479497b336dddea77ca8895e06189662f175b5817330dc278b54def"
+    },
+    {
+      "basePosition": 31,
+      "baseTextSha256": "a4d9d2347c9441e72febdb5081aac8754b5a598a0bd4154f9de86eeffcf809c8",
+      "translationChapter": 1,
+      "translationPosition": 8,
+      "translationTextSha256": "3d867884893ce7d953e3585b2139b9726055ec087d483bf2a5e70c3af5ffe8e8"
+    },
+    {
+      "basePosition": 33,
+      "baseTextSha256": "85f0f8ab8f192735299f4dc23f8a2b0b3fe8d738c2675055f9a14c3be75db5e5",
+      "translationChapter": 1,
+      "translationPosition": 9,
+      "translationTextSha256": "35124c7ada96da58b094630566ec112254ffd10cb046905b8ac18fd1e60e56ab"
+    },
+    {
+      "basePosition": 34,
+      "baseTextSha256": "27d74e8ab536043bcf74c886dd5ad3e13e5eb902754f67158edb9df37dd14173",
+      "translationChapter": 1,
+      "translationPosition": 10,
+      "translationTextSha256": "df2bca08d7df7ad9fc0b94f8de9f86a2f99e02d24ede532165c5cad652add058"
+    },
+    {
+      "basePosition": 35,
+      "baseTextSha256": "abb83ceb24f947d8af048749d348c28cb8fc8aab5beab92d425512876e45cff3",
+      "translationChapter": 1,
+      "translationPosition": 11,
+      "translationTextSha256": "9c5ba301805b4512442c589fb9e26b42c254d0df289fe7000f5886ca44c4485f"
+    },
+    {
+      "basePosition": 36,
+      "baseTextSha256": "3ca6ade7788a4dcbe3059989dd189d9d518ffe119e492a0ed3cd7d0eac3088d6",
+      "translationChapter": 1,
+      "translationPosition": 12,
+      "translationTextSha256": "4414c33f561312e8240cd230e2081d6857e02fca111fd0eba5c867d4b302cb7e"
+    },
+    {
+      "basePosition": 37,
+      "baseTextSha256": "efe5def27d2f1dcc4eb28acb3776bbed6a894dacfc91b4b9def10a71400ba9f4",
+      "translationChapter": 1,
+      "translationPosition": 13,
+      "translationTextSha256": "c3d38a3c0ac9f33ecd9debd23e2ee2240ba9d7715f0faff5969cf047e0e6be64"
+    },
+    {
+      "basePosition": 38,
+      "baseTextSha256": "234e3e85f959456a07628f36c2e52eca43d5a1d18a31400528b12809e730645c",
+      "translationChapter": 1,
+      "translationPosition": 14,
+      "translationTextSha256": "4ee1559cab62f50b6acda80b10d327a31720977e4357dec3f6bbadf2e098ad24"
+    },
+    {
+      "basePosition": 39,
+      "baseTextSha256": "bed2d7ff7053a262549de9e6b4760963b179c47357a366f38f8d92542ca4c827",
+      "translationChapter": 1,
+      "translationPosition": 15,
+      "translationTextSha256": "069db6c7ca04dc9a88f747f5a146ab26758b7c23de0e9c889d0826b748899cec"
+    },
+    {
+      "basePosition": 40,
+      "baseTextSha256": "6bf8a7cae39de8fc347f24ee0e734e7cee12a7b1a527947d52281e9999163cc8",
+      "translationChapter": 1,
+      "translationPosition": 16,
+      "translationTextSha256": "ba1b2bf206aba7e1215a2f9305b6dcf137c9fb9d52a340654cc92fccd3dfcb8b"
+    },
+    {
+      "basePosition": 41,
+      "baseTextSha256": "e81021192316e6042784c858999f71e76736f0a310f73be13e3e43a915b11a38",
+      "translationChapter": 1,
+      "translationPosition": 17,
+      "translationTextSha256": "0016feacb201eb12ece422e2391b7638ae36ea7286ea183b15fa01665dfdfac7"
+    },
+    {
+      "basePosition": 42,
+      "baseTextSha256": "81499147372a3b70e24afc06054203a8e9eb58b7a6ab49a957558019932e99ab",
+      "translationChapter": 1,
+      "translationPosition": 18,
+      "translationTextSha256": "9c1af120b6231c64b643dec8277cdbeeae71b204687e7e82c98df5f5906823a9"
+    },
+    {
+      "basePosition": 45,
+      "baseTextSha256": "0f92593465403f4de1fc8e44714bf705b3349948b8598ee35c4e49f6fe399c5d",
+      "translationChapter": 1,
+      "translationPosition": 19,
+      "translationTextSha256": "005bc5377eb652d230254a7b619888c85632f091b70dbf75bd88438c67ce874a"
+    }
+  ]
+}

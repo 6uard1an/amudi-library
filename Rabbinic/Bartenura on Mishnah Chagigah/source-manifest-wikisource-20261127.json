@@ -1,0 +1,38 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על חגיגה א",
+   "revisionId": 1428145,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428145",
+   "textSha256": "21df63d54b69e6962e564e9c07f14fc9706c35a66b1cdec069650fc3f66a5bba"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על חגיגה ב",
+   "revisionId": 1428150,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428150",
+   "textSha256": "2bf5706efd33af278c556d388ae116ad92d1e7642edff059e7e3e529e88d89e8"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על חגיגה ג",
+   "revisionId": 2774244,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2774244",
+   "textSha256": "da4e7f2571512630224894299ffa3c6784e3b8cf817918680771ad0327aaf006"
+  }
+ ],
+ "passages": 109,
+ "filledFromWikisource": 107,
+ "emptyPassages": 2,
+ "builtAt": "2026-11-27"
+}

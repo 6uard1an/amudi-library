@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "kind": "tanakh-commentary-volume",
+  "commentator": "Ba'al HaTurim",
+  "commentatorId": "baal-haturim",
+  "book": "Genesis",
+  "hebrewBook": "בראשית",
+  "section": "Torah",
+  "bookPath": "Torah/Genesis",
+  "chapterCount": 49,
+  "editions": [
+    {
+      "language": "Hebrew",
+      "text": [
+        [
+          [
+            "",
+            "בראשית ברא. בגימטריא בראש השנה נברא (העולם), בראשית נוטריקון בראשונה ראה אלהים שיקבלו ישראל תורה.",
+            "בראשית ברא אלהים ס''ת אמת מלמד שברא העולם באמת כמו שנאמר ראש דברך אמת וכן יש הרבה פסוקים ס''ת אמת:"
+          ],
+          [
+            "\"תֹהוּ וָבֹהוּ\" – ב'. הכא, ואידך: \"רָאִיתִי אֶת הָאָרֶץ וְהִנֵּה תֹהוּ וָבֹהוּ\" (ירמיהו ד כג). מלמד שצפה הקב\"ה בבריאת העולם בחורבן הבית, שנחרב בשנת תה\"ו, שהרי הבית הראשון עמד ת\"י שנה, ונחרב בשנת תי\"א. ובית שני עמד כמנין הית\"ה, וזהו \"וְהָאָרֶץ הָיְתָה\". ואחר כך \"חֹשֶׁךְ\", רמז לגלויות. וכן דורש בבראשית רבה. דבר אחר: \"וְהָאָרֶץ הָיְתָה תֹהוּ וָבֹהוּ\" – בגימטריא \"אלפים שנה בלי תורה\".",
+            "\"וְרוּחַ אֱלֹהִים מְרַחֶפֶת\" – בגימטריא: \"זו (היא) רוחו של מלך המשיח\".",
+            "\"וְחֹשֶׁךְ עַל פְּנֵי תְהוֹם\" – ב' במסורת. הכא, ואידך: \"וְחֹשֶׁךְ אֵי זֶה מְקֹמוֹ\" (איוב לח יט). זה הוא שאמרו (חגיגה יא ב), שאין לשאול: \"מה לפנים? מה לאחור?\" \"וְחֹשֶׁךְ אֵי זֶה מְקֹמוֹ\", פירוש, שאין לשאול אי זה היה מקום החושך תחילה.",
+            "\"וְרוּחַ אֱלֹהִים\" – ב' דסמיכי. הכא, ואידך: \"וְרוּחַ אֱלֹהִים לָבְשָׁה אֶת זְכַרְיָה\" (דברי הימים ב כד כ). קרי ביה הכא נמי: \"וְרוּחַ אֱלֹהִים לָבְשָׁה\". פירוש, שעל ידי לבושו אמר \"וַיְהִי אוֹר\", דכתיב בתריה: \"וַיֹּאמֶר אֱלֹהִים יְהִי אוֹר\". וזה הוא שדרשו רז\"ל (ב\"ר פרשה ג): ממעטה לבושו נבראת האורה."
+          ]
+        ]
+      ],
+      "source": {
+        "provider": "Sefaria Export",
+        "workTitle": "Ba'al HaTurim on Genesis",
+        "versionTitle": "Wikisource Mikraot Gedolot",
+        "language": "Hebrew",
+        "originalSourceUrl": "http://he.wikisource.org/wiki/%D7%9E%22%D7%92_%D7%91%D7%A8%D7%90%D7%A9%D7%99%D7%AA_%D7%90_%D7%90",
+        "evidenceUrl": "https://storage.googleapis.com/sefaria-export/json/Tanakh/Rishonim%20on%20Tanakh/Ba%27al%20HaTurim/Torah/Ba%27al%20HaTurim%20on%20Genesis/Hebrew/Wikisource%20Mikraot%20Gedolot.json",
+        "license": "CC-BY-SA",
+        "licenseAsRecorded": "CC-BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Sefaria Export; Wikisource Mikraot Gedolot · http://he.wikisource.org/wiki/%D7%9E%22%D7%92_%D7%91%D7%A8%D7%90%D7%A9%D7%99%D7%AA_%D7%90_%D7%90",
+        "changes": "Converted from the Sefaria Export JSON structure to Amudi chapter-and-verse commentary JSON; wording was not changed.",
+        "importedAt": "2026-10-29T23:44:29.722Z",
+        "textSha256": "2752d5c9fba44fd5d333552c58607245c53ddcb6790de11f58d7fc89468be419",
+        "licenseDisplay": "CC BY-SA 3.0",
+        "licenseEvidenceUrl": "https://www.sefaria.org/api/texts/versions/Ba%27al%20HaTurim%20on%20Genesis",
+        "canonicalSourceVersionTitle": "Wikisource Mikraot Gedolot",
+        "providerLicenseVersionEvidence": {
+          "review": "Amudi/data/rights/beit-midrash-attribution-license-url-resolution-20261030.json",
+          "sourceSnapshotPath": "Amudi/data/rights/library-attribution-license-resolution-cache-20261030/export-c3cc4cf89c2db6e5390e18ab.txt",
+          "currentVersionsApi": "https://www.sefaria.org/api/texts/versions/Ba'al%20HaTurim%20on%20Genesis",
+          "currentVersionsApiSha256": "77f09381ee8ff4521421c39077911eb30332260dc0d30207bede7ed2044c3843",
+          "providerMapCommit": "3e09776f4033f9c41c7cd9ec39051911b679934d",
+          "providerSourceCodeUrl": "https://raw.githubusercontent.com/Sefaria/Sefaria-Project/3e09776f4033f9c41c7cd9ec39051911b679934d/static/js/sefaria/sefaria.js",
+          "resolvedLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "basis": "Exact exported work/version/language/raw-license declaration independently matches current versions API; the provider's actual About-version UI links this raw license code to the specified 3.0 terms."
+        },
+        "verifiedAt": "2026-11-25",
+        "rightsStatus": "CC BY-SA (free with attribution, share-alike)"
+      }
+    },
+    {
+      "language": "English",
+      "text": [
+        [
+          [
+            "There is a midrash (Bereishit Rabbah 1), that the reason why [the Torah] opened with a \"bet\" and not with an \"aleph\", is because the \"bet\" has a connotation of blessing (\"B\"racha), and \"aleph\" has a connotation of cursing (\"A\"rirah). The Holy One, blessed be He, said: I will open with a \"bet\", with a connotation of blessing, and if it would only be that it should be able to be fulfilled! Alternatively: [The reason the Torah opens with a \"bet\", which equals two in gematria] is because of the two worlds that were created, this world and the world to come. Alternatively: [The reason the Torah opens with a \"bet\", which equals two in gematria] is because of the two Torahs, the written Torah, and the oral Torah, to teach you that the world was created in the merit of the Torah and its learners. Bereishit: The [same Hebrew] letters as \"Bet Resh\" [=\"first house\"], meaning the first Temple, as it says (Jeremiah 17:12) \"An honorable throne, exalted from the beginning, the place of our Temple.\" Alternatively: The [same Hebrew] letters as \"A' B'Tishrei\" [=\"1st of Tishrei\"], which was when the world was created. Alternatively: The [same Hebrew] letters as \"Yirei Shabbat\" [=\"Awe of the Sabbath\"], to tell you that the world was created in the merit of Shabbat. Alternatively: The [same Hebrew] letters as \"Brit Aish\" [=\"Covenant, Fire\"], that in the merit of \"covenant\", which is circumcision, and in the merit of fire, which is the Torah, we will be saved from the judgement of Gehinnom. Alternatively: The [same Hebrew] letters as \"Briat Yesh\" [=\"Creation of something/310\"], for the creation of 310 worlds for every righteous individual.",
+            "\"Bereishit Bara\": In numerical value, [the letters also equal] \"On Rosh Hashanah the world was created.\"",
+            "Bereishit: In numerical value, [the letters also equal] \"With the Torah He created\", because the world was created because of the Torah which is called \"Reshit\". Alternatively: In numerical value, [the letters also equal] \"6 Orders [of the Mishnah]\". Alternatively: The numerical value is \"Israel is chosen among the nations\", and also in numerical value \"613 He created\", that He created the world for the sake of Israel keeping the 613 commandments. \"Bereishit\", He created firmament, land, heavens, sea, abyss. Alternatively: First Elohim saw that Israel would accept His Torah."
+          ],
+          [
+            "<b>Chaos and void (<i>tohu vabohu</i>):</b> [This phrase appears] two [times]. Here, and the other one is (Jeremiah 4:23) \"I have seen the earth and behold, it is chaos and void.\" [This] teaches that the Holy One, blessed be He, foresaw the destruction of the Temple when He created the world, [and] that it would be in the year <i>tohu</i> (the letters that are equal to the number, 411); since, behold the first Temple stood for 410 years and was destroyed in the 411th year. And the second Temple stood the numerical equivalent of [the word,] <i>hayita</i> (420), and this is [why it states] \"<i>vehaarets haita</i>\" (\"and the earth was;\" which is the phrase that precedes <i>tohu</i> in this verse). And afterwards, [it is written], \"darkness,\" a hint to the exiles. And so is it expounded in Bereishit Rabbah 2:4. Another explanation: \"and the earth was chaos and void\" has a numerical equivalent (<i>gematria</i>) of 'two thousand years without Torah.'",
+            "<b>And the spirit of God was hovering:</b> has a numerical equivalent (<i>gematria</i>) of 'this is the spirit of messiah.'",
+            "<b>And darkness was upon the depths:</b> There are two [places this appears] according to the tradition: here and the other is (Job 38:19) \"and darkness, where is its place?\" This [refers to] what they stated (Chagigah 11b), that one should not ask, \"What is before, what is after?\" The explanation of \"and darkness, where is its place?\" is that one should not ask, \"what was the place of darkness [at] first.",
+            "<b>And the spirit of God:</b> [This phrase appears] two [times] as a relational [or possessive phrase]. Here, and the other one is (II Chronicles 24:20) \"and the spirit of God clothed Zecharya.\" One could here too read [as if it was written], \"and the spirit of God clothed;\" the explanation [of which] is that because of His clothing, He said, \"let there be light,\" after which is written, \"and there was light.\" This is what our Rabbis, of blessed memory, expounded (Bereishit Rabbah 3:4), \"from a little of his clothing, He created light.\" "
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          []
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [
+            "Then Judah approached him: The last letters of these three words create שָׁוֶה (equal.) Judah said to Joseph, \"I am equal to you, just as you are a king, I am a king.\" And for this he demands in the Midrash (Bereishit Rabbah 93:6) For behold the kings have assembled (Psalms 48:5). "
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "Then Yaakov called for his son's: He sought to reveal the appointed time for the end but it became concealed from him (Pesachim 56a.) Yaakov asks, \"Perhaps there is sin (חטא) among you?\" They said, \"No, if you examine our names, you will not find the letters ח or ט in them. Then he said unto them, \"Arise, there is also no ק or ץ letters (end) in them."
+          ]
+        ]
+      ],
+      "source": {
+        "provider": "Sefaria Export",
+        "workTitle": "Ba'al HaTurim on Genesis",
+        "versionTitle": "Sefaria Community Translation",
+        "language": "English",
+        "originalSourceUrl": "https://www.sefaria.org",
+        "evidenceUrl": "https://storage.googleapis.com/sefaria-export/json/Tanakh/Rishonim%20on%20Tanakh/Ba%27al%20HaTurim/Torah/Ba%27al%20HaTurim%20on%20Genesis/English/Sefaria%20Community%20Translation.json",
+        "license": "CC0 1.0",
+        "licenseAsRecorded": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": "Sefaria Export; Sefaria Community Translation",
+        "changes": "Converted from the Sefaria Export JSON structure to Amudi chapter-and-verse commentary JSON; wording was not changed.",
+        "importedAt": "2026-10-29T23:44:29.741Z",
+        "textSha256": "2cd16897b7c4c85a9284cdf42125d7773a405038465e4cbc95aaa059efe4006b",
+        "licenseEvidenceUrl": "https://www.sefaria.org/api/texts/versions/Ba%27al%20HaTurim%20on%20Genesis",
+        "verifiedAt": "2026-11-25",
+        "rightsStatus": "CC0 1.0 (no conditions)"
+      }
+    }
+  ],
+  "rosterEvidence": {
+    "provider": "AlHaTorah",
+    "url": "https://mg.alhatorah.org/OlderLexicons/2751"
+  }
+}

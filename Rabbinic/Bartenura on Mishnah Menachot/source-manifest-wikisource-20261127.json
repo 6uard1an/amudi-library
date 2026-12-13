@@ -1,0 +1,108 @@
+{
+ "edition": "Original",
+ "replaces": {
+  "versionTitle": "On Your Way",
+  "versionSource": "http://mobile.tora.ws/",
+  "reason": "upstream site's terms forbid reuse; text rebuilt from Hebrew Wikisource"
+ },
+ "method": "The old text was used only to find passage boundaries; every character is copied from the pinned Wikisource revisions below.",
+ "licence": "CC BY-SA 4.0 (free with attribution, share-alike)",
+ "licenceProof": "https://he.wikisource.org/w/api.php?action=query&meta=siteinfo&siprop=rightsinfo",
+ "pages": [
+  {
+   "chapter": 1,
+   "title": "ברטנורא על מנחות א",
+   "revisionId": 1428956,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428956",
+   "textSha256": "f25b716c3392287f8a48308c6abf5f9e5f6aaeba82386bfffc7316fcd4811874"
+  },
+  {
+   "chapter": 2,
+   "title": "ברטנורא על מנחות ב",
+   "revisionId": 1428961,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428961",
+   "textSha256": "3e3a1945645a25eb831bee61feaf9ce46aece616136673f2ab85437da4f178b4"
+  },
+  {
+   "chapter": 3,
+   "title": "ברטנורא על מנחות ג",
+   "revisionId": 1428966,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428966",
+   "textSha256": "9332fb3a13f40411072cd15c2edfb96265cc20a98f93905d875ddbc838d71b36"
+  },
+  {
+   "chapter": 4,
+   "title": "ברטנורא על מנחות ד",
+   "revisionId": 1428971,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428971",
+   "textSha256": "971662148700ed417dfc84bfbcf6010b267e48ac763ac30bf5ee6c5a837d855f"
+  },
+  {
+   "chapter": 5,
+   "title": "ברטנורא על מנחות ה",
+   "revisionId": 1428976,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428976",
+   "textSha256": "7113335089687e3c6e426f0378a75ba2454a81bff42fc70eeabce9ce5ce563fc"
+  },
+  {
+   "chapter": 6,
+   "title": "ברטנורא על מנחות ו",
+   "revisionId": 1428981,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428981",
+   "textSha256": "efa876a87e85f0ee787202d24d758ba519e59f4e016431eb887125e3adcc8f4d"
+  },
+  {
+   "chapter": 7,
+   "title": "ברטנורא על מנחות ז",
+   "revisionId": 2986172,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=2986172",
+   "textSha256": "30cc28b025f9c7a1f3409c8e420a86d5fb93d043aa8535f9b635c97879f332df"
+  },
+  {
+   "chapter": 8,
+   "title": "ברטנורא על מנחות ח",
+   "revisionId": 1428991,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428991",
+   "textSha256": "5d6f16a7c719a3f18f2e2c49265a82ee273fb3ffa20d15aa273dc15fd19ba66f"
+  },
+  {
+   "chapter": 9,
+   "title": "ברטנורא על מנחות ט",
+   "revisionId": 1428996,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1428996",
+   "textSha256": "b9d7a2eff42573208fb4783f3488ef0773f0955cac264b3ab966990f8f1c4ad6"
+  },
+  {
+   "chapter": 10,
+   "title": "ברטנורא על מנחות י",
+   "revisionId": 1429001,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429001",
+   "textSha256": "d9264536a5a0acabcfe786fe2082ee17f1d7d16b04eb02e6f7975eb97974ccff"
+  },
+  {
+   "chapter": 11,
+   "title": "ברטנורא על מנחות יא",
+   "revisionId": 1429006,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429006",
+   "textSha256": "e3ba5dc4e66305771fed7a5d7e00bbaa3464d68ba5cbc63cb5c90ef7cf554a52"
+  },
+  {
+   "chapter": 12,
+   "title": "ברטנורא על מנחות יב",
+   "revisionId": 1429011,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429011",
+   "textSha256": "65004e9a50c9b1cf57ed9d0530e1555f9c6d415effdb0d93a62f9791b5966abb"
+  },
+  {
+   "chapter": 13,
+   "title": "ברטנורא על מנחות יג",
+   "revisionId": 1429016,
+   "revisionUrl": "https://he.wikisource.org/w/index.php?oldid=1429016",
+   "textSha256": "f5b2602361a8cced9177d9ca9f3950cc81444e1252a56414d2f4f519c504fd97"
+  }
+ ],
+ "passages": 580,
+ "filledFromWikisource": 576,
+ "emptyPassages": 4,
+ "builtAt": "2026-11-27"
+}

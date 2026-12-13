@@ -1,0 +1,40 @@
+{
+  "baseBookPath": "Rabbinic/Esther Rabbah (Hebrew Wikisource)",
+  "baseChapter": 8,
+  "translationBookPath": "Rabbinic/Esther Rabbah",
+  "source": "https://storage.googleapis.com/sefaria-export/json/Midrash/Aggadah/Midrash%20Rabbah/Esther%20Rabbah/English/The%20Sefaria%20Midrash%20Rabbah%2C%202022.json",
+  "license": "CC BY 3.0 (provider license mapped in existing edition review)",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "attribution": "Esther Rabbah, The Sefaria Midrash Rabbah (2022), translator Joshua Schreier, managing editor Jason Rappoport, editors Michael Siev and Yaacov Francus, copy-editors Deborah Meghnagi Bailey and Ilana Sobel; Sefaria, https://www.sefaria.org.",
+  "method": "Manually matched section headings, named speakers and opening subject; avoided Hebrew passages split over multiple blocks. Exact local versions checked against preserved Sefaria source snapshot; unpaired positions remain blank.",
+  "pairs": [
+    {
+      "basePosition": 5,
+      "baseTextSha256": "aff23508270d1074991cb7d073f6dd431e18647b5dc67d81d3636f0f6ee954f6",
+      "translationChapter": 6,
+      "translationPosition": 1,
+      "translationTextSha256": "f8e9bebaf0741e6dfdb089117141860678f62aceb65dbd7f85194b0c3097d2ba"
+    },
+    {
+      "basePosition": 18,
+      "baseTextSha256": "72d8c388446c394bfaf6e3d4abb9f4e71b4585e02f75513ce522ac87f4907827",
+      "translationChapter": 6,
+      "translationPosition": 4,
+      "translationTextSha256": "4e5ca02e4369d76a4b37350648a0c4b52527e44ee36bef078348ee498dbe829c"
+    },
+    {
+      "basePosition": 19,
+      "baseTextSha256": "a978dbd31947781353862a478120e5e58951e7015f3700f4ab9522c95e3e8032",
+      "translationChapter": 6,
+      "translationPosition": 5,
+      "translationTextSha256": "ae304ee0ff852a7f9fc1fbe9e535ba8a16553d331881e3bb2ab05806a7bf0128"
+    },
+    {
+      "basePosition": 20,
+      "baseTextSha256": "3be842be46967b2c64aa63b4eea518592350910931b3d76d461b5157508aeeaa",
+      "translationChapter": 6,
+      "translationPosition": 6,
+      "translationTextSha256": "fa99bee2c1418c5af784fe9cef8cb638538773bd0a15a84b46135a0925686937"
+    }
+  ]
+}

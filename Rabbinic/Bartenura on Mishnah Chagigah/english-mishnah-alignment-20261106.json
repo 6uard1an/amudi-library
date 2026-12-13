@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "parentPath": "Rabbinic/Bartenura on Mishnah Chagigah",
+  "translationPath": "Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020",
+  "source": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim on Mishnah/Bartenura/Seder Moed/Bartenura on Mishnah Chagigah/English/Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020.json",
+  "license": "CC-BY",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "attribution": "Bartenura on Mishnah Chagigah; Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; supplied by Sefaria Export under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).",
+  "changes": "Existing English passages were repositioned to matching source Hebrew coordinates; untranslated slots remain blank.",
+  "chapterFingerprints": {
+    "1": {
+      "original": "26bd56ad1868ad22fac5dee9a5b0314411fa99e6ac0479f4595418e7096a1d21",
+      "translation": "401c167a3892ca2b10526c19129707dcc7ee60d12e574dacddf6c146bf49eff5"
+    },
+    "2": {
+      "original": "f09cc999e44c36a1c3a42fdab5fa77fff62305ec3a788c83415061213fb58b22",
+      "translation": "959a1d6337ceecbfabb55a89f61f170893eccbd54361ffebac292b6ccacf4c52"
+    },
+    "3": {
+      "original": "7a194d9af31f1e20fd259a1b6c304bd3601a344cf0b35e37c5e6599687b08d30",
+      "translation": "812c46a770a07f5921ebc9ce5e9c6df94689b7f2120e9b8ccbbfe2b5146dd592"
+    }
+  },
+  "evidence": "Amudi/data/rights/remaining-linked-english-coordinate-repairs-20261106.json",
+  "sourceSnapshot": "Amudi/data/rights/linked-english-coordinate-source-snapshots-20261106/52faa9a27b98891f"
+}
